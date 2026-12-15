@@ -6,7 +6,7 @@ SITE = "https://aquaremedyca.com"
 HEADER = f'''<a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/">Aqua<span>Remedy</span></a>
+    <a class="brand" href="/">AquaRemedy</a>
     <nav class="nav" aria-label="Main">
       <a href="/equipment/softener">Softeners</a>
       <a href="/equipment/whole-house">Whole house</a>
@@ -23,7 +23,7 @@ FOOTER = f'''<footer>
   <div class="wrap">
     <div class="cols">
       <div>
-        <h4>Aqua Remedy</h4>
+        <h4>AquaRemedy</h4>
         <p>Water treatment for homes and businesses.<br>15233 Ventura Blvd, Suite 500, Sherman Oaks, CA 91403<br>Every day 9 am – 8 pm · <a href="tel:+18186582558" style="display:inline">(818) 658-2558</a></p>
       </div>
       <div>
@@ -40,7 +40,7 @@ FOOTER = f'''<footer>
         <a href="/equipment/skin-hair-issues">Dry skin and hair</a>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Aqua Remedy CA</span><a href="/privacy-policy">Privacy</a><a href="/terms-of-use">Terms</a></div>
+    <div class="fine"><span>© 2026 AquaRemedy CA</span><a href="/privacy-policy">Privacy</a><a href="/terms-of-use">Terms</a></div>
   </div>
 </footer>
 <div class="bar">
@@ -53,7 +53,7 @@ def esc(t): return html.escape(t, quote=True)
 def page(p):
     url = f"{SITE}/equipment/{p['slug']}"
     faq_ld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faq']]}
-    svc_ld = {"@context":"https://schema.org","@type":"Service","name":p['service'],"serviceType":p['service'],"areaServed":["Los Angeles County, CA","Ventura County, CA","Orange County, CA"],"provider":{"@id":f"{SITE}/#business","@type":"LocalBusiness","name":"Aqua Remedy","telephone":"+1-818-658-2558","url":SITE+"/"},"url":url}
+    svc_ld = {"@context":"https://schema.org","@type":"Service","name":p['service'],"serviceType":p['service'],"areaServed":["Los Angeles County, CA","Ventura County, CA","Orange County, CA"],"provider":{"@id":f"{SITE}/#business","@type":"LocalBusiness","name":"AquaRemedy","telephone":"+1-818-658-2558","url":SITE+"/"},"url":url}
     crumbs_ld = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":p['h1'],"item":url}]}
     body = []
     for kind, val in p['body']:
@@ -100,8 +100,7 @@ def page(p):
 </article>
 <section class="closing tint">
   <div class="wrap">
-    <h2>Start with a water test.</h2>
-    <p class="lead">We measure your water at home and recommend only what the numbers call for.</p>
+    <div><h2>Start with a water test.</h2><p class="lead">We measure your water at home and recommend only what the numbers call for.</p></div>
     <div class="ctas"><a class="btn btn-primary" href="{BOOK}">Book a water test</a><a class="btn btn-quiet" href="tel:+18186582558">Call (818) 658-2558</a></div>
   </div>
 </section>

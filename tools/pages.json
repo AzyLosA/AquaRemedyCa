@@ -1,166 +1,549 @@
 [
-{
-"slug":"softener","service":"Water softener installation",
-"title":"Water Softener Installation in Los Angeles | Aqua Remedy",
-"desc":"Water softener installation and service in Los Angeles, Ventura and Orange County. In-home hardness test, smart control valves, clean installs. Call (818) 658-2558.",
-"h1":"Water softeners",
-"lead":"A softener removes the calcium and magnesium behind spots, scale and dry skin. We size it to your measured hardness and your household, then install it so it runs for years without attention.",
-"hero":["softener4","Water softener and brine tank installed by Aqua Remedy along a side yard wall"],
-"body":[
- ["h2","What a softener does"],
- ["p","Inside the tank, resin beads trap hardness minerals and release sodium in their place. When the resin is full, the control valve rinses it with brine from the salt tank and the cycle starts again. The result is soft water at every tap: no white film on glass, less soap, and no scale building up in the water heater."],
- ["h2","Signs you need one"],
- ["ul",["White spots on shower glass, faucets and dishes","Crust on shower heads and aerators","Soap and shampoo that do not lather","Dry skin and rough hair after a shower","Water heater or tankless unit that needs descaling"]],
- ["h2","How we choose and install"],
- ["p","We test hardness at the tap and size the tank to your hardness, the number of people and bathrooms. We prefer smart control valves with battery backup: a power outage does not reset them to factory settings, so they do not waste salt and water afterwards."],
- ["p","Every install gets a bypass valve, a proper drain with an air gap, and a pressure check. Where street pressure is too high we add a pressure reducing valve, because high pressure shortens the life of any system."],
- ["img",["softener1","Softener and carbon tank installed next to tankless water heaters"]],
- ["h2","Softener or salt-free?"],
- ["p","A salt-free conditioner reduces scale formation but does not remove hardness, so spots and soap use stay the same. If you want soft water, a salt-based softener is the system that delivers it. We explain both after the test."]
-],
-"faq":[
- ["How hard is the water in Los Angeles?","It depends on the source and the neighborhood. On recent Los Angeles installs we measured from about 8 to 16 grains per gallon. An in-home test tells you the number for your house."],
- ["How often do I add salt?","Most households add a bag or two a month. A correctly sized softener with a smart valve uses salt only as needed."],
- ["Can you install a softener outside?","Yes. Many of our installs are on a side yard wall next to the main line, with a cover for the control valve when needed."],
- ["Do you service softeners you did not install?","Yes. We repair and upgrade most brands, including control valve problems, resin replacement and leaks."]
-],
-"related":[["hard-water-scale","Hard water and scale"],["whole-house","Whole house filtration"],["skin-hair-issues","Dry skin and hair"]]
-},
-{
-"slug":"whole-house","service":"Whole house water filtration installation",
-"title":"Whole House Water Filter Installation in Los Angeles | Aqua Remedy",
-"desc":"Whole house carbon filtration for chlorine and chloramine in Los Angeles homes. Sized to your flow rate, installed with bypass and drain. Book a water test.",
-"h1":"Whole house filtration",
-"lead":"A whole house filter treats water where it enters the home, so every shower, sink and appliance gets filtered water. In Los Angeles the main job is removing chloramine.",
-"hero":["wholehouse1","Two whole house filtration tanks installed outside a home"],
-"body":[
- ["h2","Why chloramine matters"],
- ["p","Many Southern California utilities, including LADWP, disinfect with chloramine, a mix of chlorine and ammonia. It stays in the pipes longer than chlorine and it is harder to remove. Standard carbon filters made for chlorine let much of it through. We use catalytic carbon, which is made for chloramine."],
- ["h2","What it improves"],
- ["ul",["Chemical smell and taste at every tap","Shower water that feels less harsh on skin and hair","Protection for softener resin and RO membranes downstream","Sediment reduction with a pre-filter where needed"]],
- ["h2","Sizing and installation"],
- ["p","A filter that is too small for the home's flow lets water pass before the carbon can work. We size the tank to the number of bathrooms and the peak flow, then install it at the main line with a bypass, so the house keeps water during service."],
- ["img",["wholehouse2","Whole house carbon filter and softener installed together"]],
- ["p","Most homes combine carbon filtration with a softener in one setup: carbon first for chloramine, then the softener for hardness."]
-],
-"faq":[
- ["How long does the carbon last?","It depends on the water and use. A correctly sized catalytic carbon tank usually runs for years before the media needs replacing; we check it at service visits."],
- ["Does a whole house filter make water drinkable like RO?","It removes chlorine and chloramine taste and odor, but it does not remove dissolved minerals and salts. For drinking water most clients add an RO system at the kitchen sink."],
- ["Is a whole house filter enough for hard water?","No. Carbon does not remove hardness. For spots and scale you need a softener as well."]
-],
-"related":[["chlorine-smell-bad-taste","Chlorine smell and bad taste"],["softener","Water softeners"],["ro","Drinking water (RO)"]]
-},
-{
-"slug":"ro","service":"Reverse osmosis drinking water system installation",
-"title":"Reverse Osmosis Drinking Water Systems in Los Angeles | Aqua Remedy",
-"desc":"Tank and tankless reverse osmosis systems installed under the sink in Los Angeles homes, with remineralization, leak mat and leak sensor. Book a water test.",
-"h1":"Drinking water systems",
-"lead":"Reverse osmosis at the kitchen sink gives you water for drinking and cooking that is cleaner than bottled, with a dedicated faucet and filters you can change yourself.",
-"hero":["ro9","Tankless reverse osmosis system installed under a kitchen sink on a leak mat"],
-"body":[
- ["h2","How reverse osmosis works"],
- ["p","Pre-filters remove sediment and chlorine, then a membrane holds back dissolved solids, metals and most other contaminants. A final carbon stage polishes the taste. Clean water goes to its own faucet; the rest rinses the membrane and goes to the drain."],
- ["h2","Tank or tankless"],
- ["ul",["Tankless: compact, higher flow, less waste water, cartridges change in seconds","Tank: lower cost, works without electricity, stores water for later","Both: optional remineralization stage that adds calcium and magnesium back for taste"]],
- ["h2","Installed to avoid leaks"],
- ["p","Every RO we install sits on a leak mat, and above the ground floor we add a leak sensor with automatic shutoff. We check the drain connection and the garbage disposal, which is a common source of leaks under the sink."],
- ["img",["ro8","Kitchen sink with a dedicated reverse osmosis faucet"]],
- ["p","We can also connect the RO to the refrigerator for filtered ice and water."]
-],
-"faq":[
- ["Does reverse osmosis remove minerals?","Yes, along with contaminants. If you prefer the taste of mineral water, we add a remineralization stage."],
- ["How often do the filters change?","Most systems need pre-filters about once a year and the membrane every few years, depending on your water. Tankless systems show filter life on the faucet or the unit."],
- ["Can I install RO if I rent?","Often yes. We can install with minimal changes to the cabinet; ask your landlord first."]
-],
-"related":[["whole-house","Whole house filtration"],["smart","Smart leak protection"],["chlorine-smell-bad-taste","Chlorine smell and bad taste"]]
-},
-{
-"slug":"smart","service":"Smart leak protection and automatic water shutoff installation",
-"title":"Smart Leak Protection and Water Shutoff Valves in Los Angeles | Aqua Remedy",
-"desc":"DROP smart water systems: leak sensors, automatic shutoff valve, usage tracking and alerts on your phone. Installed in Los Angeles, Ventura and Orange County.",
-"h1":"Smart leak protection",
-"lead":"Leak sensors and an automatic shutoff valve close the water when something leaks, and tell you on your phone. It works with your softener and filters as one connected system.",
-"hero":["smart3","DROP leak detectors"],
-"body":[
- ["h2","What it does"],
- ["ul",["Sensors under sinks, water heaters and appliances detect water on the floor","The shutoff valve at the main closes automatically","Alerts and remote shutoff from the DROP app","Water usage tracking and an away mode for trips"]],
- ["h2","Why it is worth it"],
- ["p","A failed supply hose or a slow leak behind a cabinet can run for days before anyone sees it. Shutting the water off in seconds keeps a small repair from becoming a floor, drywall and insurance claim. Some insurers offer discounts for automatic shutoff; ask yours."],
- ["img",["smart4","DROP app showing water usage and valve status"]],
- ["h2","How we install it"],
- ["p","We put the valve on the main line together with the softener and filters, place sensors where leaks are most likely, and set up the app with you before we leave."]
-],
-"faq":[
- ["Does it need Wi‑Fi?","Yes, for alerts and remote control. The valve still closes on a leak signal from its sensors."],
- ["Can it be added to an existing system?","Yes. The valve and sensors can be added to most homes, with or without a softener."],
- ["Will it shut the water off while I am showering?","No. It reacts to leak sensors and to unusual flow patterns you set, not to normal use."]
-],
-"related":[["softener","Water softeners"],["ro","Drinking water (RO)"],["whole-house","Whole house filtration"]]
-},
-{
-"slug":"hard-water-scale","service":"Hard water treatment",
-"title":"Hard Water and Scale in Los Angeles Homes | Aqua Remedy",
-"desc":"White spots, crust on shower heads and scale in water heaters come from hard water. How to test it and how a softener fixes it, from an LA water treatment company.",
-"h1":"Hard water and scale",
-"lead":"White spots on glass, crust on shower heads and a water heater that loses efficiency all come from the same thing: calcium and magnesium in the water.",
-"hero":["softener3","Water softener installed to treat hard water"],
-"body":[
- ["h2","How to tell you have hard water"],
- ["ul",["White film on shower glass and fixtures that comes back after cleaning","Crusty aerators and shower heads","Spots on dishes after the dishwasher","Soap that does not lather"]],
- ["h2","What it costs you"],
- ["p","Scale coats the inside of water heaters, tankless units, dishwashers and washing machines. It makes them work harder and fail sooner, and it narrows pipes and valves over time."],
- ["h2","How to measure it"],
- ["p","Hardness is measured in grains per gallon. Above about 7 gpg the problems above are hard to avoid. We measure it in your home with a test kit during the visit, along with chlorine, pH and pressure."],
- ["h2","How to fix it"],
- ["p","A salt-based water softener removes the hardness minerals for the whole house. On one of our Los Angeles installs, hardness went from 15.9 gpg to 0.4 gpg after the softener went in."]
-],
-"faq":[
- ["Will vinegar fix hard water?","Vinegar removes scale you can see, but it comes back. Only removing the minerals from the water stops it."],
- ["Is hard water unhealthy?","Calcium and magnesium are not considered a health risk. Hard water is a problem for skin, hair, fixtures and appliances."]
-],
-"related":[["softener","Water softeners"],["skin-hair-issues","Dry skin and hair"],["whole-house","Whole house filtration"]]
-},
-{
-"slug":"chlorine-smell-bad-taste","service":"Chlorine and chloramine removal",
-"title":"Chlorine Smell and Bad Tasting Tap Water in Los Angeles | Aqua Remedy",
-"desc":"Why Los Angeles tap water can smell like a pool, what chloramine is, and how whole house catalytic carbon and RO remove it.",
-"h1":"Chlorine smell and bad taste",
-"lead":"If your tap water smells like a pool or tastes chemical, the cause is usually the disinfectant the utility adds. In much of Los Angeles that is chloramine.",
-"hero":["wholehouse3","Whole house carbon filter installed against a brick wall"],
-"body":[
- ["h2","Chlorine and chloramine"],
- ["p","Utilities disinfect water so it stays safe on its way to your house. Many in Southern California, including LADWP, use chloramine because it lasts longer in the pipes. It also lasts longer in your glass and shower, and it is harder to filter out than plain chlorine."],
- ["h2","What removes it"],
- ["ul",["Whole house catalytic carbon: every tap and shower in the house","Reverse osmosis at the kitchen sink: drinking and cooking water","Pitcher and fridge filters: some taste improvement, small capacity"]],
- ["h2","How we check"],
- ["p","We measure total chlorine during the in-home test. On one recent Los Angeles install the city water showed 2.2 ppm total chlorine before treatment."]
-],
-"faq":[
- ["Is chloramine safe to drink?","Utilities keep it within EPA limits. Many people still filter it for taste, smell, and because it is hard on skin and hair in the shower."],
- ["Will a regular carbon filter remove chloramine?","Only partly. Catalytic carbon, sized for your flow, is made for chloramine."]
-],
-"related":[["whole-house","Whole house filtration"],["ro","Drinking water (RO)"],["skin-hair-issues","Dry skin and hair"]]
-},
-{
-"slug":"skin-hair-issues","service":"Whole house water treatment for skin and hair",
-"title":"Dry Skin and Hair from Hard Water in Los Angeles | Aqua Remedy",
-"desc":"Hard water and chloramine can leave skin dry and hair rough. How a softener and whole house carbon change the shower, from an LA water treatment company.",
-"h1":"Dry skin and hair",
-"lead":"Many people notice their water first in the shower: tight, dry skin and hair that feels rough or dull. Two things in Los Angeles water usually cause it.",
-"hero":["wholehouse2","Whole house water treatment installed outside a home"],
-"body":[
- ["h2","Hardness minerals"],
- ["p","Calcium and magnesium react with soap and shampoo and leave a film on skin and hair. Soap also lathers poorly, so people use more of it."],
- ["h2","Chloramine"],
- ["p","The disinfectant in city water is meant to stay active, and you shower in it every day. Many people find it drying."],
- ["h2","What helps"],
- ["ul",["A water softener removes the minerals for the whole house","Whole house catalytic carbon removes chloramine at every shower","A shower filter helps a little but has a very small capacity for chloramine"]],
- ["p","We test your water first so you know which of the two is the main cause in your home."]
-],
-"faq":[
- ["Will a shower filter fix it?","It can reduce chlorine for a short time. It cannot remove hardness, and most have little capacity for chloramine."],
- ["How soon will I notice a difference?","Usually from the first shower after the install."]
-],
-"related":[["softener","Water softeners"],["whole-house","Whole house filtration"],["hard-water-scale","Hard water and scale"]]
-}
+ {
+  "slug": "softener",
+  "service": "Water softener installation",
+  "title": "Water Softener Installation in Los Angeles | AquaRemedy",
+  "desc": "Water softener installation and service in Los Angeles, Ventura and Orange County. In-home hardness test, smart control valves, clean installs. Call (818) 658-2558.",
+  "h1": "Water softeners",
+  "lead": "A softener removes the calcium and magnesium behind spots, scale and dry skin. We size it to your measured hardness and your household, then install it so it runs for years without attention.",
+  "hero": [
+   "softener4",
+   "Water softener and brine tank installed by AquaRemedy along a side yard wall"
+  ],
+  "body": [
+   [
+    "h2",
+    "What a softener does"
+   ],
+   [
+    "p",
+    "Inside the tank, resin beads trap hardness minerals and release sodium in their place. When the resin is full, the control valve rinses it with brine from the salt tank and the cycle starts again. The result is soft water at every tap: no white film on glass, less soap, and no scale building up in the water heater."
+   ],
+   [
+    "h2",
+    "Signs you need one"
+   ],
+   [
+    "ul",
+    [
+     "White spots on shower glass, faucets and dishes",
+     "Crust on shower heads and aerators",
+     "Soap and shampoo that do not lather",
+     "Dry skin and rough hair after a shower",
+     "Water heater or tankless unit that needs descaling"
+    ]
+   ],
+   [
+    "h2",
+    "How we choose and install"
+   ],
+   [
+    "p",
+    "We test hardness at the tap and size the tank to your hardness, the number of people and bathrooms. We prefer smart control valves with battery backup: a power outage does not reset them to factory settings, so they do not waste salt and water afterwards."
+   ],
+   [
+    "p",
+    "Every install gets a bypass valve, a proper drain with an air gap, and a pressure check. Where street pressure is too high we add a pressure reducing valve, because high pressure shortens the life of any system."
+   ],
+   [
+    "img",
+    [
+     "softener1",
+     "Softener and carbon tank installed next to tankless water heaters"
+    ]
+   ],
+   [
+    "h2",
+    "Softener or salt-free?"
+   ],
+   [
+    "p",
+    "A salt-free conditioner reduces scale formation but does not remove hardness, so spots and soap use stay the same. If you want soft water, a salt-based softener is the system that delivers it. We explain both after the test."
+   ]
+  ],
+  "faq": [
+   [
+    "How hard is the water in Los Angeles?",
+    "It depends on the source and the neighborhood. It varies by neighborhood and water source; LADWP publishes yearly averages in its water quality report. An in-home test gives the number for your house. An in-home test tells you the number for your house."
+   ],
+   [
+    "How often do I add salt?",
+    "Most households add a bag or two a month. A correctly sized softener with a smart valve uses salt only as needed."
+   ],
+   [
+    "Can you install a softener outside?",
+    "Yes. Many of our installs are on a side yard wall next to the main line, with a cover for the control valve when needed."
+   ],
+   [
+    "Do you service softeners you did not install?",
+    "Yes. We repair and upgrade most brands, including control valve problems, resin replacement and leaks."
+   ]
+  ],
+  "related": [
+   [
+    "hard-water-scale",
+    "Hard water and scale"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "skin-hair-issues",
+    "Dry skin and hair"
+   ]
+  ]
+ },
+ {
+  "slug": "whole-house",
+  "service": "Whole house water filtration installation",
+  "title": "Whole House Water Filter Installation in Los Angeles | AquaRemedy",
+  "desc": "Whole house carbon filtration for chlorine and chloramine in Los Angeles homes. Sized to your flow rate, installed with bypass and drain. Book a water test.",
+  "h1": "Whole house filtration",
+  "lead": "A whole house filter treats water where it enters the home, so every shower, sink and appliance gets filtered water. In Los Angeles the main job is removing chloramine.",
+  "hero": [
+   "wholehouse1",
+   "Two whole house filtration tanks installed outside a home"
+  ],
+  "body": [
+   [
+    "h2",
+    "Why chloramine matters"
+   ],
+   [
+    "p",
+    "Many Southern California utilities, including LADWP, disinfect with chloramine, a mix of chlorine and ammonia. It stays in the pipes longer than chlorine and it is harder to remove. Standard carbon filters made for chlorine let much of it through. We use catalytic carbon, which is made for chloramine."
+   ],
+   [
+    "h2",
+    "What it improves"
+   ],
+   [
+    "ul",
+    [
+     "Chemical smell and taste at every tap",
+     "Shower water that feels less harsh on skin and hair",
+     "Protection for softener resin and RO membranes downstream",
+     "Sediment reduction with a pre-filter where needed"
+    ]
+   ],
+   [
+    "h2",
+    "Sizing and installation"
+   ],
+   [
+    "p",
+    "A filter that is too small for the home's flow lets water pass before the carbon can work. We size the tank to the number of bathrooms and the peak flow, then install it at the main line with a bypass, so the house keeps water during service."
+   ],
+   [
+    "img",
+    [
+     "wholehouse2",
+     "Whole house carbon filter and softener installed together"
+    ]
+   ],
+   [
+    "p",
+    "Most homes combine carbon filtration with a softener in one setup: carbon first for chloramine, then the softener for hardness."
+   ]
+  ],
+  "faq": [
+   [
+    "How long does the carbon last?",
+    "It depends on the water and use. A correctly sized catalytic carbon tank usually runs for years before the media needs replacing; we check it at service visits."
+   ],
+   [
+    "Does a whole house filter make water drinkable like RO?",
+    "It removes chlorine and chloramine taste and odor, but it does not remove dissolved minerals and salts. For drinking water most clients add an RO system at the kitchen sink."
+   ],
+   [
+    "Is a whole house filter enough for hard water?",
+    "No. Carbon does not remove hardness. For spots and scale you need a softener as well."
+   ]
+  ],
+  "related": [
+   [
+    "chlorine-smell-bad-taste",
+    "Chlorine smell and bad taste"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ]
+  ]
+ },
+ {
+  "slug": "ro",
+  "service": "Reverse osmosis drinking water system installation",
+  "title": "Reverse Osmosis Drinking Water Systems in Los Angeles | AquaRemedy",
+  "desc": "Tank and tankless reverse osmosis systems installed under the sink in Los Angeles homes, with remineralization, leak mat and leak sensor. Book a water test.",
+  "h1": "Drinking water systems",
+  "lead": "Reverse osmosis at the kitchen sink gives you water for drinking and cooking that is cleaner than bottled, with a dedicated faucet and filters you can change yourself.",
+  "hero": [
+   "ro9",
+   "Tankless reverse osmosis system installed under a kitchen sink on a leak mat"
+  ],
+  "body": [
+   [
+    "h2",
+    "How reverse osmosis works"
+   ],
+   [
+    "p",
+    "Pre-filters remove sediment and chlorine, then a membrane holds back dissolved solids, metals and most other contaminants. A final carbon stage polishes the taste. Clean water goes to its own faucet; the rest rinses the membrane and goes to the drain."
+   ],
+   [
+    "h2",
+    "Tank or tankless"
+   ],
+   [
+    "ul",
+    [
+     "Tankless: compact, higher flow, less waste water, cartridges change in seconds",
+     "Tank: lower cost, works without electricity, stores water for later",
+     "Both: optional remineralization stage that adds calcium and magnesium back for taste"
+    ]
+   ],
+   [
+    "h2",
+    "Installed to avoid leaks"
+   ],
+   [
+    "p",
+    "Every RO we install sits on a leak mat, and above the ground floor we add a leak sensor with automatic shutoff. We check the drain connection and the garbage disposal, which is a common source of leaks under the sink."
+   ],
+   [
+    "img",
+    [
+     "ro8",
+     "Kitchen sink with a dedicated reverse osmosis faucet"
+    ]
+   ],
+   [
+    "p",
+    "We can also connect the RO to the refrigerator for filtered ice and water."
+   ]
+  ],
+  "faq": [
+   [
+    "Does reverse osmosis remove minerals?",
+    "Yes, along with contaminants. If you prefer the taste of mineral water, we add a remineralization stage."
+   ],
+   [
+    "How often do the filters change?",
+    "Most systems need pre-filters about once a year and the membrane every few years, depending on your water. Tankless systems show filter life on the faucet or the unit."
+   ],
+   [
+    "Can I install RO if I rent?",
+    "Often yes. We can install with minimal changes to the cabinet; ask your landlord first."
+   ]
+  ],
+  "related": [
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "smart",
+    "Smart leak protection"
+   ],
+   [
+    "chlorine-smell-bad-taste",
+    "Chlorine smell and bad taste"
+   ]
+  ]
+ },
+ {
+  "slug": "smart",
+  "service": "Smart leak protection and automatic water shutoff installation",
+  "title": "Smart Leak Protection and Water Shutoff Valves in Los Angeles | AquaRemedy",
+  "desc": "DROP smart water systems: leak sensors, automatic shutoff valve, usage tracking and alerts on your phone. Installed in Los Angeles, Ventura and Orange County.",
+  "h1": "Smart leak protection",
+  "lead": "Leak sensors and an automatic shutoff valve close the water when something leaks, and tell you on your phone. It works with your softener and filters as one connected system.",
+  "hero": [
+   "smart3",
+   "DROP leak detectors"
+  ],
+  "body": [
+   [
+    "h2",
+    "What it does"
+   ],
+   [
+    "ul",
+    [
+     "Sensors under sinks, water heaters and appliances detect water on the floor",
+     "The shutoff valve at the main closes automatically",
+     "Alerts and remote shutoff from the DROP app",
+     "Water usage tracking and an away mode for trips"
+    ]
+   ],
+   [
+    "h2",
+    "Why it is worth it"
+   ],
+   [
+    "p",
+    "A failed supply hose or a slow leak behind a cabinet can run for days before anyone sees it. Shutting the water off in seconds keeps a small repair from becoming a floor, drywall and insurance claim. Some insurers offer discounts for automatic shutoff; ask yours."
+   ],
+   [
+    "img",
+    [
+     "smart4",
+     "DROP app showing water usage and valve status"
+    ]
+   ],
+   [
+    "h2",
+    "How we install it"
+   ],
+   [
+    "p",
+    "We put the valve on the main line together with the softener and filters, place sensors where leaks are most likely, and set up the app with you before we leave."
+   ]
+  ],
+  "faq": [
+   [
+    "Does it need Wi‑Fi?",
+    "Yes, for alerts and remote control. The valve still closes on a leak signal from its sensors."
+   ],
+   [
+    "Can it be added to an existing system?",
+    "Yes. The valve and sensors can be added to most homes, with or without a softener."
+   ],
+   [
+    "Will it shut the water off while I am showering?",
+    "No. It reacts to leak sensors and to unusual flow patterns you set, not to normal use."
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ]
+  ]
+ },
+ {
+  "slug": "hard-water-scale",
+  "service": "Hard water treatment",
+  "title": "Hard Water and Scale in Los Angeles Homes | AquaRemedy",
+  "desc": "White spots, crust on shower heads and scale in water heaters come from hard water. How to test it and how a softener fixes it, from an LA water treatment company.",
+  "h1": "Hard water and scale",
+  "lead": "White spots on glass, crust on shower heads and a water heater that loses efficiency all come from the same thing: calcium and magnesium in the water.",
+  "hero": [
+   "softener3",
+   "Water softener installed to treat hard water"
+  ],
+  "body": [
+   [
+    "h2",
+    "How to tell you have hard water"
+   ],
+   [
+    "ul",
+    [
+     "White film on shower glass and fixtures that comes back after cleaning",
+     "Crusty aerators and shower heads",
+     "Spots on dishes after the dishwasher",
+     "Soap that does not lather"
+    ]
+   ],
+   [
+    "h2",
+    "What it costs you"
+   ],
+   [
+    "p",
+    "Scale coats the inside of water heaters, tankless units, dishwashers and washing machines. It makes them work harder and fail sooner, and it narrows pipes and valves over time."
+   ],
+   [
+    "h2",
+    "How to measure it"
+   ],
+   [
+    "p",
+    "Hardness is measured in grains per gallon. Above about 7 gpg the problems above are hard to avoid. We measure it in your home with a test kit during the visit, along with chlorine, pH and pressure."
+   ],
+   [
+    "h2",
+    "How to fix it"
+   ],
+   [
+    "p",
+    "A salt-based water softener removes the hardness minerals for the whole house. After the install we retest the water so you can see the difference yourself."
+   ]
+  ],
+  "faq": [
+   [
+    "Will vinegar fix hard water?",
+    "Vinegar removes scale you can see, but it comes back. Only removing the minerals from the water stops it."
+   ],
+   [
+    "Is hard water unhealthy?",
+    "Calcium and magnesium are not considered a health risk. Hard water is a problem for skin, hair, fixtures and appliances."
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "skin-hair-issues",
+    "Dry skin and hair"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ]
+  ]
+ },
+ {
+  "slug": "chlorine-smell-bad-taste",
+  "service": "Chlorine and chloramine removal",
+  "title": "Chlorine Smell and Bad Tasting Tap Water in Los Angeles | AquaRemedy",
+  "desc": "Why Los Angeles tap water can smell like a pool, what chloramine is, and how whole house catalytic carbon and RO remove it.",
+  "h1": "Chlorine smell and bad taste",
+  "lead": "If your tap water smells like a pool or tastes chemical, the cause is usually the disinfectant the utility adds. In much of Los Angeles that is chloramine.",
+  "hero": [
+   "wholehouse3",
+   "Whole house carbon filter installed against a brick wall"
+  ],
+  "body": [
+   [
+    "h2",
+    "Chlorine and chloramine"
+   ],
+   [
+    "p",
+    "Utilities disinfect water so it stays safe on its way to your house. Many in Southern California, including LADWP, use chloramine because it lasts longer in the pipes. It also lasts longer in your glass and shower, and it is harder to filter out than plain chlorine."
+   ],
+   [
+    "h2",
+    "What removes it"
+   ],
+   [
+    "ul",
+    [
+     "Whole house catalytic carbon: every tap and shower in the house",
+     "Reverse osmosis at the kitchen sink: drinking and cooking water",
+     "Pitcher and fridge filters: some taste improvement, small capacity"
+    ]
+   ],
+   [
+    "h2",
+    "How we check"
+   ],
+   [
+    "p",
+    "We measure total chlorine during the in-home test and show you the reading before and after treatment."
+   ]
+  ],
+  "faq": [
+   [
+    "Is chloramine safe to drink?",
+    "Utilities keep it within EPA limits. Many people still filter it for taste, smell, and because it is hard on skin and hair in the shower."
+   ],
+   [
+    "Will a regular carbon filter remove chloramine?",
+    "Only partly. Catalytic carbon, sized for your flow, is made for chloramine."
+   ]
+  ],
+  "related": [
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "skin-hair-issues",
+    "Dry skin and hair"
+   ]
+  ]
+ },
+ {
+  "slug": "skin-hair-issues",
+  "service": "Whole house water treatment for skin and hair",
+  "title": "Dry Skin and Hair from Hard Water in Los Angeles | AquaRemedy",
+  "desc": "Hard water and chloramine can leave skin dry and hair rough. How a softener and whole house carbon change the shower, from an LA water treatment company.",
+  "h1": "Dry skin and hair",
+  "lead": "Many people notice their water first in the shower: tight, dry skin and hair that feels rough or dull. Two things in Los Angeles water usually cause it.",
+  "hero": [
+   "wholehouse2",
+   "Whole house water treatment installed outside a home"
+  ],
+  "body": [
+   [
+    "h2",
+    "Hardness minerals"
+   ],
+   [
+    "p",
+    "Calcium and magnesium react with soap and shampoo and leave a film on skin and hair. Soap also lathers poorly, so people use more of it."
+   ],
+   [
+    "h2",
+    "Chloramine"
+   ],
+   [
+    "p",
+    "The disinfectant in city water is meant to stay active, and you shower in it every day. Many people find it drying."
+   ],
+   [
+    "h2",
+    "What helps"
+   ],
+   [
+    "ul",
+    [
+     "A water softener removes the minerals for the whole house",
+     "Whole house catalytic carbon removes chloramine at every shower",
+     "A shower filter helps a little but has a very small capacity for chloramine"
+    ]
+   ],
+   [
+    "p",
+    "We test your water first so you know which of the two is the main cause in your home."
+   ]
+  ],
+  "faq": [
+   [
+    "Will a shower filter fix it?",
+    "It can reduce chlorine for a short time. It cannot remove hardness, and most have little capacity for chloramine."
+   ],
+   [
+    "How soon will I notice a difference?",
+    "Usually from the first shower after the install."
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "hard-water-scale",
+    "Hard water and scale"
+   ]
+  ]
+ }
 ]
