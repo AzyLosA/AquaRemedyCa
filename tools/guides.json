@@ -1,0 +1,432 @@
+[
+ {
+  "dir": "guides",
+  "slug": "los-angeles-water",
+  "service": "Los Angeles water guide",
+  "title": "Los Angeles Tap Water: Chloramine, Hardness and What to Test | AquaRemedy",
+  "desc": "A plain guide to Los Angeles tap water: who supplies it, why it contains chloramine, why it is hard, and what to test before buying a filter or softener.",
+  "h1": "Los Angeles tap water, explained",
+  "lead": "What comes out of your tap depends on who supplies it and where that water comes from. This guide covers the three things that matter most when choosing treatment: the disinfectant, the minerals and the pressure.",
+  "hero": [
+   "wholehouse3",
+   "Whole house carbon filter and softener installed against a brick wall in Los Angeles"
+  ],
+  "body": [
+   [
+    "h2",
+    "Who supplies your water"
+   ],
+   [
+    "p",
+    "Inside the City of Los Angeles, water comes from LADWP. Many nearby cities and unincorporated areas are served by other utilities, such as Burbank, Glendale, Pasadena, Golden State Water or California Water Service. Your water bill shows which one serves you, and each publishes a yearly water quality report."
+   ],
+   [
+    "p",
+    "LADWP blends water from the Los Angeles Aqueduct, local groundwater and water imported by the Metropolitan Water District of Southern California. The mix changes through the year, which is one reason hardness and taste can change too."
+   ],
+   [
+    "h2",
+    "Chloramine"
+   ],
+   [
+    "p",
+    "LADWP disinfects with chloramine, which forms when ammonia is added to chlorine. It lasts longer in the pipes than chlorine and produces fewer disinfection byproducts. The EPA considers water with chloramine at regulated levels safe for drinking, cooking and bathing."
+   ],
+   [
+    "p",
+    "Many homeowners still choose to remove it for taste, smell and shower comfort. Chloramine is harder to remove than chlorine: it takes catalytic carbon with enough contact time, which means a filter sized to the home's flow, not a small cartridge."
+   ],
+   [
+    "h2",
+    "Hardness"
+   ],
+   [
+    "p",
+    "Imported and groundwater sources carry calcium and magnesium. Hard water leaves spots, scale on fixtures and scale inside water heaters. It is not considered a health risk, but it shortens the life of appliances and plumbing. Hardness varies by neighborhood and season, so the only reliable number is one measured at your tap."
+   ],
+   [
+    "h2",
+    "Pressure"
+   ],
+   [
+    "p",
+    "Street pressure in hilly parts of Los Angeles can be high. The California Plumbing Code requires a pressure regulator where static pressure exceeds 80 psi. High pressure wears out valves, hoses and filters, so we measure it on every visit."
+   ],
+   [
+    "h2",
+    "What to test before you buy anything"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total chlorine (chloramine)",
+     "pH and total dissolved solids",
+     "Static water pressure",
+     "Iron, if you see orange staining"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Is Los Angeles tap water safe to drink?",
+    "LADWP reports that its water meets all state and federal drinking water standards. Filtering is usually about taste, smell, hardness and comfort, not about meeting safety standards."
+   ],
+   [
+    "Does boiling remove chloramine?",
+    "Not effectively. Chloramine is more stable than chlorine and does not boil off quickly. Catalytic carbon or reverse osmosis removes it."
+   ],
+   [
+    "Why did my water taste change?",
+    "Utilities change their source mix during the year. A different blend can change hardness and taste."
+   ]
+  ],
+  "sources": [
+   [
+    "LADWP: improving water quality at home",
+    "https://www.ladwp.com/residential-services/water-quality/improving-water-quality-home"
+   ],
+   [
+    "LADWP drinking water quality reports",
+    "https://dwqr.ladwp.com/"
+   ],
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ],
+  "related": [
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ]
+  ]
+ },
+ {
+  "dir": "guides",
+  "slug": "softener-vs-salt-free",
+  "service": "Softener vs salt-free guide",
+  "title": "Water Softener vs Salt-Free Conditioner: Which One Do You Need? | AquaRemedy",
+  "desc": "The honest difference between a salt-based water softener and a salt-free conditioner, what each one does to hard water, and how to choose.",
+  "h1": "Softener or salt-free conditioner?",
+  "lead": "Both are sold for hard water, but they do different things. One removes the hardness. The other changes how it behaves. Here is how to tell which one fits your home.",
+  "hero": [
+   "softener3",
+   "Salt-based water softener with brine tank"
+  ],
+  "body": [
+   [
+    "h2",
+    "Salt-based softener"
+   ],
+   [
+    "p",
+    "A softener passes water through resin that captures calcium and magnesium and releases sodium in their place. The water that comes out is soft: soap lathers, glass dries without spots and scale stops building inside heaters. The resin is cleaned with brine from a salt tank, a process called regeneration."
+   ],
+   [
+    "ul",
+    [
+     "Removes hardness, measurable at the tap",
+     "Needs salt and a drain for regeneration",
+     "Best when you want no spots and less soap"
+    ]
+   ],
+   [
+    "h2",
+    "Salt-free conditioner"
+   ],
+   [
+    "p",
+    "Most salt-free systems use template assisted crystallization: the media turns dissolved minerals into tiny crystals that are less likely to stick to surfaces. The minerals stay in the water, so a hardness test reads the same before and after."
+   ],
+   [
+    "ul",
+    [
+     "Reduces new scale on heating elements and pipes",
+     "No salt, no drain, little maintenance",
+     "Spots on glass and soap use stay about the same"
+    ]
+   ],
+   [
+    "h2",
+    "How to choose"
+   ],
+   [
+    "p",
+    "If your main complaint is spots, film and dry skin, a softener is the system that fixes it. If you mainly want to protect a tankless water heater and cannot add a drain or do not want salt, a conditioner can be a fair compromise. Some California communities limit salt discharge from softeners, so check local rules before you buy."
+   ]
+  ],
+  "faq": [
+   [
+    "Does softened water taste salty?",
+    "At typical Los Angeles hardness levels most people do not notice a taste. If you prefer, drink from a reverse osmosis faucet, which removes the sodium."
+   ],
+   [
+    "Can I put both on the same house?",
+    "It is unusual. Pick the one that matches your goal after a water test."
+   ]
+  ],
+  "sources": [
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "hard-water-scale",
+    "Hard water and scale"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water, explained"
+   ]
+  ]
+ },
+ {
+  "dir": "guides",
+  "slug": "tank-vs-tankless-ro",
+  "service": "Tank vs tankless reverse osmosis guide",
+  "title": "Tank vs Tankless Reverse Osmosis: Pros and Cons | AquaRemedy",
+  "desc": "How tank and tankless reverse osmosis drinking water systems differ in space, flow, waste water, maintenance and cost, from an installer in Los Angeles.",
+  "h1": "Tank or tankless reverse osmosis?",
+  "lead": "Both make the same kind of water. The difference is how they store and deliver it, how much space they take under the sink and how much water they send to the drain.",
+  "hero": [
+   "ro9",
+   "Tankless reverse osmosis system under a kitchen sink"
+  ],
+  "body": [
+   [
+    "h2",
+    "Tank systems"
+   ],
+   [
+    "p",
+    "A classic RO fills a pressurized storage tank slowly and delivers from the tank when you open the faucet. They are simple, cost less and work without electricity. The tank takes most of the cabinet, and flow drops as the tank empties."
+   ],
+   [
+    "h2",
+    "Tankless systems"
+   ],
+   [
+    "p",
+    "A tankless unit has a pump that pushes water through the membrane on demand. It fits in a slim box, gives steady flow and typically sends less water to the drain. It needs an outlet under the sink. Filters are usually twist-off cartridges with a life indicator."
+   ],
+   [
+    "h2",
+    "Side by side"
+   ],
+   [
+    "ul",
+    [
+     "Space: tankless is smaller",
+     "Flow: tankless is steadier",
+     "Waste water: tankless is usually lower",
+     "Power: tank needs none, tankless needs an outlet",
+     "Price: tank costs less up front"
+    ]
+   ],
+   [
+    "h2",
+    "Either way"
+   ],
+   [
+    "p",
+    "Reverse osmosis removes minerals along with contaminants. If you like the taste of mineral water, a remineralization stage adds calcium and magnesium back. We install every RO on a leak mat, and above the ground floor we add a leak sensor with automatic shutoff."
+   ]
+  ],
+  "faq": [
+   [
+    "Can RO connect to my refrigerator?",
+    "Yes. We run a line to the fridge so ice and water also come from the RO."
+   ],
+   [
+    "How often do filters change?",
+    "Pre-filters about once a year and the membrane every few years, depending on your water."
+   ]
+  ],
+  "related": [
+   [
+    "ro",
+    "Drinking water systems"
+   ],
+   [
+    "smart",
+    "Leak protection"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water, explained"
+   ]
+  ]
+ },
+ {
+  "dir": "guides",
+  "slug": "water-pressure",
+  "service": "Water pressure and PRV guide",
+  "title": "High Water Pressure and Pressure Reducing Valves (PRV) in Los Angeles | AquaRemedy",
+  "desc": "Why high water pressure damages plumbing and water treatment systems, what the California Plumbing Code says about 80 psi, and how a pressure reducing valve helps.",
+  "h1": "High water pressure and PRVs",
+  "lead": "Strong pressure feels good in the shower, but too much of it wears out valves, hoses, water heaters and filters. Here is how to check yours and what to do about it.",
+  "hero": [
+   "whole-house",
+   "Main line with pressure regulator and whole house filtration"
+  ],
+  "body": [
+   [
+    "h2",
+    "What counts as too high"
+   ],
+   [
+    "p",
+    "The California Plumbing Code requires an approved pressure regulator where static water pressure exceeds 80 psi, set to 80 psi or less. Most homes are comfortable between about 50 and 70 psi."
+   ],
+   [
+    "h2",
+    "Signs of high pressure"
+   ],
+   [
+    "ul",
+    [
+     "Banging pipes when a valve closes",
+     "Toilets that run or refill on their own",
+     "Dripping faucets and short-lived supply hoses",
+     "A water heater relief valve that drips"
+    ]
+   ],
+   [
+    "h2",
+    "How to check"
+   ],
+   [
+    "p",
+    "A gauge on an outdoor hose bib shows static pressure with all fixtures off. We check it on every visit, because water treatment equipment has pressure limits too."
+   ],
+   [
+    "h2",
+    "What a PRV does"
+   ],
+   [
+    "p",
+    "A pressure reducing valve on the main line lowers street pressure to a set level for the whole house. When a PRV is installed, the code also calls for thermal expansion control, usually an expansion tank on the water heater. PRVs wear out over time, so an old one can let pressure creep back up."
+   ]
+  ],
+  "faq": [
+   [
+    "Do I already have a PRV?",
+    "Many Los Angeles homes do, usually near where the main enters the house. A gauge reading tells you whether it still works."
+   ],
+   [
+    "Will a PRV lower my shower pressure?",
+    "It sets a steady, safe level. Most people do not notice a difference in daily use."
+   ]
+  ],
+  "sources": [
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water, explained"
+   ]
+  ]
+ },
+ {
+  "dir": "guides",
+  "slug": "service-area",
+  "service": "AquaRemedy service area",
+  "title": "Service Area: Los Angeles, Ventura and Orange County | AquaRemedy",
+  "desc": "AquaRemedy installs and services water softeners, filtration and RO systems across Los Angeles County, the San Fernando Valley, Ventura County and Orange County.",
+  "h1": "Where we work",
+  "lead": "We are based in Sherman Oaks and work across Los Angeles County, Ventura County and Orange County, for homes and businesses.",
+  "hero": [
+   "softener1",
+   "AquaRemedy install beside a home in the San Fernando Valley"
+  ],
+  "body": [
+   [
+    "h2",
+    "Los Angeles County"
+   ],
+   [
+    "p",
+    "The San Fernando Valley, including Sherman Oaks, Studio City, Encino, Van Nuys, North Hollywood and the surrounding neighborhoods; the Westside; central Los Angeles; and nearby cities such as Burbank and Glendale."
+   ],
+   [
+    "h2",
+    "Ventura County"
+   ],
+   [
+    "p",
+    "Homes and businesses across Ventura County."
+   ],
+   [
+    "h2",
+    "Orange County"
+   ],
+   [
+    "p",
+    "Homes and businesses across Orange County."
+   ],
+   [
+    "h2",
+    "Not sure if we cover you?"
+   ],
+   [
+    "p",
+    "Call or book online with your address, and we will confirm before the visit."
+   ]
+  ],
+  "faq": [
+   [
+    "Do you work with businesses?",
+    "Yes: offices, restaurants, coffee shops, car washes and laundries."
+   ],
+   [
+    "Do you install in apartments and condos?",
+    "Yes. Drinking water systems and leak protection work well in apartments; for whole house systems we check where the main line is first."
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "ro",
+    "Drinking water systems"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water, explained"
+   ]
+  ]
+ }
+]

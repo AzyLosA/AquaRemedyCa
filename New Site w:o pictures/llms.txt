@@ -1,6 +1,6 @@
-# Aqua Remedy
+# AquaRemedy
 
-> Aqua Remedy (also written AquaRemedy, AquaRemedy CA) is a water treatment company based in Sherman Oaks, Los Angeles. It tests water in the home, then installs, services and repairs water softeners, whole house carbon filtration (chlorine and chloramine), reverse osmosis drinking water systems (tank and tankless) and DROP smart leak protection for homes and businesses in Los Angeles County, Ventura County and Orange County, California. Phone (818) 658-2558. Open every day 9 am to 8 pm. Rated 5.0 on Google, Yelp and Thumbtack.
+> AquaRemedy (also written AquaRemedy CA or Aqua Remedy) is a water treatment company based in Sherman Oaks, Los Angeles. It tests water in the home, then installs, services and repairs water softeners, whole house carbon filtration (chlorine and chloramine), reverse osmosis drinking water systems (tank and tankless) and DROP smart leak protection for homes and businesses in Los Angeles County, Ventura County and Orange County, California. Phone (818) 658-2558. Open every day 9 am to 8 pm. Rated 5.0 on Google (18 reviews), Yelp (18) and Thumbtack (24 reviews, Top Pro 2025, 51 hires) as of December 2026.
 
 ## Pages
 - [Home](https://aquaremedyca.com/): services, how a job goes, Los Angeles water facts, FAQ, booking
@@ -11,6 +11,13 @@
 - [Hard water and scale](https://aquaremedyca.com/equipment/hard-water-scale)
 - [Chlorine smell and bad taste](https://aquaremedyca.com/equipment/chlorine-smell-bad-taste)
 - [Dry skin and hair](https://aquaremedyca.com/equipment/skin-hair-issues)
+
+## Guides
+- [Los Angeles tap water, explained](https://aquaremedyca.com/guides/los-angeles-water): suppliers, chloramine, hardness, pressure, what to test (with LADWP, EPA and California Plumbing Code sources)
+- [Softener or salt-free conditioner?](https://aquaremedyca.com/guides/softener-vs-salt-free)
+- [Tank or tankless reverse osmosis?](https://aquaremedyca.com/guides/tank-vs-tankless-ro)
+- [High water pressure and PRVs](https://aquaremedyca.com/guides/water-pressure)
+- [Service area](https://aquaremedyca.com/guides/service-area)
 
 ## Facts
 - Every job starts with an in-home water test: hardness, chlorine/chloramine, pH, TDS, pressure.

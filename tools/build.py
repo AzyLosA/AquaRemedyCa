@@ -12,7 +12,7 @@ HEADER = f'''<a class="skip" href="#main">Skip to content</a>
       <a href="/equipment/whole-house">Whole house</a>
       <a href="/equipment/ro">Drinking water</a>
       <a href="/equipment/smart">Leak protection</a>
-      <a href="/#faq">FAQ</a>
+      <a href="/guides/">Guides</a>
     </nav>
     <a class="tel" href="tel:+18186582558">(818) 658-2558</a>
     <a class="btn btn-primary btn-sm" href="{BOOK}">Book a water test</a>
@@ -38,6 +38,8 @@ FOOTER = f'''<footer>
         <a href="/equipment/hard-water-scale">Hard water and scale</a>
         <a href="/equipment/chlorine-smell-bad-taste">Chlorine smell and taste</a>
         <a href="/equipment/skin-hair-issues">Dry skin and hair</a>
+        <a href="/guides/">Water guides</a>
+        <a href="/guides/service-area">Service area</a>
       </div>
     </div>
     <div class="fine"><span>© 2026 AquaRemedy CA</span><a href="/privacy-policy">Privacy</a><a href="/terms-of-use">Terms</a></div>
@@ -51,9 +53,10 @@ FOOTER = f'''<footer>
 def esc(t): return html.escape(t, quote=True)
 
 def page(p):
-    url = f"{SITE}/equipment/{p['slug']}"
+    d = p.get('dir','equipment')
+    url = f"{SITE}/{d}/{p['slug']}"
     faq_ld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faq']]}
-    svc_ld = {"@context":"https://schema.org","@type":"Service","name":p['service'],"serviceType":p['service'],"areaServed":["Los Angeles County, CA","Ventura County, CA","Orange County, CA"],"provider":{"@id":f"{SITE}/#business","@type":"LocalBusiness","name":"AquaRemedy","telephone":"+1-818-658-2558","url":SITE+"/"},"url":url}
+    svc_ld = {"@context":"https://schema.org","@type":"Article","headline":p['h1'],"description":p['desc'],"author":{"@type":"Organization","name":"AquaRemedy","url":SITE+"/"},"publisher":{"@id":f"{SITE}/#business"},"dateModified":"2026-12-15","url":url} if d=='guides' else {"@context":"https://schema.org","@type":"Service","name":p['service'],"serviceType":p['service'],"areaServed":["Los Angeles County, CA","Ventura County, CA","Orange County, CA"],"provider":{"@id":f"{SITE}/#business","@type":"LocalBusiness","name":"AquaRemedy","telephone":"+1-818-658-2558","url":SITE+"/"},"url":url}
     crumbs_ld = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":p['h1'],"item":url}]}
     body = []
     for kind, val in p['body']:
@@ -78,7 +81,7 @@ def page(p):
 <meta property="og:description" content="{esc(p['desc'])}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/images/opt/{hero_f}-1600.webp">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script type="application/ld+json">{json.dumps(svc_ld)}</script>
 <script type="application/ld+json">{json.dumps(crumbs_ld)}</script>
 <script type="application/ld+json">{json.dumps(faq_ld)}</script>
@@ -87,7 +90,7 @@ def page(p):
 {HEADER}
 <main id="main">
 <article class="article">
-  <p class="crumbs"><a href="/">Home</a> / {esc(p['h1'])}</p>
+  <p class="crumbs"><a href="/">Home</a> / {'<a href="/guides/">Guides</a> / ' if d=='guides' else ''}{esc(p['h1'])}</p>
   <h1>{esc(p['h1'])}</h1>
   <p class="lead">{esc(p['lead'])}</p>
   <p style="margin-top:28px"><a class="btn btn-primary" href="{BOOK}">Book a water test</a></p>
@@ -96,7 +99,8 @@ def page(p):
   <h2>Questions</h2>
   <div class="faq">{faq_html}</div>
   <h2>Related</h2>
-  <ul>{''.join(f'<li><a href="/equipment/{s}">{esc(t)}</a></li>' for s,t in p['related'])}</ul>
+  <ul>{''.join(f'<li><a href="/{s if "/" in s else "equipment/"+s}">{esc(t)}</a></li>' for s,t in p['related'])}</ul>
+  {('<h2>Sources</h2><ul>'+''.join(f'<li><a href="{u}">{esc(t)}</a></li>' for t,u in p['sources'])+'</ul>') if p.get('sources') else ''}
 </article>
 <section class="closing tint">
   <div class="wrap">
@@ -110,7 +114,27 @@ def page(p):
 </html>
 '''
 
-PAGES = json.load(open(os.path.join(os.path.dirname(__file__),'pages.json')))
+PAGES = json.load(open(os.path.join(os.path.dirname(__file__),'pages.json'))) + json.load(open(os.path.join(os.path.dirname(__file__),'guides.json')))
 for p in PAGES:
-    open(os.path.join(ROOT,'equipment',p['slug']+'.html'),'w').write(page(p))
+    os.makedirs(os.path.join(ROOT,p.get('dir','equipment')),exist_ok=True); open(os.path.join(ROOT,p.get('dir','equipment'),p['slug']+'.html'),'w').write(page(p))
     print('wrote', p['slug'])
+
+# guides index
+G=[p for p in PAGES if p.get('dir')=='guides']
+items=''.join(f'<li><a href="/guides/{p["slug"]}"><h3>{esc(p["h1"])}</h3><p>{esc(p["desc"])}</p></a></li>' for p in G)
+idx=f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Water Guides for Los Angeles Homes | AquaRemedy</title>
+<meta name="description" content="Plain guides to Los Angeles tap water, chloramine, hard water, softeners, reverse osmosis and water pressure, with sources you can check.">
+<link rel="canonical" href="{SITE}/guides/">
+<link rel="stylesheet" href="/assets/site.css?v=2">
+<style>.article .glist{{list-style:none;margin:32px 0 0;padding:0}}.glist li{{border-top:1px solid var(--line)}}.glist li:last-child{{border-bottom:1px solid var(--line)}}.glist a{{display:block;padding:24px 0;color:inherit;text-decoration:none}}.glist h3{{margin-bottom:6px}}.glist p{{margin:0;color:var(--slate);font-size:16px}}.glist a:hover h3{{color:var(--water)}}</style>
+</head><body>
+{HEADER}
+<main id="main"><div class="article"><p class="crumbs"><a href="/">Home</a> / Guides</p><h1>Water guides</h1><p class="lead">Short, plain guides for homeowners in Los Angeles. Every fact links to a source you can check.</p><ul class="glist">{items}</ul></div></main>
+{FOOTER}
+</body></html>
+'''
+os.makedirs(os.path.join(ROOT,'guides'),exist_ok=True)
+open(os.path.join(ROOT,'guides','index.html'),'w').write(idx)
+print('wrote guides index')
