@@ -4,13 +4,13 @@
 
 ## Pages
 - [Home](https://aquaremedyca.com/): services, how a job goes, Los Angeles water facts, FAQ, booking
-- [Water softeners](https://aquaremedyca.com/equipment/softener.html)
-- [Whole house filtration](https://aquaremedyca.com/equipment/whole-house.html)
-- [Drinking water / reverse osmosis](https://aquaremedyca.com/equipment/ro.html)
-- [Smart leak protection](https://aquaremedyca.com/equipment/smart.html)
-- [Hard water and scale](https://aquaremedyca.com/equipment/hard-water-scale.html)
-- [Chlorine smell and bad taste](https://aquaremedyca.com/equipment/chlorine-smell-bad-taste.html)
-- [Dry skin and hair](https://aquaremedyca.com/equipment/skin-hair-issues.html)
+- [Water softeners](https://aquaremedyca.com/equipment/softener)
+- [Whole house filtration](https://aquaremedyca.com/equipment/whole-house)
+- [Drinking water / reverse osmosis](https://aquaremedyca.com/equipment/ro)
+- [Smart leak protection](https://aquaremedyca.com/equipment/smart)
+- [Hard water and scale](https://aquaremedyca.com/equipment/hard-water-scale)
+- [Chlorine smell and bad taste](https://aquaremedyca.com/equipment/chlorine-smell-bad-taste)
+- [Dry skin and hair](https://aquaremedyca.com/equipment/skin-hair-issues)
 
 ## Facts
 - Every job starts with an in-home water test: hardness, chlorine/chloramine, pH, TDS, pressure.

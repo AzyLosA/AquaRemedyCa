@@ -8,10 +8,10 @@ HEADER = f'''<a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <a class="brand" href="/">Aqua<span>Remedy</span></a>
     <nav class="nav" aria-label="Main">
-      <a href="/equipment/softener.html">Softeners</a>
-      <a href="/equipment/whole-house.html">Whole house</a>
-      <a href="/equipment/ro.html">Drinking water</a>
-      <a href="/equipment/smart.html">Leak protection</a>
+      <a href="/equipment/softener">Softeners</a>
+      <a href="/equipment/whole-house">Whole house</a>
+      <a href="/equipment/ro">Drinking water</a>
+      <a href="/equipment/smart">Leak protection</a>
       <a href="/#faq">FAQ</a>
     </nav>
     <a class="tel" href="tel:+18186582558">(818) 658-2558</a>
@@ -28,19 +28,19 @@ FOOTER = f'''<footer>
       </div>
       <div>
         <h4>Systems</h4>
-        <a href="/equipment/softener.html">Water softeners</a>
-        <a href="/equipment/whole-house.html">Whole house filtration</a>
-        <a href="/equipment/ro.html">Drinking water (RO)</a>
-        <a href="/equipment/smart.html">Smart leak protection</a>
+        <a href="/equipment/softener">Water softeners</a>
+        <a href="/equipment/whole-house">Whole house filtration</a>
+        <a href="/equipment/ro">Drinking water (RO)</a>
+        <a href="/equipment/smart">Smart leak protection</a>
       </div>
       <div>
         <h4>Problems</h4>
-        <a href="/equipment/hard-water-scale.html">Hard water and scale</a>
-        <a href="/equipment/chlorine-smell-bad-taste.html">Chlorine smell and taste</a>
-        <a href="/equipment/skin-hair-issues.html">Dry skin and hair</a>
+        <a href="/equipment/hard-water-scale">Hard water and scale</a>
+        <a href="/equipment/chlorine-smell-bad-taste">Chlorine smell and taste</a>
+        <a href="/equipment/skin-hair-issues">Dry skin and hair</a>
       </div>
     </div>
-    <div class="fine"><span>© 2026 Aqua Remedy CA</span><a href="/privacy-policy.html">Privacy</a><a href="/terms-of-use.html">Terms</a></div>
+    <div class="fine"><span>© 2026 Aqua Remedy CA</span><a href="/privacy-policy">Privacy</a><a href="/terms-of-use">Terms</a></div>
   </div>
 </footer>
 <div class="bar">
@@ -51,7 +51,7 @@ FOOTER = f'''<footer>
 def esc(t): return html.escape(t, quote=True)
 
 def page(p):
-    url = f"{SITE}/equipment/{p['slug']}.html"
+    url = f"{SITE}/equipment/{p['slug']}"
     faq_ld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faq']]}
     svc_ld = {"@context":"https://schema.org","@type":"Service","name":p['service'],"serviceType":p['service'],"areaServed":["Los Angeles County, CA","Ventura County, CA","Orange County, CA"],"provider":{"@id":f"{SITE}/#business","@type":"LocalBusiness","name":"Aqua Remedy","telephone":"+1-818-658-2558","url":SITE+"/"},"url":url}
     crumbs_ld = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":p['h1'],"item":url}]}
@@ -96,7 +96,7 @@ def page(p):
   <h2>Questions</h2>
   <div class="faq">{faq_html}</div>
   <h2>Related</h2>
-  <ul>{''.join(f'<li><a href="/equipment/{s}.html">{esc(t)}</a></li>' for s,t in p['related'])}</ul>
+  <ul>{''.join(f'<li><a href="/equipment/{s}">{esc(t)}</a></li>' for s,t in p['related'])}</ul>
 </article>
 <section class="closing tint">
   <div class="wrap">
