@@ -61,14 +61,16 @@ section{padding:var(--sec) 0}
 @media (max-width:860px){.hero{padding:32px 0 40px}.hero .wrap{grid-template-columns:1fr;gap:32px}}
 @media (max-width:520px){.lead{font-size:18px}.hero .ctas .btn,.closing .ctas .btn{flex:1 1 100%}.hero .lead{margin:16px 0 24px}}
 
-/* proof strip: every number links to where it can be checked */
-.proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0}
-.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.proof a,.proof div{display:block;text-decoration:none;color:var(--ink)}
-.proof strong{display:block;font:600 21px/1.3 var(--display)}
-.proof span{display:block;font-size:14px;line-height:1.5;color:var(--slate)}
-.proof a:hover span{color:var(--water)}
-@media (max-width:760px){.proof ul{grid-template-columns:1fr 1fr;gap:20px 16px}.proof strong{font-size:17px}.proof span{font-size:13px}}
+/* review links (plain, no counts: Azy 12/15) */
+.proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
+.rvs{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.rv-t{font-size:15px;color:var(--slate);margin-right:4px}
+.proof a.rv{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:none;background:#fff}
+.proof a.rv:hover{border-color:var(--water);color:var(--ink)}
+.rv-i{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font:700 13px/1 var(--display)}
+/* old cached home pages still have the ul strip */
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}.proof li a{text-decoration:none;display:block}.proof strong{display:block;font:600 17px/1.3 var(--display)}.proof li span{display:block;font-size:13px;color:var(--slate)}
+@media (max-width:760px){.proof ul{grid-template-columns:1fr 1fr;gap:16px}}
 
 /* systems */
 .systems{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;margin:0;padding:0}
@@ -175,3 +177,4 @@ footer .fine a{display:inline}
 .closing.tint{padding:56px 0}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:520px){.rv-t{flex-basis:100%;font-size:14px}.proof a.rv{font-size:14px;padding:5px 12px 5px 5px;gap:6px}.rvs{gap:8px}}

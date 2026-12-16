@@ -14,6 +14,7 @@
 
 ## Guides
 - [Los Angeles tap water, explained](https://aquaremedyca.com/guides/los-angeles-water): suppliers, chloramine, hardness, pressure, what to test (with LADWP, EPA and California Plumbing Code sources)
+- [San Fernando Valley water, explained](https://aquaremedyca.com/guides/san-fernando-valley-water): which utility serves each Valley area (LADWP, Burbank, Glendale, San Fernando, Las Virgenes), San Fernando Basin groundwater and the 2026 North Hollywood treatment facilities, hard water, chloramine, pressure (sourced)
 - [Softener or salt-free conditioner?](https://aquaremedyca.com/guides/softener-vs-salt-free)
 - [Tank or tankless reverse osmosis?](https://aquaremedyca.com/guides/tank-vs-tankless-ro)
 - [High water pressure and PRVs](https://aquaremedyca.com/guides/water-pressure)
