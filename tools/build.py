@@ -129,7 +129,7 @@ idx=f'''<!DOCTYPE html>
 <meta name="description" content="Plain guides to Los Angeles tap water, chloramine, hard water, softeners, reverse osmosis and water pressure, with sources you can check.">
 <link rel="canonical" href="{SITE}/guides/">
 <link rel="stylesheet" href="/assets/site.css?v=6">
-<style>.article .glist{{list-style:none;margin:32px 0 0;padding:0}}.glist li{{border-top:1px solid var(--line)}}.glist li:last-child{{border-bottom:1px solid var(--line)}}.glist a{{display:block;padding:24px 0;color:inherit;text-decoration:none}}.glist h3{{margin-bottom:6px}}.glist p{{margin:0;color:var(--slate);font-size:16px}}.glist a:hover h3{{color:var(--water)}}</style>
+<style>.article h1{{font-size:clamp(30px,3.2vw,38px)}}.article .glist{{list-style:none;margin:32px 0 0;padding:0}}.glist li{{border-top:1px solid var(--line)}}.glist li:last-child{{border-bottom:1px solid var(--line)}}.glist a{{display:block;padding:24px 0;color:inherit;text-decoration:none}}.glist h3{{margin-bottom:6px}}.glist p{{margin:0;color:var(--slate);font-size:16px}}.glist a:hover h3{{color:var(--water)}}</style>
 </head><body>
 {HEADER}
 <main id="main"><div class="article"><p class="crumbs"><a href="/">Home</a> / Guides</p><h1>Water guides</h1><p class="lead">Short, plain guides for homeowners in Los Angeles. Every fact links to a source you can check.</p><ul class="glist">{items}</ul></div></main>
