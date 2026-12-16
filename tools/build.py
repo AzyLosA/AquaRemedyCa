@@ -3,9 +3,53 @@ ROOT = sys.argv[1]
 BOOK = "https://online-booking.workiz.com/?ac=44762d12f9fe8ab3c8d2fd078a03f3ecd911e3251755bb690c6f842ab5299fee"
 SITE = "https://aquaremedyca.com"
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from chrome import header, FOOTER, HEAD_EXTRA
-HEADER = header()
+HEADER = f'''<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">AquaRemedy</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/equipment/softener">Softeners</a>
+      <a href="/equipment/whole-house">Whole house filters</a>
+      <a href="/equipment/ro">Drinking water</a>
+      <a href="/equipment/smart">Leak protection</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+    <a class="tel" href="tel:+18186582558">(818) 658-2558</a>
+    <a class="btn btn-primary btn-sm" href="{BOOK}">Book a water test</a>
+    <details class="menu"><summary aria-label="Open menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Mobile"><a href="/equipment/softener">Softeners</a><a href="/equipment/whole-house">Whole house filters</a><a href="/equipment/ro">Drinking water</a><a href="/equipment/smart">Leak protection</a><a href="/guides/">Guides</a><a href="tel:+18186582558">Call (818) 658-2558</a></nav></details>
+  </div>
+</header>'''
+
+FOOTER = f'''<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>AquaRemedy</h4>
+        <p>Water treatment for homes and businesses.<br>15233 Ventura Blvd, Suite 500, Sherman Oaks, CA 91403<br>Every day 9 am – 8 pm · <a href="tel:+18186582558" style="display:inline">(818) 658-2558</a></p>
+      </div>
+      <div>
+        <h4>Systems</h4>
+        <a href="/equipment/softener">Water softeners</a>
+        <a href="/equipment/whole-house">Whole house filtration</a>
+        <a href="/equipment/ro">Drinking water (RO)</a>
+        <a href="/equipment/smart">Smart leak protection</a>
+      </div>
+      <div>
+        <h4>Problems</h4>
+        <a href="/equipment/hard-water-scale">Hard water and scale</a>
+        <a href="/equipment/chlorine-smell-bad-taste">Chlorine smell and taste</a>
+        <a href="/equipment/skin-hair-issues">Dry skin and hair</a>
+        <a href="/guides/">Water guides</a>
+        <a href="/guides/service-area">Service area</a>
+      </div>
+    </div>
+    <div class="fine"><span>© 2026 AquaRemedy CA</span><a href="/privacy-policy">Privacy</a><a href="/terms-of-use">Terms</a></div>
+  </div>
+</footer>
+<div class="bar">
+  <a class="btn btn-quiet" href="tel:+18186582558">Call</a>
+  <a class="btn btn-primary" href="{BOOK}">Book a test</a>
+</div>'''
 
 def esc(t): return html.escape(t, quote=True)
 
@@ -39,13 +83,12 @@ def page(p):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/images/opt/{hero_f}-1600.webp">
 <link rel="stylesheet" href="/assets/site.css?v=6">
-{HEAD_EXTRA}
 <script type="application/ld+json">{json.dumps(svc_ld)}</script>
 <script type="application/ld+json">{json.dumps(crumbs_ld)}</script>
 <script type="application/ld+json">{json.dumps(faq_ld)}</script>
 </head>
 <body>
-{header('/'+d+'/'+p['slug'] if d!='guides' else '/guides/')}
+{HEADER}
 <main id="main">
 <article class="article">
   <p class="crumbs"><a href="/">Home</a> / {'<a href="/guides/">Guides</a> / ' if d=='guides' else ''}{esc(p['h1'])}</p>
@@ -86,10 +129,9 @@ idx=f'''<!DOCTYPE html>
 <meta name="description" content="Plain guides to Los Angeles tap water, chloramine, hard water, softeners, reverse osmosis and water pressure, with sources you can check.">
 <link rel="canonical" href="{SITE}/guides/">
 <link rel="stylesheet" href="/assets/site.css?v=6">
-{HEAD_EXTRA}
 <style>.article .glist{{list-style:none;margin:32px 0 0;padding:0}}.glist li{{border-top:1px solid var(--line)}}.glist li:last-child{{border-bottom:1px solid var(--line)}}.glist a{{display:block;padding:24px 0;color:inherit;text-decoration:none}}.glist h3{{margin-bottom:6px}}.glist p{{margin:0;color:var(--slate);font-size:16px}}.glist a:hover h3{{color:var(--water)}}</style>
 </head><body>
-{header('/guides/')}
+{HEADER}
 <main id="main"><div class="article"><p class="crumbs"><a href="/">Home</a> / Guides</p><h1>Water guides</h1><p class="lead">Short, plain guides for homeowners in Los Angeles. Every fact links to a source you can check.</p><ul class="glist">{items}</ul></div></main>
 {FOOTER}
 </body></html>
