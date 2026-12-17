@@ -231,6 +231,10 @@
   ],
   "related": [
    [
+    "guides/sherman-oaks-water",
+    "Sherman Oaks water, explained"
+   ],
+   [
     "softener",
     "Water softeners"
    ],
@@ -271,6 +275,178 @@
    [
     "Las Virgenes Municipal Water District: water quality report",
     "https://www.lvmwd.gov/water-quality-report"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "sherman-oaks-water",
+  "dir": "guides",
+  "title": "Sherman Oaks Water: Hard Water, Chloramine, Pressure and What to Install | AquaRemedy",
+  "h1": "Sherman Oaks water, explained",
+  "desc": "A plain guide to tap water in Sherman Oaks: who supplies it (LADWP), where it comes from, hard water, chloramine, water pressure on the hillside streets, and what to test before you buy a softener or filter.",
+  "lead": "Our office is on Ventura Boulevard in Sherman Oaks, so this is our home neighborhood. Here is what shapes the water in Sherman Oaks homes and how to check the numbers for your own house.",
+  "hero": [
+   "wholehouse1",
+   "Whole house water filter installed by AquaRemedy"
+  ],
+  "service": "Sherman Oaks water guide",
+  "body": [
+   [
+    "h2",
+    "Who supplies your water"
+   ],
+   [
+    "p",
+    "Sherman Oaks is a neighborhood of the City of Los Angeles, so homes here get their water from LADWP, the Los Angeles Department of Water and Power. LADWP publishes a drinking water quality report every year and reports results for the San Fernando Valley area separately from the rest of the city."
+   ],
+   [
+    "h2",
+    "Where the water comes from"
+   ],
+   [
+    "p",
+    "LADWP's San Fernando Valley results come from three supply points: the Los Angeles Aqueduct Filtration Plant, the Northern Combined Wells (local groundwater), and the Metropolitan Water District's Jensen plant (imported water). The share of each changes with the season and the year, so the water at your tap is not always the same."
+   ],
+   [
+    "p",
+    "Much of the city's groundwater comes from the San Fernando Basin under the Valley. In August 2026 LADWP opened two new groundwater treatment facilities in North Hollywood, so more local groundwater can return to the mix in the coming years."
+   ],
+   [
+    "h2",
+    "Hard water"
+   ],
+   [
+    "p",
+    "Valley water carries calcium and magnesium. In Sherman Oaks homes that shows up as white spots on glass and shower doors, crust on faucets and shower heads, and scale inside water heaters, tankless heaters and dishwashers. Hard water is not a health risk, but it shortens the life of appliances and plumbing."
+   ],
+   [
+    "p",
+    "Because the source blend changes, we measure hardness at your tap on every visit instead of quoting a number from a map. That number decides the softener size and salt setting."
+   ],
+   [
+    "h2",
+    "Chloramine"
+   ],
+   [
+    "p",
+    "LADWP disinfects with chloramine, a mix of chlorine and ammonia that lasts longer in the pipes than chlorine alone. It is safe at regulated levels. If you want it out for taste, smell or shower comfort, you need catalytic carbon sized to the flow of the whole house; a basic carbon cartridge removes chlorine much better than chloramine."
+   ],
+   [
+    "h2",
+    "Water pressure on the hillside streets"
+   ],
+   [
+    "p",
+    "Sherman Oaks runs from the flat streets north of Ventura Boulevard up into the Santa Monica Mountains to the south. Street pressure differs across that range, and homes on hillsides can see high pressure. The California Plumbing Code requires a pressure reducing valve when static pressure is over 80 psi. High pressure wears out valves, hoses and treatment equipment, so we measure it before installing anything."
+   ],
+   [
+    "h2",
+    "What we usually install in Sherman Oaks"
+   ],
+   [
+    "ul",
+    [
+     "A water softener for hardness, often paired with a catalytic carbon tank for chloramine",
+     "A whole house carbon filter alone, when taste and smell matter more than spots",
+     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking water",
+     "A pressure reducing valve where pressure is too high",
+     "A smart leak shutoff valve to protect the house"
+    ]
+   ],
+   [
+    "p",
+    "We also service and repair systems installed by other companies, and replace rental units when owners would rather own their equipment."
+   ],
+   [
+    "h2",
+    "What to test first"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total chlorine (chloramine)",
+     "pH and total dissolved solids",
+     "Static water pressure"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Who supplies water in Sherman Oaks?",
+    "LADWP. Sherman Oaks is part of the City of Los Angeles, and LADWP reports water quality for the San Fernando Valley area every year."
+   ],
+   [
+    "Is Sherman Oaks water hard?",
+    "Yes, Valley water contains calcium and magnesium. The exact hardness depends on the current source blend, so test at your tap before choosing a softener size."
+   ],
+   [
+    "Does Sherman Oaks water have chloramine?",
+    "Yes. LADWP uses chloramine as its disinfectant. Catalytic carbon removes it; standard carbon cartridges are made mainly for chlorine."
+   ],
+   [
+    "Do I need a pressure reducing valve?",
+    "Only if your static pressure is over 80 psi, the limit in the California Plumbing Code. Hillside homes are more likely to need one. We measure it at the visit."
+   ],
+   [
+    "Is AquaRemedy local to Sherman Oaks?",
+    "Yes. Our office is at 15233 Ventura Blvd in Sherman Oaks, and we work across Los Angeles, Ventura and Orange counties."
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/san-fernando-valley-water",
+    "San Fernando Valley water, explained"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "LADWP 2025 drinking water quality report: monitoring results by area",
+    "https://dwqr.ladwp.com/2025dwqr/monitoring-results"
+   ],
+   [
+    "LADWP drinking water quality reports",
+    "https://dwqr.ladwp.com/"
+   ],
+   [
+    "LADWP: local groundwater and the San Fernando Basin",
+    "https://ladwp.com/residential-services/water-quality/local-groundwater"
+   ],
+   [
+    "LADWP News, August 2026: new North Hollywood groundwater treatment facilities",
+    "https://ladwpnews.com/climate-action-mayor-bass-city-leaders-open-new-groundwater-treatment-facilities-to-restore-up-to-43-million-gallons-of-contaminated-groundwater-daily-into-safe-drinking-water/"
    ],
    [
     "USGS: hardness of water",
@@ -517,6 +693,10 @@
   ],
   "related": [
    [
+    "guides/sherman-oaks-water",
+    "Sherman Oaks water, explained"
+   ],
+   [
     "softener",
     "Water softeners"
    ],
@@ -587,6 +767,10 @@
    ]
   ],
   "related": [
+   [
+    "guides/sherman-oaks-water",
+    "Sherman Oaks water, explained"
+   ],
    [
     "softener",
     "Water softeners"
