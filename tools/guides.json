@@ -253,6 +253,10 @@
    [
     "guides/service-area",
     "Where we work"
+   ],
+   [
+    "guides/burbank-water",
+    "Burbank water, explained"
    ]
   ],
   "sources": [
@@ -429,6 +433,10 @@
    [
     "guides/service-area",
     "Where we work"
+   ],
+   [
+    "guides/burbank-water",
+    "Burbank water, explained"
    ]
   ],
   "sources": [
@@ -447,6 +455,176 @@
    [
     "LADWP News, August 2026: new North Hollywood groundwater treatment facilities",
     "https://ladwpnews.com/climate-action-mayor-bass-city-leaders-open-new-groundwater-treatment-facilities-to-restore-up-to-43-million-gallons-of-contaminated-groundwater-daily-into-safe-drinking-water/"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "burbank-water",
+  "dir": "guides",
+  "title": "Burbank Water: Hardness, Chloramine and What to Install | AquaRemedy",
+  "h1": "Burbank water, explained",
+  "desc": "A plain guide to tap water in Burbank: who supplies it (Burbank Water and Power), how hard it is by the 2025 report, chloramine, and what to test before you buy a softener or filter.",
+  "lead": "Burbank has its own water utility, so Burbank homes do not get LADWP water. Here is what Burbank Water and Power's 2025 report says, and what those numbers mean for a softener or filter.",
+  "hero": [
+   "softener3",
+   "Water softener installed by AquaRemedy"
+  ],
+  "service": "Burbank water guide",
+  "body": [
+   [
+    "h2",
+    "Who supplies your water"
+   ],
+   [
+    "p",
+    "Burbank Water and Power (BWP), a city-owned utility, supplies drinking water to Burbank. BWP publishes a water quality report every year; the 2025 report came out in its June 2026 Currents newsletter. If you live in Burbank, use that report, not LADWP's."
+   ],
+   [
+    "h2",
+    "Where the water comes from"
+   ],
+   [
+    "p",
+    "BWP's 2025 report says Burbank relies on imported water from the Metropolitan Water District of Southern California, blended with local groundwater that is treated at the Burbank Operable Unit before it enters the system."
+   ],
+   [
+    "h2",
+    "How hard is Burbank water"
+   ],
+   [
+    "p",
+    "BWP's 2025 report lists average hardness of 286 mg/L (ppm), which the report gives as 16.7 grains per gallon, with a range of 148 to 300 mg/L. On the USGS scale anything over 180 mg/L is very hard. In homes that means white spots on glass and shower doors, crust on faucets and shower heads, and scale inside water heaters, tankless heaters and dishwashers."
+   ],
+   [
+    "p",
+    "Hardness is not a health risk, but it shortens the life of appliances and plumbing. Because the blend changes, we still measure hardness at your tap before sizing a softener."
+   ],
+   [
+    "h2",
+    "Chloramine"
+   ],
+   [
+    "p",
+    "BWP disinfects with chloramine, a mix of chlorine and ammonia that lasts longer in the pipes than chlorine alone. The 2025 report lists a running annual average of 2.1 mg/L, under the 4.0 mg/L limit. To take it out for taste, smell or shower comfort you need catalytic carbon sized to the flow of the whole house; a basic carbon cartridge removes chlorine much better than chloramine."
+   ],
+   [
+    "h2",
+    "Other numbers in the 2025 report"
+   ],
+   [
+    "ul",
+    [
+     "Total dissolved solids: 448 mg/L average",
+     "pH: 8.4",
+     "Sodium: 38 mg/L",
+     "Lead: not detected at the 90th percentile of homes sampled, and BWP reports no lead service lines",
+     "PFOA and PFOS: not detected"
+    ]
+   ],
+   [
+    "p",
+    "All of these meet state and federal standards. Read the full report for every result and its limit."
+   ],
+   [
+    "h2",
+    "What we usually install in Burbank"
+   ],
+   [
+    "ul",
+    [
+     "A water softener for hardness, often paired with a catalytic carbon tank for chloramine",
+     "A whole house carbon filter alone, when taste and smell matter more than spots",
+     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking water",
+     "A pressure reducing valve where static pressure is over 80 psi, the California Plumbing Code limit",
+     "A smart leak shutoff valve to protect the house"
+    ]
+   ],
+   [
+    "p",
+    "We also service and repair systems installed by other companies, and replace rental units when owners would rather own their equipment."
+   ],
+   [
+    "h2",
+    "What to test first"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total chlorine (chloramine)",
+     "pH and total dissolved solids",
+     "Static water pressure"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Who supplies water in Burbank?",
+    "Burbank Water and Power (BWP), the city's own utility. It publishes a water quality report every year."
+   ],
+   [
+    "How hard is Burbank water?",
+    "BWP's 2025 report lists an average of 286 mg/L, or 16.7 grains per gallon, which is very hard on the USGS scale. Test at your tap before choosing a softener size."
+   ],
+   [
+    "Does Burbank water have chloramine?",
+    "Yes. BWP uses chloramine as its disinfectant; the 2025 report lists a 2.1 mg/L annual average. Catalytic carbon removes it."
+   ],
+   [
+    "Is Burbank tap water safe to drink?",
+    "BWP's 2025 report shows its water meets state and federal drinking water standards. Softeners and filters are about scale, taste, smell and comfort."
+   ],
+   [
+    "Does AquaRemedy work in Burbank?",
+    "Yes. Our office is in Sherman Oaks, next to Burbank, and we work across Los Angeles, Ventura and Orange counties."
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/san-fernando-valley-water",
+    "San Fernando Valley water, explained"
+   ],
+   [
+    "guides/sherman-oaks-water",
+    "Sherman Oaks water, explained"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Burbank Water and Power: 2025 water quality report (Currents, June 2026)",
+    "https://www.burbankwaterandpower.com/documents/d/guest/bwp_currents_2025waterreport_web"
+   ],
+   [
+    "Burbank Water and Power: water quality reports",
+    "https://www.burbankwaterandpower.com/water-quality-reports"
    ],
    [
     "USGS: hardness of water",
@@ -767,6 +945,10 @@
    ]
   ],
   "related": [
+   [
+    "guides/burbank-water",
+    "Burbank water, explained"
+   ],
    [
     "guides/sherman-oaks-water",
     "Sherman Oaks water, explained"
