@@ -1,5 +1,14 @@
 import json, html, sys, os
+from PIL import Image
 ROOT = sys.argv[1]
+
+def tall(f):
+    p=os.path.join(ROOT,'images','opt',f+'-800.webp')
+    try:
+        w,h=Image.open(p).size
+        return ' class="tall"' if h>w else ''
+    except Exception:
+        return ''
 BOOK = "https://online-booking.workiz.com/?ac=44762d12f9fe8ab3c8d2fd078a03f3ecd911e3251755bb690c6f842ab5299fee"
 SITE = "https://aquaremedyca.com"
 
@@ -66,7 +75,7 @@ def page(p):
         elif kind=='ul': body.append('<ul>'+''.join(f'<li>{esc(x)}</li>' for x in val)+'</ul>')
         elif kind=='img':
             f,alt = val
-            body.append(f'<img loading="lazy" src="/images/opt/{f}-1600.webp" srcset="/images/opt/{f}-800.webp 800w, /images/opt/{f}-1600.webp 1600w" sizes="(max-width:800px) 100vw, 760px" alt="{esc(alt)}">')
+            body.append(f'<img loading="lazy" src="/images/opt/{f}-1600.webp" srcset="/images/opt/{f}-800.webp 800w, /images/opt/{f}-1600.webp 1600w" sizes="(max-width:800px) 100vw, 760px" alt="{esc(alt)}"{tall(f)}>')
     faq_html = ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in p['faq'])
     hero_f, hero_alt = p['hero']
     return f'''<!DOCTYPE html>
@@ -95,7 +104,7 @@ def page(p):
   <h1>{esc(p['h1'])}</h1>
   <p class="lead">{esc(p['lead'])}</p>
   <p style="margin-top:28px"><a class="btn btn-primary" href="{BOOK}">Book a water test</a></p>
-  <img src="/images/opt/{hero_f}-1600.webp" srcset="/images/opt/{hero_f}-800.webp 800w, /images/opt/{hero_f}-1600.webp 1600w" sizes="(max-width:800px) 100vw, 760px" alt="{esc(hero_alt)}" fetchpriority="high">
+  <img src="/images/opt/{hero_f}-1600.webp" srcset="/images/opt/{hero_f}-800.webp 800w, /images/opt/{hero_f}-1600.webp 1600w" sizes="(max-width:800px) 100vw, 760px" alt="{esc(hero_alt)}"{tall(hero_f)} fetchpriority="high">
   {''.join(body)}
   <h2>Questions</h2>
   <div class="faq">{faq_html}</div>
