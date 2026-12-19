@@ -18,10 +18,12 @@ p-ro-undersink-maple,landscape,800x527,
 p-sediment-gauge,portrait,600x800,/equipment/whole-house
 p-sideyard-grey,portrait,412x800,/equipment/skin-hair-issues
 p-softener-corner,portrait,548x800,/guides/softener-vs-salt-free
+p-softener-drop-blue,portrait,516x770,/
 p-softener-garage,portrait,391x800,/equipment/hard-water-scale
 p-softener-gravel,portrait,470x800,/equipment/softener
 p-softener-gravel-tile,portrait,576x800,/
 p-softener-stairs,portrait,417x800,/equipment/softener
+p-stainless-garage,portrait,357x660,/
 problem-hard-water-1,landscape,800x500,
 problem-hard-water-2,landscape,800x500,
 ro1,landscape,800x500,
@@ -32,7 +34,7 @@ smart4,landscape,800x500,/equipment/smart
 softener1,landscape,800x500,/
 softener2,landscape,800x500,/guides/san-fernando-valley-water
 softener3,landscape,800x602,/
-whole-house,landscape,800x600,/
+whole-house,landscape,800x600,
 wholehouse1,landscape,800x500,/
 wholehouse2,landscape,800x500,/equipment/chlorine-smell-bad-taste
 wholehouse3,landscape,800x500,/guides/chloramine-los-angeles
