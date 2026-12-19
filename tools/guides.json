@@ -101,6 +101,10 @@
   ],
   "related": [
    [
+    "guides/chloramine-los-angeles",
+    "Chloramine in Los Angeles water"
+   ],
+   [
     "whole-house",
     "Whole house filtration"
    ],
@@ -230,6 +234,10 @@
    ]
   ],
   "related": [
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine in Los Angeles water"
+   ],
    [
     "guides/sherman-oaks-water",
     "Sherman Oaks water, explained"
@@ -410,6 +418,10 @@
    ]
   ],
   "related": [
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine in Los Angeles water"
+   ],
    [
     "softener",
     "Water softeners"
@@ -593,6 +605,10 @@
   ],
   "related": [
    [
+    "guides/chloramine-los-angeles",
+    "Chloramine in Los Angeles water"
+   ],
+   [
     "softener",
     "Water softeners"
    ],
@@ -637,6 +653,169 @@
    [
     "California Plumbing Code §608.2, excessive water pressure",
     "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "chloramine-los-angeles",
+  "dir": "guides",
+  "title": "Chloramine in Los Angeles Tap Water: What It Is and How to Remove It | AquaRemedy",
+  "h1": "Chloramine in Los Angeles water, explained",
+  "desc": "Why LADWP and Burbank water contain chloramine, how it differs from chlorine, why most carbon filters miss it, and how a whole house catalytic carbon tank removes it.",
+  "lead": "Most Los Angeles homes get tap water disinfected with chloramine, not plain chlorine. It is safe to drink at regulated levels, but it is the usual cause of a pool smell and taste, and it takes a different filter to remove.",
+  "hero": [
+   "wholehouse3",
+   "Whole house catalytic carbon filter and softener installed by AquaRemedy in Los Angeles"
+  ],
+  "service": "Chloramine guide",
+  "body": [
+   [
+    "h2",
+    "What chloramine is"
+   ],
+   [
+    "p",
+    "Chloramine is a disinfectant that most often forms when a utility adds ammonia to chlorine. The US EPA says it lasts longer in the pipes than chlorine, that utilities have used it since the 1930s, and that more than one in five Americans drink water treated with it. Water with chloramine that meets EPA standards is safe for drinking, cooking and bathing."
+   ],
+   [
+    "h2",
+    "Who uses it around Los Angeles"
+   ],
+   [
+    "ul",
+    [
+     "LADWP, which serves the City of Los Angeles including the San Fernando Valley, disinfects with chloramine",
+     "Burbank Water and Power uses chloramine too; its 2025 report lists a 2.1 mg/L annual average, under the 4.0 mg/L limit",
+     "Other cities have their own utilities: check your annual water quality report, or ask us to test at your tap"
+    ]
+   ],
+   [
+    "h2",
+    "Why many filters miss it"
+   ],
+   [
+    "p",
+    "Chloramine is more stable than chlorine. It does not boil off or fade in an open pitcher the way chlorine does, and carbon made for chlorine lets much of it through. Removing it takes catalytic carbon with enough contact time, which means a tank sized to the flow of the house, not a small cartridge."
+   ],
+   [
+    "h2",
+    "How we remove it for the whole house"
+   ],
+   [
+    "ul",
+    [
+     "A sediment pre-filter first, so the carbon bed stays clean",
+     "A tank of catalytic coconut carbon: 1 cubic foot for most homes, 1.5 cubic feet for large homes or large systems",
+     "Upflow design with no backwash: no drain line, no electricity, no wasted water",
+     "Installed before the softener, so the softener resin also gets water without chloramine",
+     "A bypass valve, so the tank can be serviced without shutting off the house"
+    ]
+   ],
+   [
+    "p",
+    "In Los Angeles city water the carbon usually lasts about 5 to 6 years; then we replace the media in the same tank."
+   ],
+   [
+    "h2",
+    "Drinking water"
+   ],
+   [
+    "p",
+    "A whole house carbon tank removes chloramine taste and smell but not dissolved minerals and salts. For drinking and cooking, most homes add reverse osmosis at the kitchen sink, which includes its own carbon stages."
+   ],
+   [
+    "h2",
+    "Fish tanks and home dialysis"
+   ],
+   [
+    "p",
+    "The EPA says chloramine must be removed or neutralized before water goes into an aquarium, because it harms fish through the gills, and before it is used in a kidney dialysis machine. Dialysis patients can still drink chloraminated water. For aquariums, use a conditioner made for chloramine; for home dialysis, follow your clinic's instructions."
+   ],
+   [
+    "h2",
+    "What to test first"
+   ],
+   [
+    "ul",
+    [
+     "Total chlorine, which shows chloramine (free chlorine alone does not)",
+     "Hardness, to see whether you also need a softener",
+     "Water pressure, before adding any tank to the line"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Does Los Angeles tap water have chloramine?",
+    "Yes. LADWP disinfects with chloramine, and so does Burbank Water and Power. Other cities in the area have their own utilities; their annual reports say which disinfectant they use."
+   ],
+   [
+    "Is chloramine safe?",
+    "The EPA says water with chloramine that meets its standards is safe for drinking, cooking and bathing. People remove it for taste, smell and shower comfort, and it must be removed for aquariums and dialysis machines."
+   ],
+   [
+    "Does a regular carbon filter remove chloramine?",
+    "Not well. Carbon made for chlorine lets much of the chloramine through. Catalytic carbon with enough contact time is made for it."
+   ],
+   [
+    "Does boiling or letting water sit remove chloramine?",
+    "Not effectively. Chloramine is more stable than chlorine and does not boil off or evaporate quickly."
+   ],
+   [
+    "Does a water softener remove chloramine?",
+    "No. A softener removes hardness. Chloramine needs carbon; we install the carbon tank before the softener."
+   ],
+   [
+    "How long does a whole house chloramine filter last?",
+    "With city water in Los Angeles the catalytic carbon usually lasts about 5 to 6 years, then the media is replaced in the same tank."
+   ]
+  ],
+  "related": [
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "chlorine-smell-bad-taste",
+    "Chlorine smell and bad taste"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water, explained"
+   ],
+   [
+    "guides/burbank-water",
+    "Burbank water, explained"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free conditioner?"
+   ]
+  ],
+  "sources": [
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "US EPA: can chloraminated water be used for dialysis or aquariums? (archived)",
+    "https://19january2021snapshot.epa.gov/sites/static/files/2015-09/documents/can-chloraminated-chlorinated-water-be-used-for-dialysis-or-aquarium.pdf"
+   ],
+   [
+    "LADWP: improving water quality at home",
+    "https://www.ladwp.com/residential-services/water-quality/improving-water-quality-home"
+   ],
+   [
+    "LADWP drinking water quality reports",
+    "https://dwqr.ladwp.com/"
+   ],
+   [
+    "Burbank Water and Power: 2025 water quality report (Currents, June 2026)",
+    "https://www.burbankwaterandpower.com/documents/d/guest/bwp_currents_2025waterreport_web"
    ]
   ]
  },
