@@ -1,6 +1,6 @@
 # Los Angeles Home Water Guide — by AquaRemedy
 
-Plain, sourced answers to the questions Los Angeles homeowners ask about their tap water, from the team at [AquaRemedy](https://aquaremedyca.com/), a water treatment company in Sherman Oaks that tests, installs and services water softeners, whole house filtration, reverse osmosis drinking water and leak protection across Los Angeles, Ventura and Orange County.
+Plain, sourced answers to the questions Los Angeles homeowners ask about their tap water, from the team at [AquaRemedy](https://aquaremedyca.com/), a water treatment company in Sherman Oaks that tests home water and helps homeowners choose water softeners, whole house filtration, reverse osmosis drinking water and leak protection across Los Angeles, Ventura and Orange County.
 
 This repository is also the source of the website [aquaremedyca.com](https://aquaremedyca.com/).
 
