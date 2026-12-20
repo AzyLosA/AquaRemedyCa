@@ -13,16 +13,16 @@
 - [Dry skin and hair](https://aquaremedyca.com/equipment/skin-hair-issues)
 
 ## Guides
-- [Los Angeles tap water, explained](https://aquaremedyca.com/guides/los-angeles-water): suppliers, chloramine, hardness, pressure, what to test (with LADWP, EPA and California Plumbing Code sources)
-- [San Fernando Valley water, explained](https://aquaremedyca.com/guides/san-fernando-valley-water): which utility serves each Valley area (LADWP, Burbank, Glendale, San Fernando, Las Virgenes), San Fernando Basin groundwater and the 2026 North Hollywood treatment facilities, hard water, chloramine, pressure (sourced)
-- [Sherman Oaks water, explained](https://aquaremedyca.com/guides/sherman-oaks-water): LADWP supply and San Fernando Valley sources, hard water, chloramine, hillside water pressure and PRVs, what to test; our office is in Sherman Oaks (sourced)
-- [Burbank water, explained](https://aquaremedyca.com/guides/burbank-water): Burbank Water and Power supply, 2025 report hardness (286 mg/L, 16.7 gpg), chloramine, TDS, lead and PFAS results, what we install, what to test (sourced)
-- [Encino water, explained](https://aquaremedyca.com/guides/encino-water): LADWP supply, 2025 report hardness by Valley supply point (103-140 mg/L avg, about 6-8 gpg), chloramine 1.7 mg/L city-wide, TDS/pH/sodium, Encino Reservoir and microfiltration plant, hillside pressure, what we install, what to test (sourced)
-- [Chloramine in Los Angeles water, explained](https://aquaremedyca.com/guides/chloramine-los-angeles): who uses chloramine (LADWP, Burbank), why chlorine carbon filters miss it, whole house catalytic carbon (sizing, upflow no backwash, before the softener, media life), RO for drinking, aquariums and dialysis (EPA sources)
-- [Softener or salt-free conditioner?](https://aquaremedyca.com/guides/softener-vs-salt-free)
-- [Tank or tankless reverse osmosis?](https://aquaremedyca.com/guides/tank-vs-tankless-ro)
-- [High water pressure and PRVs](https://aquaremedyca.com/guides/water-pressure)
-- [Service area](https://aquaremedyca.com/guides/service-area)
+- [What's really coming out of your Los Angeles tap](https://aquaremedyca.com/guides/los-angeles-water): suppliers, chloramine, hardness, pressure, what to test (with LADWP, EPA and California Plumbing Code sources)
+- [Valley water leaves spots for a reason. Here's where it comes from](https://aquaremedyca.com/guides/san-fernando-valley-water): which utility serves each Valley area (LADWP, Burbank, Glendale, San Fernando, Las Virgenes), San Fernando Basin groundwater and the 2026 North Hollywood treatment facilities, hard water, chloramine, pressure (sourced)
+- [Sherman Oaks water: hard, chloraminated, and sometimes under too much pressure](https://aquaremedyca.com/guides/sherman-oaks-water): LADWP supply and San Fernando Valley sources, hard water, chloramine, hillside water pressure and PRVs, what to test; our office is in Sherman Oaks (sourced)
+- [Burbank's water is very hard. Here's what the city's own report says](https://aquaremedyca.com/guides/burbank-water): Burbank Water and Power supply, 2025 report hardness (286 mg/L, 16.7 gpg), chloramine, TDS, lead and PFAS results, what we install, what to test (sourced)
+- [Encino's water changes with the blend. Here's what LADWP measured](https://aquaremedyca.com/guides/encino-water): LADWP supply, 2025 report hardness by Valley supply point (103-140 mg/L avg, about 6-8 gpg), chloramine 1.7 mg/L city-wide, TDS/pH/sodium, Encino Reservoir and microfiltration plant, hillside pressure, what we install, what to test (sourced)
+- [That pool smell in your tap water is chloramine. Here's how to get it out](https://aquaremedyca.com/guides/chloramine-los-angeles): who uses chloramine (LADWP, Burbank), why chlorine carbon filters miss it, whole house catalytic carbon (sizing, upflow no backwash, before the softener, media life), RO for drinking, aquariums and dialysis (EPA sources)
+- [Softener or salt-free? They don't do the same job](https://aquaremedyca.com/guides/softener-vs-salt-free)
+- [Tank or tankless RO: what changes under your sink](https://aquaremedyca.com/guides/tank-vs-tankless-ro)
+- [When water pressure is too much of a good thing](https://aquaremedyca.com/guides/water-pressure)
+- [From Sherman Oaks to Orange County: where we work](https://aquaremedyca.com/guides/service-area)
 
 ## Facts
 - Every job starts with an in-home water test: hardness, chlorine/chloramine, pH, TDS, pressure.
