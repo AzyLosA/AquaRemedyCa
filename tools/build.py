@@ -91,7 +91,7 @@ def page(p):
 <meta property="og:description" content="{esc(p['desc'])}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/images/opt/{hero_f}-1600.webp">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <script type="application/ld+json">{json.dumps(svc_ld)}</script>
 <script type="application/ld+json">{json.dumps(crumbs_ld)}</script>
 <script type="application/ld+json">{json.dumps(faq_ld)}</script>
@@ -137,7 +137,7 @@ idx=f'''<!DOCTYPE html>
 <title>Water Guides for Los Angeles Homes | AquaRemedy</title>
 <meta name="description" content="Plain guides to Los Angeles tap water, chloramine, hard water, softeners, reverse osmosis and water pressure, with sources you can check.">
 <link rel="canonical" href="{SITE}/guides/">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <style>.article h1{{font-size:clamp(30px,3.2vw,38px)}}.article .glist{{list-style:none;margin:32px 0 0;padding:0}}.glist li{{border-top:1px solid var(--line)}}.glist li:last-child{{border-bottom:1px solid var(--line)}}.glist a{{display:block;padding:24px 0;color:inherit;text-decoration:none}}.glist h3{{margin-bottom:6px}}.glist p{{margin:0;color:var(--slate);font-size:16px}}.glist a:hover h3{{color:var(--water)}}</style>
 </head><body>
 {HEADER}
