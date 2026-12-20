@@ -7,8 +7,8 @@
   "h1": "Water softeners",
   "lead": "A softener removes the calcium and magnesium behind spots, scale and dry skin. We size it to your measured hardness and your household, then install it so it runs for years without attention.",
   "hero": [
-   "softener3",
-   "Water softener and brine tank installed by AquaRemedy beside a house, with new copper lines"
+   "p-softener-gravel",
+   "Brio softener and carbon filter installed by AquaRemedy on a pad beside the house"
   ],
   "body": [
    [
@@ -48,8 +48,8 @@
    [
     "img",
     [
-     "softener1",
-     "Softener and carbon tank installed next to tankless water heaters"
+     "p-softener-stairs",
+     "Softener and carbon filter installed next to outdoor stairs"
     ]
    ],
    [
@@ -102,8 +102,8 @@
   "h1": "Whole house filtration",
   "lead": "A whole house filter treats water where it enters the home, so every shower, sink and appliance gets filtered water. In Los Angeles the main job is removing chloramine.",
   "hero": [
-   "wholehouse1",
-   "Two whole house filtration tanks installed outside a home"
+   "p-drop-tanks",
+   "DROP softener and catalytic carbon filter installed on a white wall with new copper lines"
   ],
   "body": [
    [
@@ -138,8 +138,8 @@
    [
     "img",
     [
-     "wholehouse2",
-     "Whole house carbon filter and softener installed together"
+     "p-sediment-gauge",
+     "Whole house sediment filter with pressure gauge and copper lines"
     ]
    ],
    [
@@ -223,8 +223,8 @@
    [
     "img",
     [
-     "ro8",
-     "Kitchen sink with a dedicated reverse osmosis faucet"
+     "p-faucet-black",
+     "Matte black RO faucet next to the kitchen faucet"
     ]
    ],
    [
@@ -347,8 +347,8 @@
   "h1": "Hard water and scale",
   "lead": "White spots on glass, crust on shower heads and a water heater that loses efficiency all come from the same thing: calcium and magnesium in the water.",
   "hero": [
-   "softener3",
-   "Water softener installed to treat hard water"
+   "p-softener-garage",
+   "Water softener and carbon tank installed in a garage corner"
   ],
   "body": [
    [
@@ -422,8 +422,8 @@
   "h1": "Chlorine smell and bad taste",
   "lead": "If your tap water smells like a pool or tastes chemical, the cause is usually the disinfectant the utility adds. In much of Los Angeles that is chloramine.",
   "hero": [
-   "wholehouse3",
-   "Whole house carbon filter installed against a brick wall"
+   "wholehouse2",
+   "Whole house carbon filter and softener installed together"
   ],
   "body": [
    [
@@ -492,8 +492,8 @@
   "h1": "Dry skin and hair",
   "lead": "Many people notice their water first in the shower: tight, dry skin and hair that feels rough or dull. Two things in Los Angeles water usually cause it.",
   "hero": [
-   "wholehouse2",
-   "Whole house water treatment installed outside a home"
+   "p-sideyard-grey",
+   "Water softener with a grey tank jacket and copper lines along a side yard"
   ],
   "body": [
    [

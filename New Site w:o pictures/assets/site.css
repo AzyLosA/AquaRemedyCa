@@ -177,6 +177,7 @@ footer .fine a{display:inline}
 .article p,.article li{font-size:17px;line-height:1.65}
 .article .lead{font-size:21px;line-height:1.5}
 .article img{border-radius:var(--r-lg);margin:32px 0;width:100%;aspect-ratio:3/2;object-fit:cover}
+.article img.tall{aspect-ratio:3/4;max-width:440px;margin-left:auto;margin-right:auto;display:block}
 .article ul{padding-left:20px;margin:0 0 16px}
 .article li{margin:4px 0}
 .article .faq{margin-top:8px}
@@ -186,3 +187,21 @@ footer .fine a{display:inline}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (max-width:520px){.rv-t{flex-basis:100%;font-size:14px}.proof a.rv{font-size:14px;padding:5px 12px 5px 5px;gap:6px}.rvs{gap:8px}}
+
+/* any brand, same result (Azy 12/19/2026) */
+.result{border:1px solid var(--line);border-radius:var(--r-lg);padding:32px;margin-bottom:40px;background:linear-gradient(180deg,#f7fbff 0%,#fff 100%)}
+.result-title{font:600 15px/1.4 var(--display);color:var(--slate);margin:0 0 24px;text-transform:uppercase;letter-spacing:.06em}
+.result-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;margin:0 0 24px;padding:0}
+.result-nums li{display:flex;flex-direction:column;gap:4px}
+.result-nums b{font:600 64px/1 var(--display);color:var(--water);letter-spacing:-.02em}
+.result-nums span{font:600 17px/1.3 var(--display)}
+.result-nums small{color:var(--slate);font-size:14px}
+.result-note{color:var(--slate);font-size:15px;line-height:1.6;margin:0;max-width:52em}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px}
+.compare h3{font-size:19px;margin-bottom:12px}
+.compare ul{margin:0;padding:0;list-style:none}
+.compare li{padding:10px 0;border-top:1px solid var(--line);color:var(--slate);font-size:16px}
+.compare div:first-child li::before{content:"✓";color:var(--water);font-weight:700;margin-right:10px}
+.compare div:last-child li::before{content:"+";color:var(--slate);font-weight:700;margin-right:10px}
+.pitch{font:600 21px/1.4 var(--display);margin:0;max-width:34em}
+@media (max-width:760px){.result{padding:24px}.result-nums{grid-template-columns:1fr;gap:20px}.result-nums b{font-size:52px}.compare{grid-template-columns:1fr;gap:24px}.pitch{font-size:19px}}
