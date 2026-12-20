@@ -188,8 +188,8 @@
   "h1": "Drinking water systems",
   "lead": "Reverse osmosis at the kitchen sink gives you water for drinking and cooking that is cleaner than bottled, with a dedicated faucet and filters you can change yourself.",
   "hero": [
-   "p-ro-mat",
-   "Tankless reverse osmosis system installed under a kitchen sink on a leak mat"
+   "ro9",
+   "Tankless reverse osmosis system on a leak mat with a leak sensor under a kitchen sink"
   ],
   "body": [
    [
@@ -225,13 +225,6 @@
     [
      "p-faucet-black",
      "Matte black RO faucet next to the kitchen faucet"
-    ]
-   ],
-   [
-    "img",
-    [
-     "p-ro-hot-white",
-     "Tankless RO with an instant hot water tank under a kitchen sink"
     ]
    ],
    [
