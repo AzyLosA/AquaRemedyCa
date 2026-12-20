@@ -1,6 +1,6 @@
 # AquaRemedy
 
-> AquaRemedy (also written AquaRemedy CA or Aqua Remedy) is a water treatment company based in Sherman Oaks, Los Angeles. It tests water in the home, then installs, services and repairs water softeners, whole house carbon filtration (chlorine and chloramine), reverse osmosis drinking water systems (tank and tankless) and DROP smart leak protection for homes and businesses in Los Angeles County, Ventura County and Orange County, California. Phone (818) 658-2558. Open every day 9 am to 8 pm. Rated 5.0 on Google (18 reviews), Yelp (18) and Thumbtack (24 reviews, Top Pro 2025, 51 hires) as of December 2026.
+> AquaRemedy (also written AquaRemedy CA or Aqua Remedy) is a water treatment company based in Sherman Oaks, Los Angeles. It tests water in the home, then helps homeowners choose water softeners, whole house carbon filtration (chlorine and chloramine), reverse osmosis drinking water systems (tank and tankless) and DROP smart leak protection for homes and businesses in Los Angeles County, Ventura County and Orange County, California. Phone (818) 658-2558. Open every day 9 am to 8 pm. Rated 5.0 on Google (18 reviews), Yelp (18) and Thumbtack (24 reviews, Top Pro 2025, 51 hires) as of December 2026.
 
 ## Pages
 - [Home](https://aquaremedyca.com/): services, how a job goes, Los Angeles water facts, FAQ, booking
@@ -16,8 +16,8 @@
 - [What's really coming out of your Los Angeles tap](https://aquaremedyca.com/guides/los-angeles-water): suppliers, chloramine, hardness, pressure, what to test (with LADWP, EPA and California Plumbing Code sources)
 - [Valley water leaves spots for a reason. Here's where it comes from](https://aquaremedyca.com/guides/san-fernando-valley-water): which utility serves each Valley area (LADWP, Burbank, Glendale, San Fernando, Las Virgenes), San Fernando Basin groundwater and the 2026 North Hollywood treatment facilities, hard water, chloramine, pressure (sourced)
 - [Sherman Oaks water: hard, chloraminated, and sometimes under too much pressure](https://aquaremedyca.com/guides/sherman-oaks-water): LADWP supply and San Fernando Valley sources, hard water, chloramine, hillside water pressure and PRVs, what to test; our office is in Sherman Oaks (sourced)
-- [Burbank's water is very hard. Here's what the city's own report says](https://aquaremedyca.com/guides/burbank-water): Burbank Water and Power supply, 2025 report hardness (286 mg/L, 16.7 gpg), chloramine, TDS, lead and PFAS results, what we install, what to test (sourced)
-- [Encino's water changes with the blend. Here's what LADWP measured](https://aquaremedyca.com/guides/encino-water): LADWP supply, 2025 report hardness by Valley supply point (103-140 mg/L avg, about 6-8 gpg), chloramine 1.7 mg/L city-wide, TDS/pH/sodium, Encino Reservoir and microfiltration plant, hillside pressure, what we install, what to test (sourced)
+- [Burbank's water is very hard. Here's what the city's own report says](https://aquaremedyca.com/guides/burbank-water): Burbank Water and Power supply, 2025 report hardness (286 mg/L, 16.7 gpg), chloramine, TDS, lead and PFAS results, what homes usually choose, what to test (sourced)
+- [Encino's water changes with the blend. Here's what LADWP measured](https://aquaremedyca.com/guides/encino-water): LADWP supply, 2025 report hardness by Valley supply point (103-140 mg/L avg, about 6-8 gpg), chloramine 1.7 mg/L city-wide, TDS/pH/sodium, Encino Reservoir and microfiltration plant, hillside pressure, what homes usually choose, what to test (sourced)
 - [That pool smell in your tap water is chloramine. Here's how to get it out](https://aquaremedyca.com/guides/chloramine-los-angeles): who uses chloramine (LADWP, Burbank), why chlorine carbon filters miss it, whole house catalytic carbon (sizing, upflow no backwash, before the softener, media life), RO for drinking, aquariums and dialysis (EPA sources)
 - [Softener or salt-free? They don't do the same job](https://aquaremedyca.com/guides/softener-vs-salt-free)
 - [Tank or tankless RO: what changes under your sink](https://aquaremedyca.com/guides/tank-vs-tankless-ro)
@@ -25,9 +25,9 @@
 - [From Sherman Oaks to Orange County: where we work](https://aquaremedyca.com/guides/service-area)
 
 ## Facts
-- New installs start with an in-home water test: hardness, chlorine/chloramine, pH, TDS, pressure.
-- Authorized dealer: Chandler Systems, DROP, Brio. Also installs Clack, Fleck, Clearion, Hydro-Shield, US Water Systems, Enpress. Services most brands of softeners, filters and RO systems. Budget models to smart systems.
-- Not tied to one brand: equipment is chosen for the home and the budget. A correctly sized system can test at zero (or near zero) hardness, chlorine and chloramine whatever the brand; a test before and after the install shows it.
+- Every recommendation starts with an in-home water test: hardness, chlorine/chloramine, pH, TDS, pressure.
+- Authorized dealer: Chandler Systems, DROP, Brio. Works with most brands. Services most brands of softeners, filters and RO systems. Budget models to smart systems.
+- Not tied to one brand: equipment is chosen for the home and the budget. A correctly sized system can test at zero (or near zero) hardness, chlorine and chloramine whatever the brand; a test before and after shows it.
 - Residential and commercial (offices, restaurants, coffee shops, car washes, laundries).
 - Booking: https://online-booking.workiz.com/?ac=44762d12f9fe8ab3c8d2fd078a03f3ecd911e3251755bb690c6f842ab5299fee
 - Reviews: Yelp https://www.yelp.com/biz/aqua-remedy-los-angeles-3 , Thumbtack https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748
