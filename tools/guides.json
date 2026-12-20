@@ -265,6 +265,10 @@
    [
     "guides/burbank-water",
     "Burbank water, explained"
+   ],
+   [
+    "guides/encino-water",
+    "Encino water, explained"
    ]
   ],
   "sources": [
@@ -449,6 +453,10 @@
    [
     "guides/burbank-water",
     "Burbank water, explained"
+   ],
+   [
+    "guides/encino-water",
+    "Encino water, explained"
    ]
   ],
   "sources": [
@@ -631,6 +639,10 @@
    [
     "guides/service-area",
     "Where we work"
+   ],
+   [
+    "guides/encino-water",
+    "Encino water, explained"
    ]
   ],
   "sources": [
@@ -641,6 +653,202 @@
    [
     "Burbank Water and Power: water quality reports",
     "https://www.burbankwaterandpower.com/water-quality-reports"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "encino-water",
+  "dir": "guides",
+  "title": "Encino Water: Hard Water, Chloramine, Pressure and What to Install | AquaRemedy",
+  "h1": "Encino water, explained",
+  "desc": "A plain guide to tap water in Encino: LADWP supply, hardness and chloramine from LADWP's 2025 report, pressure in the hills south of Ventura Boulevard, the Encino Reservoir, and what to test before you buy a softener or filter.",
+  "lead": "Encino is next door to our Sherman Oaks office, and we install and service water systems here every month. Here is what is in Encino tap water, with numbers from LADWP's own report, and how to check your house.",
+  "hero": [
+   "p-softener-stone-carbon",
+   "Water softener and carbon filter tank installed side by side against a stone wall"
+  ],
+  "service": "Encino water guide",
+  "body": [
+   [
+    "h2",
+    "Who supplies your water"
+   ],
+   [
+    "p",
+    "Encino is a neighborhood of the City of Los Angeles, so homes here get water from LADWP. LADWP's 2025 drinking water quality report, published in July 2026, lists Encino among its San Fernando Valley communities."
+   ],
+   [
+    "h2",
+    "Where the water comes from"
+   ],
+   [
+    "p",
+    "LADWP lists three sources for Valley communities like Encino: the Los Angeles Aqueduct, local groundwater, and State Water Project water bought from the Metropolitan Water District. The report says the mix can change with operational needs and source availability, so the water at your tap is not the same all year."
+   ],
+   [
+    "p",
+    "The Encino Reservoir in the hills above Encino is part of LADWP's system. In the same hills, LADWP keeps the Encino Microfiltration Plant as a standby treatment plant; its 2021 recommissioning raised the permitted output from 6.5 to 10 million gallons per day."
+   ],
+   [
+    "h2",
+    "How hard is Encino water"
+   ],
+   [
+    "p",
+    "LADWP reports total hardness for each Valley supply point. In the 2025 report:"
+   ],
+   [
+    "ul",
+    [
+     "Los Angeles Aqueduct Filtration Plant: 103 mg/L average (about 6.0 gpg), range 96 to 117 mg/L",
+     "Northern Combined Wells (local groundwater): 115 mg/L average (about 6.7 gpg), range 78 to 151 mg/L",
+     "MWD Jensen Plant (imported water): 140 mg/L average (about 8.2 gpg), range 137 to 142 mg/L"
+    ]
+   ],
+   [
+    "p",
+    "On the USGS scale, 61 to 120 mg/L is moderately hard and 121 to 180 mg/L is hard, so Encino water swings between the two depending on the blend. In homes that shows up as white spots on glass and shower doors, crust on faucets, and scale in water heaters, tankless heaters and dishwashers. Because the blend changes, we measure hardness at your tap before sizing a softener."
+   ],
+   [
+    "h2",
+    "Chloramine"
+   ],
+   [
+    "p",
+    "LADWP disinfects with chloramine, chlorine combined with ammonia. The 2025 report lists a city-wide total chlorine residual of 1.7 mg/L on average (range 1.4 to 2), well under the EPA limit of 4 mg/L. It is safe to drink. If you want it out for taste, smell or showers, you need catalytic carbon sized for the whole house; a basic carbon cartridge is made mainly for chlorine."
+   ],
+   [
+    "h2",
+    "Other numbers in the report"
+   ],
+   [
+    "ul",
+    [
+     "Total dissolved solids: 234 to 297 mg/L average across the three Valley supply points (state limit 1,000)",
+     "pH: 7.7 to 8.3 average",
+     "Sodium: 39 to 48 mg/L average"
+    ]
+   ],
+   [
+    "h2",
+    "Water pressure in the hills"
+   ],
+   [
+    "p",
+    "Encino runs from the flat streets near the Sepulveda Basin up into the Santa Monica Mountains south of Ventura Boulevard. Street pressure differs across that range, and hillside homes can see high pressure. The California Plumbing Code requires a pressure reducing valve when static pressure is over 80 psi. We measure it before installing anything."
+   ],
+   [
+    "h2",
+    "What we usually install in Encino"
+   ],
+   [
+    "ul",
+    [
+     "A water softener for hardness, often with a catalytic carbon tank for chloramine",
+     "A whole house carbon filter alone, when taste and smell matter more than spots",
+     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking water",
+     "A pressure reducing valve where pressure is too high",
+     "A smart leak shutoff valve to protect the house"
+    ]
+   ],
+   [
+    "p",
+    "We also service and repair systems installed by other companies, and replace rental units when owners would rather own their equipment."
+   ],
+   [
+    "h2",
+    "What to test first"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total chlorine (chloramine)",
+     "pH and total dissolved solids",
+     "Static water pressure"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Who supplies water in Encino?",
+    "LADWP. Encino is part of the City of Los Angeles and is listed among LADWP's San Fernando Valley communities in its annual water quality report."
+   ],
+   [
+    "Is Encino water hard?",
+    "Moderately hard to hard. LADWP's 2025 report shows average hardness of 103 to 140 mg/L (about 6 to 8 grains per gallon) across the Valley supply points. Test at your tap, because the blend changes."
+   ],
+   [
+    "Does Encino water have chloramine?",
+    "Yes. LADWP uses chloramine; the 2025 city-wide average total chlorine residual was 1.7 mg/L. Catalytic carbon removes it."
+   ],
+   [
+    "Do I need a pressure reducing valve in Encino?",
+    "Only if static pressure is over 80 psi, the California Plumbing Code limit. Hillside homes south of Ventura Boulevard are more likely to need one. We measure it at the visit."
+   ],
+   [
+    "Does AquaRemedy work in Encino?",
+    "Yes. Our office is in Sherman Oaks, next to Encino, and we work across Los Angeles, Ventura and Orange counties."
+   ]
+  ],
+  "related": [
+   [
+    "guides/sherman-oaks-water",
+    "Sherman Oaks water, explained"
+   ],
+   [
+    "guides/san-fernando-valley-water",
+    "San Fernando Valley water, explained"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine in Los Angeles water"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "LADWP 2025 drinking water quality report (PDF, July 2026)",
+    "https://www.ladwp.com/sites/default/files/2026-07/2026_DWQR_Print_Rev2_Digital-remediated.pdf"
+   ],
+   [
+    "LADWP 2025 report: monitoring results by area",
+    "https://dwqr.ladwp.com/2025dwqr/monitoring-results"
+   ],
+   [
+    "California CEQA database: Encino Microfiltration Plant recommissioning (2021)",
+    "https://ceqanet.lci.ca.gov/2021030464"
    ],
    [
     "USGS: hardness of water",
@@ -1147,6 +1355,10 @@
    [
     "guides/san-fernando-valley-water",
     "San Fernando Valley water, explained"
+   ],
+   [
+    "guides/encino-water",
+    "Encino water, explained"
    ]
   ]
  }
