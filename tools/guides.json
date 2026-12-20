@@ -3,10 +3,11 @@
   "dir": "guides",
   "slug": "los-angeles-water",
   "service": "Los Angeles water guide",
-  "title": "Los Angeles Tap Water: Chloramine, Hardness and What to Test | AquaRemedy",
-  "desc": "A plain guide to Los Angeles tap water: who supplies it, why it contains chloramine, why it is hard, and what to test before buying a filter or softener.",
-  "h1": "Los Angeles tap water, explained",
-  "lead": "What comes out of your tap depends on who supplies it and where that water comes from. This guide covers the three things that matter most when choosing treatment: the disinfectant, the minerals and the pressure.",
+  "title": "What's in Los Angeles Tap Water: Chloramine, Hard Water and Pressure | AquaRemedy",
+  "desc": "Who supplies Los Angeles tap water, why it smells faintly of a pool, why it leaves spots on the glasses, and the four numbers worth checking before you buy a filter or softener.",
+  "h1": "What's really coming out of your Los Angeles tap",
+  "crumb": "Los Angeles tap water",
+  "lead": "Fill a glass at the kitchen sink in Los Angeles and you are drinking a blend: snowmelt from the Eastern Sierra, water pumped from under the Valley, and water imported from Northern California and the Colorado River. That blend explains most of what people notice at home.",
   "hero": [
    "p-faucet-marble",
    "Reverse osmosis faucet on a marble backsplash in a Los Angeles kitchen"
@@ -14,71 +15,71 @@
   "body": [
    [
     "h2",
-    "Who supplies your water"
+    "Start with your water bill"
    ],
    [
     "p",
-    "Inside the City of Los Angeles, water comes from LADWP. Many nearby cities and unincorporated areas are served by other utilities, such as Burbank, Glendale, Pasadena, Golden State Water or California Water Service. Your water bill shows which one serves you, and each publishes a yearly water quality report."
+    "Inside the City of Los Angeles, the water comes from LADWP. Step over a city line and that can change. Burbank, Glendale and Pasadena run their own utilities, and other areas are served by companies such as Golden State Water or California Water Service. The name on your bill tells you whose yearly water quality report to read."
    ],
    [
     "p",
-    "LADWP blends water from the Los Angeles Aqueduct, local groundwater and water imported by the Metropolitan Water District of Southern California. The mix changes through the year, which is one reason hardness and taste can change too."
+    "LADWP mixes water from the Los Angeles Aqueduct, local groundwater and supplies bought from the Metropolitan Water District of Southern California. The mix shifts through the year, which is why the taste and the spots on your shower door can change from one season to the next."
    ],
    [
     "h2",
-    "Chloramine"
+    "The faint pool smell"
    ],
    [
     "p",
-    "LADWP disinfects with chloramine, which forms when ammonia is added to chlorine. It lasts longer in the pipes than chlorine and produces fewer disinfection byproducts. The EPA considers water with chloramine at regulated levels safe for drinking, cooking and bathing."
+    "That smell is chloramine. LADWP adds ammonia to chlorine to make a disinfectant that lasts longer in miles of pipe and creates fewer byproducts. The EPA considers it safe for drinking, cooking and bathing at the levels utilities use."
    ],
    [
     "p",
-    "Many homeowners still choose to remove it for taste, smell and shower comfort. Chloramine is harder to remove than chlorine: it takes catalytic carbon with enough contact time, which means a filter sized to the home's flow, not a small cartridge."
+    "Plenty of people still want it gone, for the taste, the smell or how the shower feels. That is harder than it sounds. Chloramine slips through the kind of carbon made for chlorine. It takes catalytic carbon and enough contact time, which in practice means a tank sized for the whole house rather than a cartridge."
    ],
    [
     "h2",
-    "Hardness"
+    "The white spots"
    ],
    [
     "p",
-    "Imported and groundwater sources carry calcium and magnesium. Hard water leaves spots, scale on fixtures and scale inside water heaters. It is not considered a health risk, but it shortens the life of appliances and plumbing. Hardness varies by neighborhood and season, so the only reliable number is one measured at your tap."
+    "Both the imported water and the groundwater carry calcium and magnesium. You see them as spots on glasses and crust on faucets. You don't see the scale building inside the water heater. Hard water is not a health problem, but it shortens the life of appliances and plumbing. How hard it is depends on the neighborhood and the season, so the only number worth trusting is one taken at your own tap."
    ],
    [
     "h2",
-    "Pressure"
+    "The pressure nobody checks"
    ],
    [
     "p",
-    "Street pressure in hilly parts of Los Angeles can be high. The California Plumbing Code requires a pressure regulator where static pressure exceeds 80 psi. High pressure wears out valves, hoses and filters, so we measure it on every visit."
+    "In the hillier parts of the city, street pressure can run high. The California Plumbing Code calls for a pressure regulator once static pressure goes over 80 psi. Too much pressure quietly wears out valves, hoses and filters, so we put a gauge on it at every visit."
    ],
    [
     "h2",
-    "What to test before you buy anything"
+    "Before you buy anything, measure"
    ],
    [
     "ul",
     [
      "Hardness, in grains per gallon",
-     "Total chlorine (chloramine)",
+     "Total chlorine, which is how chloramine shows up on a test",
      "pH and total dissolved solids",
      "Static water pressure",
-     "Iron, if you see orange staining"
+     "Iron, if you see orange stains"
     ]
    ]
   ],
   "faq": [
    [
     "Is Los Angeles tap water safe to drink?",
-    "LADWP reports that its water meets all state and federal drinking water standards. Filtering is usually about taste, smell, hardness and comfort, not about meeting safety standards."
+    "LADWP reports that its water meets every state and federal drinking water standard. People who filter it are usually after better taste, less scale or a softer shower, not safety."
    ],
    [
-    "Does boiling remove chloramine?",
-    "Not effectively. Chloramine is more stable than chlorine and does not boil off quickly. Catalytic carbon or reverse osmosis removes it."
+    "Does boiling get rid of chloramine?",
+    "Not really. Chloramine is more stable than chlorine and doesn't boil off quickly. Catalytic carbon or reverse osmosis takes it out."
    ],
    [
-    "Why did my water taste change?",
-    "Utilities change their source mix during the year. A different blend can change hardness and taste."
+    "Why does my water taste different lately?",
+    "The utility probably changed its blend. A different mix of sources can change both the hardness and the taste."
    ]
   ],
   "sources": [
@@ -102,7 +103,7 @@
   "related": [
    [
     "guides/chloramine-los-angeles",
-    "Chloramine in Los Angeles water"
+    "Chloramine and how to remove it"
    ],
    [
     "whole-house",
@@ -118,7 +119,7 @@
    ],
    [
     "guides/san-fernando-valley-water",
-    "San Fernando Valley water, explained"
+    "San Fernando Valley water"
    ]
   ]
  },
@@ -126,10 +127,11 @@
   "dir": "guides",
   "slug": "san-fernando-valley-water",
   "service": "San Fernando Valley water guide",
-  "title": "San Fernando Valley Water: Hard Water, Chloramine and Who Supplies You | AquaRemedy",
-  "desc": "A plain guide to tap water in the San Fernando Valley: which utility serves Sherman Oaks, Encino, Studio City, Van Nuys, North Hollywood, Burbank and Glendale, why the water is hard, and what to test.",
-  "h1": "San Fernando Valley water, explained",
-  "lead": "We are based in Sherman Oaks, in the middle of the Valley. Here is what shapes the water in Valley homes, and how to find the numbers for your own street.",
+  "title": "San Fernando Valley Water: Who Supplies It and Why It's Hard | AquaRemedy",
+  "desc": "Which utility serves Sherman Oaks, Encino, Studio City, Van Nuys, North Hollywood, Burbank and Glendale, where Valley water comes from, why it is hard, and what to test.",
+  "h1": "Valley water leaves spots for a reason. Here's where it comes from",
+  "crumb": "San Fernando Valley water",
+  "lead": "Ask ten neighbors in the Valley about their water and you'll hear the same complaints: spots on the glasses, crust on the shower head, a hint of pool. We work out of Sherman Oaks, in the middle of it all, and the reasons are mostly the same from street to street. The supplier is not.",
   "hero": [
    "softener2",
    "Water softener and filter tanks installed in a garage by AquaRemedy"
@@ -137,67 +139,67 @@
   "body": [
    [
     "h2",
-    "Who supplies your water"
+    "One Valley, several water companies"
    ],
    [
     "p",
-    "Valley neighborhoods inside the City of Los Angeles, such as Sherman Oaks, Encino, Studio City, Van Nuys, North Hollywood, Reseda, Tarzana, Woodland Hills, Northridge and Chatsworth, get their water from LADWP."
+    "If you live in a Valley neighborhood that belongs to the City of Los Angeles, such as Sherman Oaks, Encino, Studio City, Van Nuys, North Hollywood, Reseda, Tarzana, Woodland Hills, Northridge or Chatsworth, your water comes from LADWP."
    ],
    [
     "p",
-    "Several Valley cities run their own water utilities: Burbank Water and Power, Glendale Water and Power, and the City of San Fernando. Calabasas, Hidden Hills and nearby areas are served by Las Virgenes Municipal Water District. Your water bill shows which utility serves you, and each one publishes a yearly water quality report."
+    "Some Valley cities run their own systems: Burbank Water and Power, Glendale Water and Power and the City of San Fernando. Calabasas, Hidden Hills and the areas around them get water from the Las Virgenes Municipal Water District. Your bill tells you which one is yours, and each publishes a water quality report every year."
    ],
    [
     "h2",
-    "Where Valley water comes from"
+    "Water from far away, and from right under your feet"
    ],
    [
     "p",
-    "LADWP blends Los Angeles Aqueduct water, water imported by the Metropolitan Water District, and local groundwater. Most of the city's groundwater comes from the San Fernando Basin, under the Valley itself; LADWP says it accounts for over 80 percent of the city's groundwater supply."
+    "LADWP blends Los Angeles Aqueduct water, water imported by the Metropolitan Water District and local groundwater. Most of the city's groundwater sits in the San Fernando Basin, under the Valley itself. LADWP says that basin supplies more than 80 percent of the city's groundwater."
    ],
    [
     "p",
-    "Parts of that basin were polluted by decades of industrial activity. In August 2026 LADWP opened the North Hollywood Central and North Hollywood West groundwater treatment facilities, which can treat up to 43 million gallons a day to drinking water standards, with a third facility at the Tujunga well field planned by 2027. As more local groundwater comes back into the mix, the blend at your tap can shift."
+    "Decades of industry polluted parts of it. In August 2026 LADWP opened two treatment plants in North Hollywood, North Hollywood Central and North Hollywood West, that can clean up to 43 million gallons a day to drinking water standards. A third, at the Tujunga well field, is planned by 2027. As more of that local water returns, the mix at your tap will shift."
    ],
    [
     "h2",
-    "Hard water"
+    "Why the spots keep coming back"
    ],
    [
     "p",
-    "Both imported water and Valley groundwater carry calcium and magnesium, so Valley water is hard. It leaves white spots on glass and fixtures, crust on shower heads and scale inside water heaters and tankless heaters. Burbank's 2025 water quality report, for example, lists an average hardness in the very hard range of the USGS scale. Hard water is not a health risk, but it shortens the life of appliances and plumbing."
+    "Imported water and Valley groundwater both carry calcium and magnesium. That is the white film on glass, the crust on the shower head and the scale inside water heaters and tankless heaters. Burbank's 2025 report, for one, puts its average hardness in the very hard range of the USGS scale. None of it is a health risk. It just wears out appliances and plumbing sooner."
    ],
    [
     "p",
-    "Hardness changes with the source blend and the season, so we measure it at your tap on every visit rather than guessing from a map."
+    "Because the blend changes with the season, we don't guess from a map. We measure hardness at the tap on every visit."
    ],
    [
     "h2",
-    "Chloramine"
+    "The pool smell"
    ],
    [
     "p",
-    "LADWP and Burbank both disinfect with chloramine, a mix of chlorine and ammonia that lasts longer in the pipes than chlorine alone. It is safe at regulated levels. Homeowners who want it out, for taste, smell or shower comfort, need catalytic carbon sized to the home's flow; a standard carbon cartridge removes chlorine much better than chloramine."
+    "LADWP and Burbank both disinfect with chloramine, chlorine bound to ammonia so it lasts longer in the pipes. It is safe at regulated levels. Getting it out for taste, smell or a nicer shower takes catalytic carbon sized for the house. An ordinary carbon cartridge handles chlorine far better than chloramine."
    ],
    [
     "h2",
-    "Water pressure"
+    "Hillside pressure"
    ],
    [
     "p",
-    "Street pressure varies across the Valley, and homes on hillsides can see high pressure. The California Plumbing Code requires a pressure reducing valve where static pressure is over 80 psi. High pressure wears out valves, hoses and treatment equipment, so we measure it before installing anything."
+    "Pressure varies across the Valley, and hillside homes often get more than they need. The California Plumbing Code requires a pressure reducing valve when static pressure tops 80 psi. Too much pressure wears out valves, hoses and treatment equipment, so we check it before we install anything."
    ],
    [
     "h2",
-    "What we usually install in the Valley"
+    "What Valley homes usually end up with"
    ],
    [
     "ul",
     [
-     "A water softener for hardness, often paired with a catalytic carbon tank for chloramine",
-     "A whole house carbon filter alone, when taste and smell matter more than spots",
-     "Reverse osmosis at the kitchen sink for drinking and cooking water",
-     "A pressure reducing valve where pressure is too high",
+     "A water softener for the hardness, often next to a catalytic carbon tank for the chloramine",
+     "A whole house carbon filter on its own, when taste and smell bother people more than spots",
+     "Reverse osmosis at the kitchen sink for drinking and cooking",
+     "A pressure reducing valve where the pressure is too high",
      "A smart leak shutoff valve to protect the house"
     ]
    ],
@@ -209,7 +211,7 @@
     "ul",
     [
      "Hardness, in grains per gallon",
-     "Total chlorine (chloramine)",
+     "Total chlorine, which is how chloramine shows up on a test",
      "pH and total dissolved solids",
      "Static water pressure"
     ]
@@ -218,29 +220,29 @@
   "faq": [
    [
     "Is San Fernando Valley water hard?",
-    "Yes. Both the imported water and the local groundwater used in the Valley contain calcium and magnesium. The exact hardness depends on your utility and the current source blend, so test at your tap."
+    "Yes. The imported water and the local groundwater both carry calcium and magnesium. How hard it is at your house depends on your utility and the current blend, so test at the tap."
    ],
    [
     "Who supplies water in Sherman Oaks, Encino and Studio City?",
-    "LADWP, because these neighborhoods are part of the City of Los Angeles. Burbank, Glendale, San Fernando and Calabasas have their own water providers."
+    "LADWP, because all three are part of the City of Los Angeles. Burbank, Glendale, San Fernando and Calabasas have their own water providers."
    ],
    [
     "Do I need a softener and a carbon filter?",
-    "A softener handles hardness; catalytic carbon handles chloramine taste and smell. Many Valley homes want both, but a water test shows whether you need one, the other, or both."
+    "A softener deals with hardness. Catalytic carbon deals with the chloramine taste and smell. Many Valley homes want both, but a water test tells you whether you need one, the other or both."
    ],
    [
     "Is Valley groundwater safe?",
-    "Utilities treat groundwater to meet state and federal drinking water standards before it reaches homes, and report results every year in their water quality reports."
+    "Utilities treat groundwater to state and federal drinking water standards before it reaches homes, and they publish the results every year."
    ]
   ],
   "related": [
    [
     "guides/chloramine-los-angeles",
-    "Chloramine in Los Angeles water"
+    "Chloramine and how to remove it"
    ],
    [
     "guides/sherman-oaks-water",
-    "Sherman Oaks water, explained"
+    "Sherman Oaks water"
    ],
    [
     "softener",
@@ -252,7 +254,7 @@
    ],
    [
     "guides/los-angeles-water",
-    "Los Angeles tap water, explained"
+    "Los Angeles tap water"
    ],
    [
     "guides/water-pressure",
@@ -264,11 +266,11 @@
    ],
    [
     "guides/burbank-water",
-    "Burbank water, explained"
+    "Burbank water"
    ],
    [
     "guides/encino-water",
-    "Encino water, explained"
+    "Encino water"
    ]
   ],
   "sources": [
@@ -309,10 +311,11 @@
  {
   "slug": "sherman-oaks-water",
   "dir": "guides",
-  "title": "Sherman Oaks Water: Hard Water, Chloramine, Pressure and What to Install | AquaRemedy",
-  "h1": "Sherman Oaks water, explained",
-  "desc": "A plain guide to tap water in Sherman Oaks: who supplies it (LADWP), where it comes from, hard water, chloramine, water pressure on the hillside streets, and what to test before you buy a softener or filter.",
-  "lead": "Our office is on Ventura Boulevard in Sherman Oaks, so this is our home neighborhood. Here is what shapes the water in Sherman Oaks homes and how to check the numbers for your own house.",
+  "title": "Sherman Oaks Water: Hard Water, Chloramine and Hillside Pressure | AquaRemedy",
+  "h1": "Sherman Oaks water: hard, chloraminated, and sometimes under too much pressure",
+  "crumb": "Sherman Oaks water",
+  "desc": "What shapes tap water in Sherman Oaks: LADWP's three Valley sources, hard water, chloramine, high pressure on the hillside streets south of Ventura, and what to test before buying a softener or filter.",
+  "lead": "Our office is on Ventura Boulevard, so Sherman Oaks is home turf. The calls we get from neighbors here sound alike: spots that won't wipe off, a shower head that clogs, a water heater that gave up early. Here's what's behind them, and how to check your own house.",
   "hero": [
    "p-faucet-brass",
    "Bronze RO faucet installed next to the kitchen faucet"
@@ -321,69 +324,69 @@
   "body": [
    [
     "h2",
-    "Who supplies your water"
+    "Your water comes from LADWP"
    ],
    [
     "p",
-    "Sherman Oaks is a neighborhood of the City of Los Angeles, so homes here get their water from LADWP, the Los Angeles Department of Water and Power. LADWP publishes a drinking water quality report every year and reports results for the San Fernando Valley area separately from the rest of the city."
+    "Sherman Oaks is part of the City of Los Angeles, so homes here are served by LADWP, the Los Angeles Department of Water and Power. Every year LADWP publishes a water quality report, and it reports the San Fernando Valley separately from the rest of the city."
    ],
    [
     "h2",
-    "Where the water comes from"
+    "Three sources, one tap"
    ],
    [
     "p",
-    "LADWP's San Fernando Valley results come from three supply points: the Los Angeles Aqueduct Filtration Plant, the Northern Combined Wells (local groundwater), and the Metropolitan Water District's Jensen plant (imported water). The share of each changes with the season and the year, so the water at your tap is not always the same."
+    "LADWP's Valley results come from three places: the Los Angeles Aqueduct Filtration Plant, the Northern Combined Wells that pump local groundwater, and the Metropolitan Water District's Jensen plant, which treats imported water. How much comes from each changes with the season and the year. The water at your tap in August may not be the water you had in March."
    ],
    [
     "p",
-    "Much of the city's groundwater comes from the San Fernando Basin under the Valley. In August 2026 LADWP opened two new groundwater treatment facilities in North Hollywood, so more local groundwater can return to the mix in the coming years."
+    "Much of the city's groundwater comes from the San Fernando Basin under the Valley. LADWP opened two new treatment plants in North Hollywood in August 2026, so more of that local water can return to the mix over the next few years."
    ],
    [
     "h2",
-    "Hard water"
+    "Where the spots come from"
    ],
    [
     "p",
-    "Valley water carries calcium and magnesium. In Sherman Oaks homes that shows up as white spots on glass and shower doors, crust on faucets and shower heads, and scale inside water heaters, tankless heaters and dishwashers. Hard water is not a health risk, but it shortens the life of appliances and plumbing."
+    "Valley water carries calcium and magnesium. In Sherman Oaks homes that means white spots on glass and shower doors, crust on faucets and shower heads, and scale inside water heaters, tankless heaters and dishwashers. It won't hurt you. It will shorten the life of the appliances."
    ],
    [
     "p",
-    "Because the source blend changes, we measure hardness at your tap on every visit instead of quoting a number from a map. That number decides the softener size and salt setting."
+    "Since the blend keeps changing, we test hardness at your tap at every visit instead of quoting a number off a map. That reading decides how big the softener should be and how it is set."
    ],
    [
     "h2",
-    "Chloramine"
+    "The chlorine smell that isn't quite chlorine"
    ],
    [
     "p",
-    "LADWP disinfects with chloramine, a mix of chlorine and ammonia that lasts longer in the pipes than chlorine alone. It is safe at regulated levels. If you want it out for taste, smell or shower comfort, you need catalytic carbon sized to the flow of the whole house; a basic carbon cartridge removes chlorine much better than chloramine."
+    "LADWP disinfects with chloramine, chlorine combined with ammonia so it survives the long trip through the pipes. It is safe at regulated levels. To get it out for taste, smell or showers you need catalytic carbon sized for the whole house. A basic carbon cartridge catches chlorine much better than chloramine."
    ],
    [
     "h2",
-    "Water pressure on the hillside streets"
+    "Up in the hills, pressure climbs"
    ],
    [
     "p",
-    "Sherman Oaks runs from the flat streets north of Ventura Boulevard up into the Santa Monica Mountains to the south. Street pressure differs across that range, and homes on hillsides can see high pressure. The California Plumbing Code requires a pressure reducing valve when static pressure is over 80 psi. High pressure wears out valves, hoses and treatment equipment, so we measure it before installing anything."
+    "Sherman Oaks runs from the flat blocks north of Ventura Boulevard up into the Santa Monica Mountains. Street pressure changes along the way, and hillside homes can get a lot of it. The California Plumbing Code requires a pressure reducing valve once static pressure goes over 80 psi. High pressure wears out valves, hoses and treatment equipment, so we measure it before we install anything."
    ],
    [
     "h2",
-    "What we usually install in Sherman Oaks"
+    "What we put in most often here"
    ],
    [
     "ul",
     [
-     "A water softener for hardness, often paired with a catalytic carbon tank for chloramine",
+     "A water softener for hardness, often next to a catalytic carbon tank for chloramine",
      "A whole house carbon filter alone, when taste and smell matter more than spots",
-     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking water",
-     "A pressure reducing valve where pressure is too high",
+     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking",
+     "A pressure reducing valve where the pressure runs high",
      "A smart leak shutoff valve to protect the house"
     ]
    ],
    [
     "p",
-    "We also service and repair systems installed by other companies, and replace rental units when owners would rather own their equipment."
+    "We also service and repair systems other companies installed, and swap out rental units for owners who would rather own their equipment."
    ],
    [
     "h2",
@@ -393,7 +396,7 @@
     "ul",
     [
      "Hardness, in grains per gallon",
-     "Total chlorine (chloramine)",
+     "Total chlorine, which is how chloramine shows up on a test",
      "pH and total dissolved solids",
      "Static water pressure"
     ]
@@ -402,19 +405,19 @@
   "faq": [
    [
     "Who supplies water in Sherman Oaks?",
-    "LADWP. Sherman Oaks is part of the City of Los Angeles, and LADWP reports water quality for the San Fernando Valley area every year."
+    "LADWP. Sherman Oaks is part of the City of Los Angeles, and LADWP reports Valley water quality every year."
    ],
    [
     "Is Sherman Oaks water hard?",
-    "Yes, Valley water contains calcium and magnesium. The exact hardness depends on the current source blend, so test at your tap before choosing a softener size."
+    "Yes. Valley water carries calcium and magnesium. Exactly how hard depends on the current blend, so test at your tap before choosing a softener size."
    ],
    [
     "Does Sherman Oaks water have chloramine?",
-    "Yes. LADWP uses chloramine as its disinfectant. Catalytic carbon removes it; standard carbon cartridges are made mainly for chlorine."
+    "Yes. LADWP disinfects with chloramine. Catalytic carbon removes it; ordinary carbon cartridges are made mainly for chlorine."
    ],
    [
     "Do I need a pressure reducing valve?",
-    "Only if your static pressure is over 80 psi, the limit in the California Plumbing Code. Hillside homes are more likely to need one. We measure it at the visit."
+    "Only if static pressure is over 80 psi, the limit in the California Plumbing Code. Hillside homes are more likely to need one. We measure it at the visit."
    ],
    [
     "Is AquaRemedy local to Sherman Oaks?",
@@ -424,7 +427,7 @@
   "related": [
    [
     "guides/chloramine-los-angeles",
-    "Chloramine in Los Angeles water"
+    "Chloramine and how to remove it"
    ],
    [
     "softener",
@@ -440,7 +443,7 @@
    ],
    [
     "guides/san-fernando-valley-water",
-    "San Fernando Valley water, explained"
+    "San Fernando Valley water"
    ],
    [
     "guides/water-pressure",
@@ -452,11 +455,11 @@
    ],
    [
     "guides/burbank-water",
-    "Burbank water, explained"
+    "Burbank water"
    ],
    [
     "guides/encino-water",
-    "Encino water, explained"
+    "Encino water"
    ]
   ],
   "sources": [
@@ -493,10 +496,11 @@
  {
   "slug": "burbank-water",
   "dir": "guides",
-  "title": "Burbank Water: Hardness, Chloramine and What to Install | AquaRemedy",
-  "h1": "Burbank water, explained",
-  "desc": "A plain guide to tap water in Burbank: who supplies it (Burbank Water and Power), how hard it is by the 2025 report, chloramine, and what to test before you buy a softener or filter.",
-  "lead": "Burbank has its own water utility, so Burbank homes do not get LADWP water. Here is what Burbank Water and Power's 2025 report says, and what those numbers mean for a softener or filter.",
+  "title": "Burbank Water: How Hard It Is and What the City's Report Says | AquaRemedy",
+  "h1": "Burbank's water is very hard. Here's what the city's own report says",
+  "crumb": "Burbank water",
+  "desc": "Burbank Water and Power's 2025 water quality report in plain words: hardness of 16.7 grains per gallon, chloramine, TDS, lead and PFAS results, and what that means for a softener or filter.",
+  "lead": "Burbank doesn't buy its tap water from LADWP. The city runs its own utility, and its latest report has one number that explains the crusty shower heads all over town: an average hardness of 16.7 grains per gallon.",
   "hero": [
    "p-ro-tank-mat",
    "Tank reverse osmosis system on a leak mat under a kitchen sink"
@@ -505,31 +509,31 @@
   "body": [
    [
     "h2",
-    "Who supplies your water"
+    "Your own city utility"
    ],
    [
     "p",
-    "Burbank Water and Power (BWP), a city-owned utility, supplies drinking water to Burbank. BWP publishes a water quality report every year; the 2025 report came out in its June 2026 Currents newsletter. If you live in Burbank, use that report, not LADWP's."
+    "Burbank Water and Power, or BWP, is owned by the city and supplies Burbank's drinking water. It publishes a water quality report every year. The 2025 edition ran in its June 2026 Currents newsletter. If you live in Burbank, that is the report to read, not LADWP's."
    ],
    [
     "h2",
-    "Where the water comes from"
+    "Imported water, plus cleaned-up groundwater"
    ],
    [
     "p",
-    "BWP's 2025 report says Burbank relies on imported water from the Metropolitan Water District of Southern California, blended with local groundwater that is treated at the Burbank Operable Unit before it enters the system."
+    "According to the 2025 report, Burbank relies on water imported by the Metropolitan Water District of Southern California, blended with local groundwater treated at the Burbank Operable Unit before it goes into the system."
    ],
    [
     "h2",
-    "How hard is Burbank water"
+    "How hard is it, really?"
    ],
    [
     "p",
-    "BWP's 2025 report lists average hardness of 286 mg/L (ppm), which the report gives as 16.7 grains per gallon, with a range of 148 to 300 mg/L. On the USGS scale anything over 180 mg/L is very hard. In homes that means white spots on glass and shower doors, crust on faucets and shower heads, and scale inside water heaters, tankless heaters and dishwashers."
+    "BWP's 2025 report puts average hardness at 286 mg/L, which it lists as 16.7 grains per gallon, with a range of 148 to 300 mg/L. The USGS calls anything over 180 mg/L very hard. At home that looks like white spots on glass and shower doors, crust on faucets and shower heads, and scale inside water heaters, tankless heaters and dishwashers."
    ],
    [
     "p",
-    "Hardness is not a health risk, but it shortens the life of appliances and plumbing. Because the blend changes, we still measure hardness at your tap before sizing a softener."
+    "Hardness won't make you sick, but it shortens the life of appliances and plumbing. The blend can change, so we still test at your tap before sizing a softener."
    ],
    [
     "h2",
@@ -537,16 +541,16 @@
    ],
    [
     "p",
-    "BWP disinfects with chloramine, a mix of chlorine and ammonia that lasts longer in the pipes than chlorine alone. The 2025 report lists a running annual average of 2.1 mg/L, under the 4.0 mg/L limit. To take it out for taste, smell or shower comfort you need catalytic carbon sized to the flow of the whole house; a basic carbon cartridge removes chlorine much better than chloramine."
+    "BWP disinfects with chloramine, chlorine bound to ammonia so it lasts longer in the pipes. The 2025 report lists a running annual average of 2.1 mg/L, under the 4.0 mg/L limit. Taking it out for taste, smell or showers calls for catalytic carbon sized for the whole house. A basic carbon cartridge handles chlorine much better than chloramine."
    ],
    [
     "h2",
-    "Other numbers in the 2025 report"
+    "The rest of the report"
    ],
    [
     "ul",
     [
-     "Total dissolved solids: 448 mg/L average",
+     "Total dissolved solids: 448 mg/L on average",
      "pH: 8.4",
      "Sodium: 38 mg/L",
      "Lead: not detected at the 90th percentile of homes sampled, and BWP reports no lead service lines",
@@ -555,25 +559,25 @@
    ],
    [
     "p",
-    "All of these meet state and federal standards. Read the full report for every result and its limit."
+    "All of it meets state and federal standards. The full report lists every result next to its limit."
    ],
    [
     "h2",
-    "What we usually install in Burbank"
+    "What Burbank homes usually get"
    ],
    [
     "ul",
     [
-     "A water softener for hardness, often paired with a catalytic carbon tank for chloramine",
+     "A water softener for the hardness, often with a catalytic carbon tank for the chloramine",
      "A whole house carbon filter alone, when taste and smell matter more than spots",
-     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking water",
-     "A pressure reducing valve where static pressure is over 80 psi, the California Plumbing Code limit",
+     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking",
+     "A pressure reducing valve where static pressure tops 80 psi, the California Plumbing Code limit",
      "A smart leak shutoff valve to protect the house"
     ]
    ],
    [
     "p",
-    "We also service and repair systems installed by other companies, and replace rental units when owners would rather own their equipment."
+    "We also service and repair systems other companies installed, and replace rental units for owners who would rather own their equipment."
    ],
    [
     "h2",
@@ -583,7 +587,7 @@
     "ul",
     [
      "Hardness, in grains per gallon",
-     "Total chlorine (chloramine)",
+     "Total chlorine, which is how chloramine shows up on a test",
      "pH and total dissolved solids",
      "Static water pressure"
     ]
@@ -592,29 +596,29 @@
   "faq": [
    [
     "Who supplies water in Burbank?",
-    "Burbank Water and Power (BWP), the city's own utility. It publishes a water quality report every year."
+    "Burbank Water and Power, the city's own utility. It publishes a water quality report every year."
    ],
    [
     "How hard is Burbank water?",
-    "BWP's 2025 report lists an average of 286 mg/L, or 16.7 grains per gallon, which is very hard on the USGS scale. Test at your tap before choosing a softener size."
+    "BWP's 2025 report lists an average of 286 mg/L, or 16.7 grains per gallon. That is very hard on the USGS scale. Test at your tap before choosing a softener size."
    ],
    [
     "Does Burbank water have chloramine?",
-    "Yes. BWP uses chloramine as its disinfectant; the 2025 report lists a 2.1 mg/L annual average. Catalytic carbon removes it."
+    "Yes. BWP disinfects with chloramine; the 2025 report lists a 2.1 mg/L annual average. Catalytic carbon removes it."
    ],
    [
     "Is Burbank tap water safe to drink?",
-    "BWP's 2025 report shows its water meets state and federal drinking water standards. Softeners and filters are about scale, taste, smell and comfort."
+    "BWP's 2025 report shows its water meets state and federal standards. Softeners and filters are about scale, taste, smell and comfort."
    ],
    [
     "Does AquaRemedy work in Burbank?",
-    "Yes. Our office is in Sherman Oaks, next to Burbank, and we work across Los Angeles, Ventura and Orange counties."
+    "Yes. Our office is in Sherman Oaks, next door, and we work across Los Angeles, Ventura and Orange counties."
    ]
   ],
   "related": [
    [
     "guides/chloramine-los-angeles",
-    "Chloramine in Los Angeles water"
+    "Chloramine and how to remove it"
    ],
    [
     "softener",
@@ -630,11 +634,11 @@
    ],
    [
     "guides/san-fernando-valley-water",
-    "San Fernando Valley water, explained"
+    "San Fernando Valley water"
    ],
    [
     "guides/sherman-oaks-water",
-    "Sherman Oaks water, explained"
+    "Sherman Oaks water"
    ],
    [
     "guides/service-area",
@@ -642,7 +646,7 @@
    ],
    [
     "guides/encino-water",
-    "Encino water, explained"
+    "Encino water"
    ]
   ],
   "sources": [
@@ -671,10 +675,11 @@
  {
   "slug": "encino-water",
   "dir": "guides",
-  "title": "Encino Water: Hard Water, Chloramine, Pressure and What to Install | AquaRemedy",
-  "h1": "Encino water, explained",
-  "desc": "A plain guide to tap water in Encino: LADWP supply, hardness and chloramine from LADWP's 2025 report, pressure in the hills south of Ventura Boulevard, the Encino Reservoir, and what to test before you buy a softener or filter.",
-  "lead": "Encino is next door to our Sherman Oaks office, and we install and service water systems here every month. Here is what is in Encino tap water, with numbers from LADWP's own report, and how to check your house.",
+  "title": "Encino Water: Hardness, Chloramine and Hillside Pressure | AquaRemedy",
+  "h1": "Encino's water changes with the blend. Here's what LADWP measured",
+  "crumb": "Encino water",
+  "desc": "What's in Encino tap water according to LADWP's 2025 report: hardness from each Valley source, chloramine, TDS and sodium, the Encino Reservoir, and pressure in the hills south of Ventura.",
+  "lead": "Encino sits right next to our Sherman Oaks office, and we're in homes here every month. The water in your glass is not the same all year. LADWP blends three sources, and each one arrives with its own hardness.",
   "hero": [
    "p-softener-stone-carbon",
    "Water softener and carbon filter tank installed side by side against a stone wall"
@@ -683,31 +688,31 @@
   "body": [
    [
     "h2",
-    "Who supplies your water"
+    "LADWP serves Encino"
    ],
    [
     "p",
-    "Encino is a neighborhood of the City of Los Angeles, so homes here get water from LADWP. LADWP's 2025 drinking water quality report, published in July 2026, lists Encino among its San Fernando Valley communities."
+    "Encino is part of the City of Los Angeles, so its water comes from LADWP. The utility's 2025 water quality report, published in July 2026, lists Encino among its San Fernando Valley communities."
    ],
    [
     "h2",
-    "Where the water comes from"
+    "Three sources, mixed differently through the year"
    ],
    [
     "p",
-    "LADWP lists three sources for Valley communities like Encino: the Los Angeles Aqueduct, local groundwater, and State Water Project water bought from the Metropolitan Water District. The report says the mix can change with operational needs and source availability, so the water at your tap is not the same all year."
+    "For Valley communities like Encino, LADWP names three sources: the Los Angeles Aqueduct, local groundwater and State Water Project water bought from the Metropolitan Water District. The report says the mix can change with operations and with how much of each source is available."
    ],
    [
     "p",
-    "The Encino Reservoir in the hills above Encino is part of LADWP's system. In the same hills, LADWP keeps the Encino Microfiltration Plant as a standby treatment plant; its 2021 recommissioning raised the permitted output from 6.5 to 10 million gallons per day."
+    "Up in the hills, the Encino Reservoir is part of LADWP's system. Nearby, LADWP keeps the Encino Microfiltration Plant on standby. When it was recommissioned in 2021, its permitted output went from 6.5 to 10 million gallons a day."
    ],
    [
     "h2",
-    "How hard is Encino water"
+    "So how hard is it?"
    ],
    [
     "p",
-    "LADWP reports total hardness for each Valley supply point. In the 2025 report:"
+    "LADWP reports hardness for each Valley source separately. Here are the 2025 numbers:"
    ],
    [
     "ul",
@@ -719,7 +724,7 @@
    ],
    [
     "p",
-    "On the USGS scale, 61 to 120 mg/L is moderately hard and 121 to 180 mg/L is hard, so Encino water swings between the two depending on the blend. In homes that shows up as white spots on glass and shower doors, crust on faucets, and scale in water heaters, tankless heaters and dishwashers. Because the blend changes, we measure hardness at your tap before sizing a softener."
+    "The USGS calls 61 to 120 mg/L moderately hard and 121 to 180 mg/L hard. Encino water moves between the two depending on the blend. At home you see it as spots on glass and shower doors and crust on faucets, and you don't see the scale in the water heater, the tankless heater or the dishwasher. We test at your tap before sizing a softener for exactly that reason."
    ],
    [
     "h2",
@@ -727,27 +732,27 @@
    ],
    [
     "p",
-    "LADWP disinfects with chloramine, chlorine combined with ammonia. The 2025 report lists a city-wide total chlorine residual of 1.7 mg/L on average (range 1.4 to 2), well under the EPA limit of 4 mg/L. It is safe to drink. If you want it out for taste, smell or showers, you need catalytic carbon sized for the whole house; a basic carbon cartridge is made mainly for chlorine."
+    "LADWP disinfects with chloramine, chlorine combined with ammonia. Its 2025 report gives a city-wide average total chlorine residual of 1.7 mg/L, with a range of 1.4 to 2, well under the EPA limit of 4 mg/L. It is safe to drink. If you want it out for taste, smell or showers, you need catalytic carbon sized for the whole house. A basic carbon cartridge is built mainly for chlorine."
    ],
    [
     "h2",
-    "Other numbers in the report"
+    "A few more numbers from the report"
    ],
    [
     "ul",
     [
-     "Total dissolved solids: 234 to 297 mg/L average across the three Valley supply points (state limit 1,000)",
-     "pH: 7.7 to 8.3 average",
-     "Sodium: 39 to 48 mg/L average"
+     "Total dissolved solids: 234 to 297 mg/L on average across the three Valley sources (state limit 1,000)",
+     "pH: 7.7 to 8.3 on average",
+     "Sodium: 39 to 48 mg/L on average"
     ]
    ],
    [
     "h2",
-    "Water pressure in the hills"
+    "Pressure in the hills"
    ],
    [
     "p",
-    "Encino runs from the flat streets near the Sepulveda Basin up into the Santa Monica Mountains south of Ventura Boulevard. Street pressure differs across that range, and hillside homes can see high pressure. The California Plumbing Code requires a pressure reducing valve when static pressure is over 80 psi. We measure it before installing anything."
+    "Encino climbs from the flat streets near the Sepulveda Basin into the Santa Monica Mountains south of Ventura Boulevard. Street pressure changes with it, and hillside homes can get too much. The California Plumbing Code requires a pressure reducing valve once static pressure goes over 80 psi. We measure it before we install anything."
    ],
    [
     "h2",
@@ -758,14 +763,14 @@
     [
      "A water softener for hardness, often with a catalytic carbon tank for chloramine",
      "A whole house carbon filter alone, when taste and smell matter more than spots",
-     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking water",
-     "A pressure reducing valve where pressure is too high",
+     "Reverse osmosis at the kitchen sink, tank or tankless, for drinking and cooking",
+     "A pressure reducing valve where the pressure runs high",
      "A smart leak shutoff valve to protect the house"
     ]
    ],
    [
     "p",
-    "We also service and repair systems installed by other companies, and replace rental units when owners would rather own their equipment."
+    "We also service and repair systems other companies installed, and replace rental units for owners who would rather own their equipment."
    ],
    [
     "h2",
@@ -775,7 +780,7 @@
     "ul",
     [
      "Hardness, in grains per gallon",
-     "Total chlorine (chloramine)",
+     "Total chlorine, which is how chloramine shows up on a test",
      "pH and total dissolved solids",
      "Static water pressure"
     ]
@@ -784,15 +789,15 @@
   "faq": [
    [
     "Who supplies water in Encino?",
-    "LADWP. Encino is part of the City of Los Angeles and is listed among LADWP's San Fernando Valley communities in its annual water quality report."
+    "LADWP. Encino is part of the City of Los Angeles and appears among LADWP's San Fernando Valley communities in its yearly water quality report."
    ],
    [
     "Is Encino water hard?",
-    "Moderately hard to hard. LADWP's 2025 report shows average hardness of 103 to 140 mg/L (about 6 to 8 grains per gallon) across the Valley supply points. Test at your tap, because the blend changes."
+    "Moderately hard to hard. LADWP's 2025 report shows average hardness of 103 to 140 mg/L, about 6 to 8 grains per gallon, across the Valley sources. Test at your tap, because the blend changes."
    ],
    [
     "Does Encino water have chloramine?",
-    "Yes. LADWP uses chloramine; the 2025 city-wide average total chlorine residual was 1.7 mg/L. Catalytic carbon removes it."
+    "Yes. LADWP disinfects with chloramine; the 2025 city-wide average total chlorine residual was 1.7 mg/L. Catalytic carbon removes it."
    ],
    [
     "Do I need a pressure reducing valve in Encino?",
@@ -800,21 +805,21 @@
    ],
    [
     "Does AquaRemedy work in Encino?",
-    "Yes. Our office is in Sherman Oaks, next to Encino, and we work across Los Angeles, Ventura and Orange counties."
+    "Yes. Our office is in Sherman Oaks, next door, and we work across Los Angeles, Ventura and Orange counties."
    ]
   ],
   "related": [
    [
     "guides/sherman-oaks-water",
-    "Sherman Oaks water, explained"
+    "Sherman Oaks water"
    ],
    [
     "guides/san-fernando-valley-water",
-    "San Fernando Valley water, explained"
+    "San Fernando Valley water"
    ],
    [
     "guides/chloramine-los-angeles",
-    "Chloramine in Los Angeles water"
+    "Chloramine and how to remove it"
    ],
    [
     "softener",
@@ -867,10 +872,11 @@
  {
   "slug": "chloramine-los-angeles",
   "dir": "guides",
-  "title": "Chloramine in Los Angeles Tap Water: What It Is and How to Remove It | AquaRemedy",
-  "h1": "Chloramine in Los Angeles water, explained",
-  "desc": "Why LADWP and Burbank water contain chloramine, how it differs from chlorine, why most carbon filters miss it, and how a whole house catalytic carbon tank removes it.",
-  "lead": "Most Los Angeles homes get tap water disinfected with chloramine, not plain chlorine. It is safe to drink at regulated levels, but it is the usual cause of a pool smell and taste, and it takes a different filter to remove.",
+  "title": "Chloramine in Los Angeles Tap Water: Why Filters Miss It and How to Remove It | AquaRemedy",
+  "h1": "That pool smell in your tap water is chloramine. Here's how to get it out",
+  "crumb": "Chloramine",
+  "desc": "Why LADWP and Burbank water contain chloramine, how it differs from chlorine, why most carbon filters let it through, and how a whole house catalytic carbon tank removes it.",
+  "lead": "Most Los Angeles homes get water treated with chloramine, not plain chlorine. It is safe to drink. It is also the usual reason a glass of tap water smells faintly like a swimming pool, and the reason so many filters don't seem to help.",
   "hero": [
    "wholehouse3",
    "Whole house catalytic carbon filter and softener installed by AquaRemedy in Los Angeles"
@@ -879,11 +885,11 @@
   "body": [
    [
     "h2",
-    "What chloramine is"
+    "What it is"
    ],
    [
     "p",
-    "Chloramine is a disinfectant that most often forms when a utility adds ammonia to chlorine. The US EPA says it lasts longer in the pipes than chlorine, that utilities have used it since the 1930s, and that more than one in five Americans drink water treated with it. Water with chloramine that meets EPA standards is safe for drinking, cooking and bathing."
+    "Chloramine usually forms when a utility adds ammonia to chlorine. According to the US EPA, it lasts longer in the pipes than chlorine, utilities have used it since the 1930s, and more than one in five Americans drink water treated with it. Water with chloramine that meets EPA standards is safe for drinking, cooking and bathing."
    ],
    [
     "h2",
@@ -892,44 +898,44 @@
    [
     "ul",
     [
-     "LADWP, which serves the City of Los Angeles including the San Fernando Valley, disinfects with chloramine",
-     "Burbank Water and Power uses chloramine too; its 2025 report lists a 2.1 mg/L annual average, under the 4.0 mg/L limit",
-     "Other cities have their own utilities: check your annual water quality report, or ask us to test at your tap"
+     "LADWP, which serves the City of Los Angeles including the Valley, disinfects with chloramine",
+     "Burbank Water and Power does too; its 2025 report lists a 2.1 mg/L annual average, under the 4.0 mg/L limit",
+     "Other cities run their own utilities, so check your yearly water quality report or ask us to test at your tap"
     ]
    ],
    [
     "h2",
-    "Why many filters miss it"
+    "Why your filter may not be doing much"
    ],
    [
     "p",
-    "Chloramine is more stable than chlorine. It does not boil off or fade in an open pitcher the way chlorine does, and carbon made for chlorine lets much of it through. Removing it takes catalytic carbon with enough contact time, which means a tank sized to the flow of the house, not a small cartridge."
+    "Chloramine is more stable than chlorine. It won't boil off, and it won't fade if you leave a pitcher on the counter. Carbon made for chlorine lets much of it pass. Getting it out takes catalytic carbon and enough contact time, which means a tank sized to the flow of the house, not a small cartridge."
    ],
    [
     "h2",
-    "How we remove it for the whole house"
+    "How we take it out of the whole house"
    ],
    [
     "ul",
     [
      "A sediment pre-filter first, so the carbon bed stays clean",
      "A tank of catalytic coconut carbon: 1 cubic foot for most homes, 1.5 cubic feet for large homes or large systems",
-     "Upflow design with no backwash: no drain line, no electricity, no wasted water",
-     "Installed before the softener, so the softener resin also gets water without chloramine",
+     "An upflow design with no backwash, so no drain line, no electricity and no wasted water",
+     "Installed ahead of the softener, so the softener resin gets water without chloramine too",
      "A bypass valve, so the tank can be serviced without shutting off the house"
     ]
    ],
    [
     "p",
-    "In Los Angeles city water the carbon usually lasts about 5 to 6 years; then we replace the media in the same tank."
+    "On Los Angeles city water the carbon usually lasts about 5 to 6 years. Then we replace the media in the same tank."
    ],
    [
     "h2",
-    "Drinking water"
+    "For the water you drink"
    ],
    [
     "p",
-    "A whole house carbon tank removes chloramine taste and smell but not dissolved minerals and salts. For drinking and cooking, most homes add reverse osmosis at the kitchen sink, which includes its own carbon stages."
+    "A whole house carbon tank removes the chloramine taste and smell. It does not remove dissolved minerals and salts. For drinking and cooking, most homes add reverse osmosis at the kitchen sink, which has carbon stages of its own."
    ],
    [
     "h2",
@@ -937,7 +943,7 @@
    ],
    [
     "p",
-    "The EPA says chloramine must be removed or neutralized before water goes into an aquarium, because it harms fish through the gills, and before it is used in a kidney dialysis machine. Dialysis patients can still drink chloraminated water. For aquariums, use a conditioner made for chloramine; for home dialysis, follow your clinic's instructions."
+    "The EPA says chloramine has to be removed or neutralized before water goes into an aquarium, because it harms fish through the gills, and before it is used in a kidney dialysis machine. Dialysis patients can still drink chloraminated water. For aquariums, use a conditioner made for chloramine. For home dialysis, follow your clinic's instructions."
    ],
    [
     "h2",
@@ -946,8 +952,8 @@
    [
     "ul",
     [
-     "Total chlorine, which shows chloramine (free chlorine alone does not)",
-     "Hardness, to see whether you also need a softener",
+     "Total chlorine, which shows chloramine (a free chlorine test alone won't)",
+     "Hardness, to see whether you need a softener as well",
      "Water pressure, before adding any tank to the line"
     ]
    ]
@@ -955,27 +961,27 @@
   "faq": [
    [
     "Does Los Angeles tap water have chloramine?",
-    "Yes. LADWP disinfects with chloramine, and so does Burbank Water and Power. Other cities in the area have their own utilities; their annual reports say which disinfectant they use."
+    "Yes. LADWP disinfects with chloramine, and so does Burbank Water and Power. Other cities nearby have their own utilities, and their yearly reports say which disinfectant they use."
    ],
    [
     "Is chloramine safe?",
-    "The EPA says water with chloramine that meets its standards is safe for drinking, cooking and bathing. People remove it for taste, smell and shower comfort, and it must be removed for aquariums and dialysis machines."
+    "The EPA says water with chloramine that meets its standards is safe for drinking, cooking and bathing. People remove it for taste, smell and shower comfort, and it has to be removed for aquariums and dialysis machines."
    ],
    [
     "Does a regular carbon filter remove chloramine?",
-    "Not well. Carbon made for chlorine lets much of the chloramine through. Catalytic carbon with enough contact time is made for it."
+    "Not well. Carbon made for chlorine lets much of it through. Catalytic carbon with enough contact time is made for the job."
    ],
    [
     "Does boiling or letting water sit remove chloramine?",
-    "Not effectively. Chloramine is more stable than chlorine and does not boil off or evaporate quickly."
+    "Not effectively. Chloramine is more stable than chlorine and doesn't boil off or evaporate quickly."
    ],
    [
     "Does a water softener remove chloramine?",
-    "No. A softener removes hardness. Chloramine needs carbon; we install the carbon tank before the softener."
+    "No. A softener removes hardness. Chloramine needs carbon, and we install the carbon tank ahead of the softener."
    ],
    [
     "How long does a whole house chloramine filter last?",
-    "With city water in Los Angeles the catalytic carbon usually lasts about 5 to 6 years, then the media is replaced in the same tank."
+    "On Los Angeles city water the catalytic carbon usually lasts about 5 to 6 years. Then the media is replaced in the same tank."
    ]
   ],
   "related": [
@@ -993,15 +999,15 @@
    ],
    [
     "guides/los-angeles-water",
-    "Los Angeles tap water, explained"
+    "Los Angeles tap water"
    ],
    [
     "guides/burbank-water",
-    "Burbank water, explained"
+    "Burbank water"
    ],
    [
     "guides/softener-vs-salt-free",
-    "Softener or salt-free conditioner?"
+    "Softener or salt-free?"
    ]
   ],
   "sources": [
@@ -1031,10 +1037,11 @@
   "dir": "guides",
   "slug": "softener-vs-salt-free",
   "service": "Softener vs salt-free guide",
-  "title": "Water Softener vs Salt-Free Conditioner: Which One Do You Need? | AquaRemedy",
-  "desc": "The honest difference between a salt-based water softener and a salt-free conditioner, what each one does to hard water, and how to choose.",
-  "h1": "Softener or salt-free conditioner?",
-  "lead": "Both are sold for hard water, but they do different things. One removes the hardness. The other changes how it behaves. Here is how to tell which one fits your home.",
+  "title": "Water Softener vs Salt-Free Conditioner: They Don't Do the Same Job | AquaRemedy",
+  "desc": "The honest difference between a salt-based water softener and a salt-free conditioner: what each one does to hard water, what you'll notice at home, and how to choose.",
+  "h1": "Softener or salt-free? They don't do the same job",
+  "crumb": "Softener or salt-free",
+  "lead": "Both get sold as the answer to hard water, and the sales pitches can sound alike. They aren't. A softener takes the hardness out of the water. A salt-free conditioner leaves it in and changes how it behaves.",
   "hero": [
    "p-softener-corner",
    "Salt-based water softener with brine tank in a side-yard corner"
@@ -1042,53 +1049,53 @@
   "body": [
    [
     "h2",
-    "Salt-based softener"
+    "What a salt-based softener does"
    ],
    [
     "p",
-    "A softener passes water through resin that captures calcium and magnesium and releases sodium in their place. The water that comes out is soft: soap lathers, glass dries without spots and scale stops building inside heaters. The resin is cleaned with brine from a salt tank, a process called regeneration."
+    "Water runs through resin that grabs calcium and magnesium and swaps in sodium. What comes out is soft. Soap lathers, glasses dry without spots and scale stops building inside the water heater. Every so often the resin is rinsed with brine from the salt tank. That is called regeneration."
    ],
    [
     "ul",
     [
-     "Removes hardness, measurable at the tap",
+     "Removes hardness, and a test at the tap shows it",
      "Needs salt and a drain for regeneration",
-     "Best when you want no spots and less soap"
+     "The right pick when you want no spots and less soap"
     ]
    ],
    [
     "h2",
-    "Salt-free conditioner"
+    "What a salt-free conditioner does"
    ],
    [
     "p",
-    "Most salt-free systems use template assisted crystallization: the media turns dissolved minerals into tiny crystals that are less likely to stick to surfaces. The minerals stay in the water, so a hardness test reads the same before and after."
+    "Most salt-free systems use template assisted crystallization. The media turns dissolved minerals into tiny crystals that are less likely to stick to surfaces. The minerals stay in the water, so a hardness test reads the same before and after."
    ],
    [
     "ul",
     [
-     "Reduces new scale on heating elements and pipes",
-     "No salt, no drain, little maintenance",
+     "Cuts down on new scale on heating elements and in pipes",
+     "No salt, no drain, little upkeep",
      "Spots on glass and soap use stay about the same"
     ]
    ],
    [
     "h2",
-    "How to choose"
+    "So which one?"
    ],
    [
     "p",
-    "If your main complaint is spots, film and dry skin, a softener is the system that fixes it. If you mainly want to protect a tankless water heater and cannot add a drain or do not want salt, a conditioner can be a fair compromise. Some California communities limit salt discharge from softeners, so check local rules before you buy."
+    "If the spots, the film and the dry skin are what bother you, a softener is what fixes them. If you mostly want to protect a tankless water heater and you can't add a drain or don't want salt, a conditioner can be a fair compromise. Some California communities restrict salt discharge from softeners, so check local rules before you buy."
    ]
   ],
   "faq": [
    [
     "Does softened water taste salty?",
-    "At typical Los Angeles hardness levels most people do not notice a taste. If you prefer, drink from a reverse osmosis faucet, which removes the sodium."
+    "At typical Los Angeles hardness most people don't notice. If you'd rather avoid the sodium, drink from a reverse osmosis faucet, which removes it."
    ],
    [
     "Can I put both on the same house?",
-    "It is unusual. Pick the one that matches your goal after a water test."
+    "It's unusual. Pick the one that matches your goal after a water test."
    ]
   ],
   "sources": [
@@ -1108,7 +1115,7 @@
    ],
    [
     "guides/los-angeles-water",
-    "Los Angeles tap water, explained"
+    "Los Angeles tap water"
    ]
   ]
  },
@@ -1116,10 +1123,11 @@
   "dir": "guides",
   "slug": "tank-vs-tankless-ro",
   "service": "Tank vs tankless reverse osmosis guide",
-  "title": "Tank vs Tankless Reverse Osmosis: Pros and Cons | AquaRemedy",
-  "desc": "How tank and tankless reverse osmosis drinking water systems differ in space, flow, waste water, maintenance and cost, from an installer in Los Angeles.",
-  "h1": "Tank or tankless reverse osmosis?",
-  "lead": "Both make the same kind of water. The difference is how they store and deliver it, how much space they take under the sink and how much water they send to the drain.",
+  "title": "Tank vs Tankless Reverse Osmosis: What Changes Under Your Sink | AquaRemedy",
+  "desc": "How tank and tankless reverse osmosis drinking water systems compare on space, flow, waste water, power, upkeep and price, from an installer in Los Angeles.",
+  "h1": "Tank or tankless RO: what changes under your sink",
+  "crumb": "Tank or tankless RO",
+  "lead": "Open the cabinet under a kitchen sink with an older RO system and the first thing you see is the tank. The water a tankless system makes is the same kind. What changes is how it is stored and delivered, how much room it takes and how much water goes down the drain.",
   "hero": [
    "p-ro-undersink-maple",
    "Tankless reverse osmosis system under a maple kitchen sink"
@@ -1127,19 +1135,19 @@
   "body": [
    [
     "h2",
-    "Tank systems"
+    "The classic tank system"
    ],
    [
     "p",
-    "A classic RO fills a pressurized storage tank slowly and delivers from the tank when you open the faucet. They are simple, cost less and work without electricity. The tank takes most of the cabinet, and flow drops as the tank empties."
+    "A traditional RO fills a pressurized tank slowly and serves water from it when you open the faucet. These systems are simple, cost less and need no electricity. The tank takes up most of the cabinet, and the flow weakens as it empties."
    ],
    [
     "h2",
-    "Tankless systems"
+    "The tankless system"
    ],
    [
     "p",
-    "A tankless unit has a pump that pushes water through the membrane on demand. It fits in a slim box, gives steady flow and typically sends less water to the drain. It needs an outlet under the sink. Filters are usually twist-off cartridges with a life indicator."
+    "A tankless unit uses a small pump to push water through the membrane on demand. It fits in a slim box, keeps the flow steady and usually sends less water to the drain. It does need an outlet under the sink. Filters are typically twist-off cartridges with a life indicator."
    ],
    [
     "h2",
@@ -1151,8 +1159,8 @@
      "Space: tankless is smaller",
      "Flow: tankless is steadier",
      "Waste water: tankless is usually lower",
-     "Power: tank needs none, tankless needs an outlet",
-     "Price: tank costs less up front"
+     "Power: a tank system needs none, tankless needs an outlet",
+     "Price: a tank system costs less up front"
     ]
    ],
    [
@@ -1161,13 +1169,13 @@
    ],
    [
     "p",
-    "Reverse osmosis removes minerals along with contaminants. If you like the taste of mineral water, a remineralization stage adds calcium and magnesium back. We install every RO on a leak mat, and above the ground floor we add a leak sensor with automatic shutoff."
+    "Reverse osmosis takes out minerals along with contaminants. If you like the taste of mineral water, a remineralization stage puts calcium and magnesium back. We set every RO on a leak mat, and above the ground floor we add a leak sensor with automatic shutoff."
    ]
   ],
   "faq": [
    [
     "Can RO connect to my refrigerator?",
-    "Yes. We run a line to the fridge so ice and water also come from the RO."
+    "Yes. We run a line to the fridge so the ice and water come from the RO too."
    ],
    [
     "How often do filters change?",
@@ -1185,7 +1193,7 @@
    ],
    [
     "guides/los-angeles-water",
-    "Los Angeles tap water, explained"
+    "Los Angeles tap water"
    ]
   ]
  },
@@ -1194,9 +1202,10 @@
   "slug": "water-pressure",
   "service": "Water pressure and PRV guide",
   "title": "High Water Pressure and Pressure Reducing Valves (PRV) in Los Angeles | AquaRemedy",
-  "desc": "Why high water pressure damages plumbing and water treatment systems, what the California Plumbing Code says about 80 psi, and how a pressure reducing valve helps.",
-  "h1": "High water pressure and PRVs",
-  "lead": "Strong pressure feels good in the shower, but too much of it wears out valves, hoses, water heaters and filters. Here is how to check yours and what to do about it.",
+  "desc": "Why high water pressure damages plumbing and water treatment equipment, what the California Plumbing Code says about 80 psi, how to check yours and what a pressure reducing valve does.",
+  "h1": "When water pressure is too much of a good thing",
+  "crumb": "Water pressure",
+  "lead": "A strong shower feels great. The same pressure is also hammering every valve, hose, water heater and filter in the house, all day long. Here's how to tell if yours is too high and what fixes it.",
   "hero": [
    "p-copper-main",
    "New copper main line work with ProPress fittings in a garage"
@@ -1204,23 +1213,23 @@
   "body": [
    [
     "h2",
-    "What counts as too high"
+    "Where the line is"
    ],
    [
     "p",
-    "The California Plumbing Code requires an approved pressure regulator where static water pressure exceeds 80 psi, set to 80 psi or less. Most homes are comfortable between about 50 and 70 psi."
+    "The California Plumbing Code requires an approved pressure regulator where static water pressure goes over 80 psi, set to 80 psi or less. Most homes are comfortable somewhere around 50 to 70 psi."
    ],
    [
     "h2",
-    "Signs of high pressure"
+    "Signs your pressure is too high"
    ],
    [
     "ul",
     [
-     "Banging pipes when a valve closes",
-     "Toilets that run or refill on their own",
-     "Dripping faucets and short-lived supply hoses",
-     "A water heater relief valve that drips"
+     "Pipes bang when a valve closes",
+     "Toilets run or refill on their own",
+     "Faucets drip and supply hoses don't last",
+     "The water heater's relief valve drips"
     ]
    ],
    [
@@ -1229,7 +1238,7 @@
    ],
    [
     "p",
-    "A gauge on an outdoor hose bib shows static pressure with all fixtures off. We check it on every visit, because water treatment equipment has pressure limits too."
+    "Screw a gauge onto an outdoor hose bib with every fixture in the house turned off. That reading is your static pressure. We check it at every visit, because water treatment equipment has pressure limits too."
    ],
    [
     "h2",
@@ -1237,17 +1246,17 @@
    ],
    [
     "p",
-    "A pressure reducing valve on the main line lowers street pressure to a set level for the whole house. When a PRV is installed, the code also calls for thermal expansion control, usually an expansion tank on the water heater. PRVs wear out over time, so an old one can let pressure creep back up."
+    "A pressure reducing valve on the main line brings street pressure down to a set level for the whole house. Once a PRV is in, the code also calls for thermal expansion control, usually an expansion tank on the water heater. PRVs wear out, and an old one can let pressure creep back up."
    ]
   ],
   "faq": [
    [
     "Do I already have a PRV?",
-    "Many Los Angeles homes do, usually near where the main enters the house. A gauge reading tells you whether it still works."
+    "Many Los Angeles homes do, usually near where the main line enters the house. A gauge reading tells you whether it still works."
    ],
    [
     "Will a PRV lower my shower pressure?",
-    "It sets a steady, safe level. Most people do not notice a difference in daily use."
+    "It holds the pressure at a steady, safe level. Most people don't notice a difference day to day."
    ]
   ],
   "sources": [
@@ -1259,7 +1268,7 @@
   "related": [
    [
     "guides/sherman-oaks-water",
-    "Sherman Oaks water, explained"
+    "Sherman Oaks water"
    ],
    [
     "softener",
@@ -1271,7 +1280,7 @@
    ],
    [
     "guides/los-angeles-water",
-    "Los Angeles tap water, explained"
+    "Los Angeles tap water"
    ]
   ]
  },
@@ -1281,8 +1290,9 @@
   "service": "AquaRemedy service area",
   "title": "Service Area: Los Angeles, Ventura and Orange County | AquaRemedy",
   "desc": "AquaRemedy installs and services water softeners, filtration and RO systems across Los Angeles County, the San Fernando Valley, Ventura County and Orange County.",
-  "h1": "Where we work",
-  "lead": "We are based in Sherman Oaks and work across Los Angeles County, Ventura County and Orange County, for homes and businesses.",
+  "h1": "From Sherman Oaks to Orange County: where we work",
+  "crumb": "Where we work",
+  "lead": "We're based on Ventura Boulevard in Sherman Oaks, and our vans cover Los Angeles, Ventura and Orange counties, for homes and for businesses.",
   "hero": [
    "p-ro-chiller-hot",
    "Tankless RO, water chiller and instant hot tank installed by AquaRemedy"
@@ -1294,7 +1304,7 @@
    ],
    [
     "p",
-    "The San Fernando Valley, including Sherman Oaks, Studio City, Encino, Van Nuys, North Hollywood and the surrounding neighborhoods; the Westside; central Los Angeles; and nearby cities such as Burbank and Glendale."
+    "The whole San Fernando Valley, from Sherman Oaks, Studio City and Encino to Van Nuys, North Hollywood and the neighborhoods around them. The Westside, central Los Angeles, and nearby cities such as Burbank and Glendale."
    ],
    [
     "h2",
@@ -1314,11 +1324,11 @@
    ],
    [
     "h2",
-    "Not sure if we cover you?"
+    "Not sure we cover your street?"
    ],
    [
     "p",
-    "Call or book online with your address, and we will confirm before the visit."
+    "Call, or book online with your address, and we'll confirm before the visit."
    ]
   ],
   "faq": [
@@ -1328,17 +1338,17 @@
    ],
    [
     "Do you install in apartments and condos?",
-    "Yes. Drinking water systems and leak protection work well in apartments; for whole house systems we check where the main line is first."
+    "Yes. Drinking water systems and leak protection work well in apartments. For whole house systems we check where the main line is first."
    ]
   ],
   "related": [
    [
     "guides/burbank-water",
-    "Burbank water, explained"
+    "Burbank water"
    ],
    [
     "guides/sherman-oaks-water",
-    "Sherman Oaks water, explained"
+    "Sherman Oaks water"
    ],
    [
     "softener",
@@ -1350,15 +1360,15 @@
    ],
    [
     "guides/los-angeles-water",
-    "Los Angeles tap water, explained"
+    "Los Angeles tap water"
    ],
    [
     "guides/san-fernando-valley-water",
-    "San Fernando Valley water, explained"
+    "San Fernando Valley water"
    ],
    [
     "guides/encino-water",
-    "Encino water, explained"
+    "Encino water"
    ]
   ]
  }
