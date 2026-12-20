@@ -7,8 +7,8 @@
   "h1": "Water softeners",
   "lead": "A softener removes the calcium and magnesium behind spots, scale and dry skin. We size it to your measured hardness and your household, then install it so it runs for years without attention.",
   "hero": [
-   "p-softener-gravel",
-   "Brio softener and carbon filter installed by AquaRemedy on a pad beside the house"
+   "p-softener-garage-side",
+   "Brio softener and carbon filter with new copper lines, installed by AquaRemedy in a garage"
   ],
   "body": [
    [
@@ -48,8 +48,8 @@
    [
     "img",
     [
-     "p-softener-stairs",
-     "Softener and carbon filter installed next to outdoor stairs"
+     "p-softener-stone-side",
+     "Softener with copper lines beside a stone wall"
     ]
    ],
    [
@@ -102,8 +102,8 @@
   "h1": "Whole house filtration",
   "lead": "A whole house filter treats water where it enters the home, so every shower, sink and appliance gets filtered water. In Los Angeles the main job is removing chloramine.",
   "hero": [
-   "p-drop-tanks",
-   "DROP softener and catalytic carbon filter installed on a white wall with new copper lines"
+   "p-wholehouse-garage-front",
+   "Softener and catalytic carbon filter with new copper lines on a garage wall"
   ],
   "body": [
    [
@@ -188,7 +188,7 @@
   "h1": "Drinking water systems",
   "lead": "Reverse osmosis at the kitchen sink gives you water for drinking and cooking that is cleaner than bottled, with a dedicated faucet and filters you can change yourself.",
   "hero": [
-   "ro9",
+   "p-ro-mat",
    "Tankless reverse osmosis system installed under a kitchen sink on a leak mat"
   ],
   "body": [
@@ -225,6 +225,13 @@
     [
      "p-faucet-black",
      "Matte black RO faucet next to the kitchen faucet"
+    ]
+   ],
+   [
+    "img",
+    [
+     "p-ro-hot-white",
+     "Tankless RO with an instant hot water tank under a kitchen sink"
     ]
    ],
    [
