@@ -6,6 +6,7 @@
   "title": "What's in Los Angeles Tap Water: Chloramine, Hard Water and Pressure | AquaRemedy",
   "desc": "Who supplies Los Angeles tap water, why it smells faintly of a pool, why it leaves spots on the glasses, and the four numbers worth checking before you buy a filter or softener.",
   "h1": "What's really coming out of your Los Angeles tap",
+  "crumb": "Los Angeles tap water",
   "lead": "Fill a glass at the kitchen sink in Los Angeles and you are drinking a blend: snowmelt from the Eastern Sierra, water pumped from under the Valley, and water imported from Northern California and the Colorado River. That blend explains most of what people notice at home.",
   "hero": [
    "p-faucet-marble",
@@ -129,6 +130,7 @@
   "title": "San Fernando Valley Water: Who Supplies It and Why It's Hard | AquaRemedy",
   "desc": "Which utility serves Sherman Oaks, Encino, Studio City, Van Nuys, North Hollywood, Burbank and Glendale, where Valley water comes from, why it is hard, and what to test.",
   "h1": "Valley water leaves spots for a reason. Here's where it comes from",
+  "crumb": "San Fernando Valley water",
   "lead": "Ask ten neighbors in the Valley about their water and you'll hear the same complaints: spots on the glasses, crust on the shower head, a hint of pool. We work out of Sherman Oaks, in the middle of it all, and the reasons are mostly the same from street to street. The supplier is not.",
   "hero": [
    "softener2",
@@ -311,6 +313,7 @@
   "dir": "guides",
   "title": "Sherman Oaks Water: Hard Water, Chloramine and Hillside Pressure | AquaRemedy",
   "h1": "Sherman Oaks water: hard, chloraminated, and sometimes under too much pressure",
+  "crumb": "Sherman Oaks water",
   "desc": "What shapes tap water in Sherman Oaks: LADWP's three Valley sources, hard water, chloramine, high pressure on the hillside streets south of Ventura, and what to test before buying a softener or filter.",
   "lead": "Our office is on Ventura Boulevard, so Sherman Oaks is home turf. The calls we get from neighbors here sound alike: spots that won't wipe off, a shower head that clogs, a water heater that gave up early. Here's what's behind them, and how to check your own house.",
   "hero": [
@@ -495,6 +498,7 @@
   "dir": "guides",
   "title": "Burbank Water: How Hard It Is and What the City's Report Says | AquaRemedy",
   "h1": "Burbank's water is very hard. Here's what the city's own report says",
+  "crumb": "Burbank water",
   "desc": "Burbank Water and Power's 2025 water quality report in plain words: hardness of 16.7 grains per gallon, chloramine, TDS, lead and PFAS results, and what that means for a softener or filter.",
   "lead": "Burbank doesn't buy its tap water from LADWP. The city runs its own utility, and its latest report has one number that explains the crusty shower heads all over town: an average hardness of 16.7 grains per gallon.",
   "hero": [
@@ -673,6 +677,7 @@
   "dir": "guides",
   "title": "Encino Water: Hardness, Chloramine and Hillside Pressure | AquaRemedy",
   "h1": "Encino's water changes with the blend. Here's what LADWP measured",
+  "crumb": "Encino water",
   "desc": "What's in Encino tap water according to LADWP's 2025 report: hardness from each Valley source, chloramine, TDS and sodium, the Encino Reservoir, and pressure in the hills south of Ventura.",
   "lead": "Encino sits right next to our Sherman Oaks office, and we're in homes here every month. The water in your glass is not the same all year. LADWP blends three sources, and each one arrives with its own hardness.",
   "hero": [
@@ -869,6 +874,7 @@
   "dir": "guides",
   "title": "Chloramine in Los Angeles Tap Water: Why Filters Miss It and How to Remove It | AquaRemedy",
   "h1": "That pool smell in your tap water is chloramine. Here's how to get it out",
+  "crumb": "Chloramine",
   "desc": "Why LADWP and Burbank water contain chloramine, how it differs from chlorine, why most carbon filters let it through, and how a whole house catalytic carbon tank removes it.",
   "lead": "Most Los Angeles homes get water treated with chloramine, not plain chlorine. It is safe to drink. It is also the usual reason a glass of tap water smells faintly like a swimming pool, and the reason so many filters don't seem to help.",
   "hero": [
@@ -1034,6 +1040,7 @@
   "title": "Water Softener vs Salt-Free Conditioner: They Don't Do the Same Job | AquaRemedy",
   "desc": "The honest difference between a salt-based water softener and a salt-free conditioner: what each one does to hard water, what you'll notice at home, and how to choose.",
   "h1": "Softener or salt-free? They don't do the same job",
+  "crumb": "Softener or salt-free",
   "lead": "Both get sold as the answer to hard water, and the sales pitches can sound alike. They aren't. A softener takes the hardness out of the water. A salt-free conditioner leaves it in and changes how it behaves.",
   "hero": [
    "p-softener-corner",
@@ -1119,6 +1126,7 @@
   "title": "Tank vs Tankless Reverse Osmosis: What Changes Under Your Sink | AquaRemedy",
   "desc": "How tank and tankless reverse osmosis drinking water systems compare on space, flow, waste water, power, upkeep and price, from an installer in Los Angeles.",
   "h1": "Tank or tankless RO: what changes under your sink",
+  "crumb": "Tank or tankless RO",
   "lead": "Open the cabinet under a kitchen sink with an older RO system and the first thing you see is the tank. The water a tankless system makes is the same kind. What changes is how it is stored and delivered, how much room it takes and how much water goes down the drain.",
   "hero": [
    "p-ro-undersink-maple",
@@ -1196,6 +1204,7 @@
   "title": "High Water Pressure and Pressure Reducing Valves (PRV) in Los Angeles | AquaRemedy",
   "desc": "Why high water pressure damages plumbing and water treatment equipment, what the California Plumbing Code says about 80 psi, how to check yours and what a pressure reducing valve does.",
   "h1": "When water pressure is too much of a good thing",
+  "crumb": "Water pressure",
   "lead": "A strong shower feels great. The same pressure is also hammering every valve, hose, water heater and filter in the house, all day long. Here's how to tell if yours is too high and what fixes it.",
   "hero": [
    "p-copper-main",
@@ -1282,6 +1291,7 @@
   "title": "Service Area: Los Angeles, Ventura and Orange County | AquaRemedy",
   "desc": "AquaRemedy installs and services water softeners, filtration and RO systems across Los Angeles County, the San Fernando Valley, Ventura County and Orange County.",
   "h1": "From Sherman Oaks to Orange County: where we work",
+  "crumb": "Where we work",
   "lead": "We're based on Ventura Boulevard in Sherman Oaks, and our vans cover Los Angeles, Ventura and Orange counties, for homes and for businesses.",
   "hero": [
    "p-ro-chiller-hot",

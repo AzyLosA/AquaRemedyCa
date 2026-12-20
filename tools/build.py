@@ -67,7 +67,7 @@ def page(p):
     url = f"{SITE}/{d}/{p['slug']}"
     faq_ld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faq']]}
     svc_ld = {"@context":"https://schema.org","@type":"Article","headline":p['h1'],"description":p['desc'],"author":{"@type":"Organization","name":"AquaRemedy","url":SITE+"/"},"publisher":{"@id":f"{SITE}/#business"},"dateModified":"2026-12-15","url":url} if d=='guides' else {"@context":"https://schema.org","@type":"Service","name":p['service'],"serviceType":p['service'],"areaServed":["Los Angeles County, CA","Ventura County, CA","Orange County, CA"],"provider":{"@id":f"{SITE}/#business","@type":"LocalBusiness","name":"AquaRemedy","telephone":"+1-818-658-2558","url":SITE+"/"},"url":url}
-    crumbs_ld = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":p['h1'],"item":url}]}
+    crumbs_ld = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":p.get("crumb",p["h1"]),"item":url}]}
     body = []
     for kind, val in p['body']:
         if kind=='h2': body.append(f'<h2>{esc(val)}</h2>')
@@ -100,7 +100,7 @@ def page(p):
 {HEADER}
 <main id="main">
 <article class="article">
-  <p class="crumbs"><a href="/">Home</a> / {'<a href="/guides/">Guides</a> / ' if d=='guides' else ''}{esc(p['h1'])}</p>
+  <p class="crumbs"><a href="/">Home</a> / {'<a href="/guides/">Guides</a> / ' if d=='guides' else ''}{esc(p.get("crumb",p["h1"]))}</p>
   <h1>{esc(p['h1'])}</h1>
   <p class="lead">{esc(p['lead'])}</p>
   <p style="margin-top:28px"><a class="btn btn-primary" href="{BOOK}">Book a water test</a></p>
