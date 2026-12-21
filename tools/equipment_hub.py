@@ -1,7 +1,7 @@
 """Equipment hub page (/equipment/): a browsable overview of every equipment category. Called from build.py."""
 import json
 
-CSS = """.hub{max-width:960px;margin:0 auto;padding:48px var(--gutter) 64px}.hub h1{margin-bottom:16px;font-size:clamp(30px,3.6vw,42px)}.hub .crumbs{font-size:14px;color:var(--slate);margin:0 0 16px}.hub section{padding:0}.hub h2{font-size:26px;line-height:1.25;margin:48px 0 16px}
+CSS = """.hub{max-width:calc(960px + 2*var(--gutter));margin:0 auto 0 max(0px,calc((100% - var(--max))/2));box-sizing:border-box;padding:48px var(--gutter) 64px}.hub h1{margin-bottom:16px;font-size:clamp(30px,3.6vw,42px)}.hub .crumbs{font-size:14px;color:var(--slate);margin:0 0 16px}.hub section{padding:0}.hub h2{font-size:26px;line-height:1.25;margin:48px 0 16px}
 .hgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.hgrid li{border:1px solid var(--line);border-radius:var(--r-md);background:#fff}.hgrid{align-items:start}.hgrid a.card{display:block;padding:24px;color:inherit;text-decoration:none;height:100%;box-sizing:border-box}.hgrid a.card:hover,.hgrid a.card:focus-visible{border-color:var(--water)}.hgrid li:hover{border-color:var(--water)}.hgrid h3{font-size:20px;line-height:1.3;margin:0 0 8px}.hgrid p{margin:0 0 12px;font-size:16px;line-height:1.55;color:var(--slate)}.hgrid .go{font-size:15px;font-weight:500;color:var(--water)}.hgrid .sub{display:block;margin-top:4px;padding:0 24px 20px;font-size:15px}
 @media (max-width:700px){.hgrid{grid-template-columns:1fr}}"""
 
@@ -58,7 +58,7 @@ def hub_page(HEADER, FOOTER, esc, BOOK, SITE):
 <meta property="og:title" content="{esc(TITLE)}">
 <meta property="og:description" content="{esc(DESC)}">
 <meta property="og:url" content="{url}">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <style>{CSS}</style>
 <script type="application/ld+json">{json.dumps(list_ld)}</script>
 <script type="application/ld+json">{json.dumps(crumbs_ld)}</script>

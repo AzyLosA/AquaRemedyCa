@@ -1,7 +1,7 @@
 """Brio drinking water catalog page. Data: tools/brio_catalog.json. Called from build.py."""
 import json, os
 
-CSS = """.catalog{max-width:860px;margin:0 auto;padding:48px var(--gutter) 64px}.catalog h1{margin-bottom:16px;font-size:clamp(30px,3.6vw,42px)}.catalog .crumbs{font-size:14px;color:var(--slate);margin:0 0 16px}.catalog section{padding:0}.catalog h2{font-size:28px;line-height:1.25;margin:56px 0 8px}.catalog .sintro{color:var(--slate);margin:0 0 8px}
+CSS = """.catalog{max-width:calc(860px + 2*var(--gutter));margin:0 auto 0 max(0px,calc((100% - var(--max))/2));box-sizing:border-box;padding:48px var(--gutter) 64px}.catalog h1{margin-bottom:16px;font-size:clamp(30px,3.6vw,42px)}.catalog .crumbs{font-size:14px;color:var(--slate);margin:0 0 16px}.catalog section{padding:0}.catalog h2{font-size:28px;line-height:1.25;margin:56px 0 8px}.catalog .sintro{color:var(--slate);margin:0 0 8px}
 .jump{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 0;padding:0}.jump a{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px;text-decoration:none;color:var(--ink)}.jump a:hover{border-color:var(--water);color:var(--water)}
 .bcard{border-top:1px solid var(--line);padding:32px 0}.bhead{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}.bph img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:var(--r-md)}.bcard h3{font-size:22px;line-height:1.3;margin:0 0 8px}.models{font-size:15px;font-weight:500;color:var(--water-dark);margin:0 0 12px}.how{font-size:16px;line-height:1.6;margin:0}
 table.spec{width:100%;border-collapse:collapse;margin:24px 0 12px;font-size:15px;line-height:1.5}.spec caption{text-align:left;font:600 14px/1.4 var(--display);color:var(--slate);padding-bottom:8px}.spec th,.spec td{text-align:left;vertical-align:top;padding:10px 12px;border-top:1px solid var(--line)}.spec tbody th{width:34%;font-weight:600;color:var(--ink)}.spec thead th{background:var(--mist);font-weight:600}.spec tr:last-child th,.spec tr:last-child td{border-bottom:1px solid var(--line)}.tw{position:relative;overflow-x:auto}.flt tbody th{width:18%}
@@ -98,7 +98,7 @@ def brio_page(HEADER, FOOTER, esc, BOOK, SITE):
 <meta property="og:description" content="{esc(DESC)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/images/opt/{first_photo}-1600.webp">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <style>{CSS}.sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}</style>
 <script type="application/ld+json">{json.dumps(list_ld)}</script>
 <script type="application/ld+json">{json.dumps(crumbs_ld)}</script>
