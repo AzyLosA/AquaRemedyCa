@@ -145,16 +145,6 @@
      "url": "https://briowater.com/products/brio-3-stage-home-filtration-system-with-10-iron-manganese-removal"
     },
     {
-     "model": "FSWH310STD",
-     "label": "10\" Multi-Purpose",
-     "facts": {
-      "flow": "720 GPH",
-      "life": "12 mo or 50,000 gal",
-      "filters": "RFCTY4510PP, RFCTY4510GAC, RFCTY4510CTO"
-     },
-     "url": "https://briowater.com/products/brio-3-stage-home-filtration-system-with-10-inch-multi-purpose-filters"
-    },
-    {
      "model": "FSWH300PHO",
      "label": "20\" Anti-Scale",
      "facts": {
@@ -183,16 +173,6 @@
       "filters": "RFCTY4520PP, RFCTY45205CTO, RFCTY45205IMR"
      },
      "url": "https://briowater.com/products/brio-3-stage-whole-house-filtration-system-with-iron-manganese-removal"
-    },
-    {
-     "model": "FSWH300STD",
-     "label": "20\" Multi-Purpose Filter",
-     "facts": {
-      "flow": "900 GPH",
-      "life": "12 mo or 100,000 gal",
-      "filters": "RFCTY4520PP, RFCTY4520GAC, RFCTY45205CTO"
-     },
-     "url": "https://briowater.com/products/brio-3-stage-whole-house-filtration-system-multi-purpose"
     }
    ],
    "checked": "2026-12-21",
@@ -282,26 +262,6 @@
      "url": "https://briowater.com/products/single-stage-home-filtration-system-10-inch-sediment-filter"
     },
     {
-     "model": "FSWH120PHO",
-     "label": "20\" Anti-Scale",
-     "facts": {
-      "flow": "900 GPH",
-      "life": "12 mo or 100,000 gal",
-      "filters": "RFCTY4520PHO"
-     },
-     "url": "https://briowater.com/products/single-stage-home-filtration-system-with-20-inch-anti-scale-filter"
-    },
-    {
-     "model": "FSWH120CTO",
-     "label": "20\" CTO",
-     "facts": {
-      "flow": "900 GPH",
-      "life": "12 mo or 100,000 gal",
-      "filters": "RFCTY45205CTO"
-     },
-     "url": "https://briowater.com/products/single-stage-home-filtration-system-with-20-chemical-removal-filter"
-    },
-    {
      "model": "FSWH120KDF",
      "label": "20\" Heavy Metals",
      "facts": {
@@ -310,16 +270,6 @@
       "filters": "RFCTY4520KDF"
      },
      "url": "https://briowater.com/products/single-stage-home-filtration-system-20-inch-heavy-metal-reduction"
-    },
-    {
-     "model": "FSWH120PP",
-     "label": "20\" Sediment",
-     "facts": {
-      "flow": "900 GPH",
-      "life": "12 mo or 100,000 gal",
-      "filters": "RFCTY45205PP"
-     },
-     "url": "https://briowater.com/products/single-stage-home-filtration-system-with-20-inch-sediment-filter"
     },
     {
      "model": "FSWH110CTO",
@@ -1191,12 +1141,6 @@
      "url": "https://briowater.com/products/brio-water-faucet-for-filtration-system-curvy-classic-series-lead-free-brushed-nickel-finish"
     },
     {
-     "model": "ACFC307MC",
-     "label": "Chrome",
-     "facts": {},
-     "url": "https://briowater.com/products/brio-water-faucet-for-filtration-system-curvy-classic-series-chrome-finish"
-    },
-    {
      "model": "ACFC307MWHT",
      "label": "White",
      "facts": {},
@@ -1471,35 +1415,6 @@
   },
   {
    "ord": 9,
-   "id": "ice-machines-ice-320",
-   "brand": "Brio",
-   "cat": "ice-machines",
-   "name": "Brio 320 series ice and water dispenser",
-   "photos": [
-    "prod-brio-ice-machines-ice-320",
-    "prod-brio-ice-machines-ice-320-2",
-    "prod-brio-ice-machines-ice-320-3",
-    "prod-brio-ice-machines-ice-320-4"
-   ],
-   "photo_src": [
-    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_01_50b8401c-29a2-4742-bfc6-a4780bf29e40.jpg?v=1739901243",
-    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_02_fc258513-f937-47c4-bec9-7f1b216f1162.jpg?v=1739901243",
-    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_03_da9e10bc-3fcd-40bb-8099-d4f4ef88d7a5.jpg?v=1739901243",
-    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_04_9584f527-d492-4a15-b519-1b90bc3cd97f.jpg?v=1739901243"
-   ],
-   "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
-   "variants": [
-    {
-     "model": "CLBL320SCIC",
-     "label": "Bottom Load Bullet Ice & Hot/Cold Water Dispenser - Model 320 Ice",
-     "facts": {},
-     "url": "https://briowater.com/products/brio-320-ice-dispenser-bottom-load-water-cooler"
-    }
-   ],
-   "checked": "2026-12-21"
-  },
-  {
-   "ord": 9,
    "id": "dispensers-counter-m720",
    "brand": "Brio",
    "cat": "dispensers",
@@ -1642,35 +1557,6 @@
   },
   {
    "ord": 9,
-   "id": "dispensers-bottom-530",
-   "brand": "Brio",
-   "cat": "dispensers",
-   "name": "Brio 530 series bottom-load water dispenser",
-   "photos": [
-    "prod-brio-dispensers-bottom-530",
-    "prod-brio-dispensers-bottom-530-2",
-    "prod-brio-dispensers-bottom-530-3",
-    "prod-brio-dispensers-bottom-530-4"
-   ],
-   "photo_src": [
-    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_01.jpg?v=1705439638",
-    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_02.jpg?v=1705439649",
-    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_03.jpg?v=1705439648",
-    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_04.jpg?v=1705439650"
-   ],
-   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
-   "variants": [
-    {
-     "model": "CLBL530SCW",
-     "label": "Stainless Steel Bottom Load Water Dispenser - Model 530 BL",
-     "facts": {},
-     "url": "https://briowater.com/products/brio-530-series-bottom-load-water-cooler"
-    }
-   ],
-   "checked": "2026-12-21"
-  },
-  {
-   "ord": 9,
    "id": "ice-machines-ice-m720",
    "brand": "Brio",
    "cat": "ice-machines",
@@ -1689,12 +1575,6 @@
    ],
    "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
    "variants": [
-    {
-     "model": "CLBL720SCIC",
-     "label": "Bottom Load Bullet Ice & Hot/Cold Water Stainless Steel Dispenser - Moderna 720 Ice",
-     "facts": {},
-     "url": "https://briowater.com/products/brio-moderna-bottom-load-water-cooler-and-ice-dispenser-hot-and-cold-water"
-    },
     {
      "model": "CLPOU720UVF3IC",
      "label": "Filtered Bullet Ice & Water Stainless Steel Dispenser - Moderna 720 Ice",
@@ -1741,12 +1621,6 @@
      "label": "Stainless Steel Bottom Load Water Dispenser - Model 320",
      "facts": {},
      "url": "https://briowater.com/products/clbl320scp"
-    },
-    {
-     "model": "CLBL320WSCP",
-     "label": "White Bottom Load Water Dispenser - Model 320",
-     "facts": {},
-     "url": "https://briowater.com/products/clbl320wscp"
     }
    ],
    "checked": "2026-12-21"
@@ -2766,11 +2640,6 @@
    "url": "https://briowater.com/products/carbon-rod-replacement-filter-for-q20-countertop-dispenser"
   },
   {
-   "model": "FLRM2825",
-   "label": "Commercial Reverse Osmosis Membrane 2200 GPD",
-   "url": "https://briowater.com/products/brio-commercial-reverse-osmosis-membrane-2200-gpd"
-  },
-  {
    "model": "FLRM1132",
    "label": "Commercial Reverse Osmosis Membrane 2500 GPD",
    "url": "https://briowater.com/products/brio-ulp-4040-ro-membrane"
@@ -2796,19 +2665,9 @@
    "url": "https://briowater.com/products/brio-gac-coconut-shell-activated-carbon-cartridge-2-5-10-sku-rfct2510gac"
   },
   {
-   "model": "FLRM1156",
-   "label": "Industrial Reverse Osmosis Membrane 11,100 GPD",
-   "url": "https://briowater.com/products/brio-industrial-reverse-osmosis-membrane-11-100-gpd"
-  },
-  {
    "model": "RFCLCTPOU60",
    "label": "Multi-Stage RO Filter 200GPD - Q60 Dispenser",
    "url": "https://briowater.com/products/multi-stage-ro-filter-for-q60-countertop-water-dispenser"
-  },
-  {
-   "model": "RPFROSL700PCB",
-   "label": "PCB 3-Stage Filter - ROSL700, ROSL700BLK, ROSL700WHT",
-   "url": "https://briowater.com/products/brio-3-stage-water-filter-replacement-for-filtration-systems-rosl700-rosl700blk-rosl700wht"
   },
   {
    "model": "RPFTROE1000COLP",
@@ -2834,11 +2693,6 @@
    "model": "RPFROSL500PCB",
    "label": "PCB 3-Stage Filter for G-10 Series Tankless RO Systems",
    "url": "https://briowater.com/products/brio-3-stage-water-filter-replacement-for-filtration-systems"
-  },
-  {
-   "model": "RFCT25105PP",
-   "label": "PP Sediment Filter 2.5x10 - 5 Micron",
-   "url": "https://briowater.com/products/pp-sediment-filter-2-5x10-5-micron"
   },
   {
    "model": "RFIL2010GAC",
