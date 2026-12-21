@@ -160,6 +160,5 @@ from brio_page import brio_page
 os.makedirs(os.path.join(ROOT,'equipment'),exist_ok=True)
 open(os.path.join(ROOT,'equipment','brio-drinking-water.html'),'w').write(brio_page(HEADER, FOOTER, esc, BOOK, SITE))
 print('wrote brio-drinking-water')
-from equipment_hub import hub_page
-open(os.path.join(ROOT,'equipment','index.html'),'w').write(hub_page(HEADER, FOOTER, esc, BOOK, SITE))
-print('wrote equipment hub')
+import shop_pages
+for k in shop_pages.build_all(HEADER, FOOTER, esc, BOOK, ROOT): pass

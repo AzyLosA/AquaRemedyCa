@@ -8,14 +8,14 @@ Rules for new pages (daily growth run):
 - No free photo fits? Get new clean after-install photos from Workiz (owner tool equipment_evidence),
   crop/clean them (no clutter, faces, house numbers, cars, street views; never alter the equipment),
   save as images/opt/p-<subject>-800.webp + -1600.webp, then run this script.
-- Product images (smart*) may repeat: they are not install photos.
+- Product images (smart*, prod-*, brio-*) may repeat: they are not install photos.
 """
 import csv, glob, os, re, sys
 from PIL import Image
 
 root = sys.argv[1]
 here = os.path.dirname(os.path.abspath(__file__))
-REPEAT_OK = ('smart',)
+REPEAT_OK = ('smart', 'prod-', 'brio-')
 
 files = sorted({re.sub(r'-(800|1600)\.webp$', '', os.path.basename(p)) for p in glob.glob(os.path.join(root, 'images/opt/*.webp'))})
 used = {f: [] for f in files}

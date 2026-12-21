@@ -1,0 +1,1897 @@
+{
+ "checked": "2026-12-21",
+ "families": [
+  {
+   "ord": 9,
+   "id": "dispensers-stand-520",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 520 series bottleless floor-standing dispenser",
+   "photo": "prod-brio-dispensers-stand-520",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLPOU520UVF2_01.webp?v=1672822683",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLPOU520UVF2",
+     "label": "2 -Stage Filtered Water Dispenser - 520 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-tri-temp-2-stage-point-of-use-water-cooler-w-uv-self-cleaning"
+    },
+    {
+     "model": "CLPOU520UVF4BLK",
+     "label": "Black Stainless Ultrafiltration Bottleless Water Dispenser - 520",
+     "facts": {
+      "filters": ""
+     },
+     "url": "https://briowater.com/products/brio-500-series-4-stage-bottleless-water-cooler-black-stainless"
+    },
+    {
+     "model": "CLPOU520UVRO4",
+     "label": "Reverse Osmosis Stainless Bottleless Water Dispenser - Model 520",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-500-series-4-stage-ro-bottleless-water-cooler-color-stainless-steel"
+    },
+    {
+     "model": "CLPOU520UVF4",
+     "label": "Stainless Steel Ultrafiltration Bottleless Water Dispenser - Model 520",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-tri-temp-4-stage-point-of-use-water-cooler-w-uv-self-cleaning"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-stand-m730",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio Moderna 730 series bottleless floor-standing dispenser",
+   "photo": "prod-brio-dispensers-stand-m730",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU730UVF3_2000x2000_Frame_01_86f7bcdb-8c2e-4c80-9e71-676f89e3419d.jpg?v=1750974895",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLPOU730UVF3",
+     "label": "3-Stage Bottleless Water Dispenser - Moderna 730",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-730-series-3-stage-bottleless-water-cooler"
+    },
+    {
+     "model": "CLPOU730UVF3CF",
+     "label": "3-Stage Coffee Maker & Bottleless Water Filtration Dispenser - Moderna 730",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-3-stage-bottleless-water-cooler-with-single-cup-coffee-maker"
+    },
+    {
+     "model": "CLPOU730UVRO4CF",
+     "label": "4-Stage Reverse Osmosis Coffee Maker & Bottleless Water Cooler Dispenser - Moderna 730",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-coffee-maker-reverse-osmosis-bottleless-cooler"
+    },
+    {
+     "model": "CLPOU730UVRO4",
+     "label": "Reverse Osmosis Bottleless Water Dispenser - Moderna 730 RO",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-730-series-bottleless-reverse-osmosis-water-dispenser"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 3,
+   "id": "whole-house-wh3",
+   "brand": "Brio",
+   "cat": "whole-house",
+   "name": "Brio 3-stage whole house filtration",
+   "photo": "prod-brio-whole-house-wh3",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH310PHO_2000x2000_Frame_01.jpg?v=1745340072",
+   "how": "Water passes through the filters in the housings before it reaches your pipes. Each stage holds back a different kind of particle or taste, so the stages you pick depend on what is in your water. Cartridges are replaced on a schedule that depends on use.",
+   "variants": [
+    {
+     "model": "FSWH310PHO",
+     "label": "10\" Anti-Scale",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal"
+     },
+     "url": "https://briowater.com/products/brio-3-stage-home-filtration-system-10-inch-anti-scale-reduction"
+    },
+    {
+     "model": "FSWH310KDF",
+     "label": "10\" Heavy Metals",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal"
+     },
+     "url": "https://briowater.com/products/brio-3-stage-home-filtration-system-10-inch-heavy-metal-reduction"
+    },
+    {
+     "model": "FSWH310IMR",
+     "label": "10\" Iron & Manganese",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 50,000 gal"
+     },
+     "url": "https://briowater.com/products/brio-3-stage-home-filtration-system-with-10-iron-manganese-removal"
+    },
+    {
+     "model": "FSWH310STD",
+     "label": "10\" Multi-Purpose",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal",
+      "filters": "RFCTY4510PP, RFCTY4510GAC, RFCTY4510CTO"
+     },
+     "url": "https://briowater.com/products/brio-3-stage-home-filtration-system-with-10-inch-multi-purpose-filters"
+    },
+    {
+     "model": "FSWH300PHO",
+     "label": "20\" Anti-Scale",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520PP, RFCTY4520PHO, RFCTY45205CTO"
+     },
+     "url": "https://briowater.com/products/brio-3-stage-whole-house-filtration-system-anti-scale"
+    },
+    {
+     "model": "FSWH300KDF",
+     "label": "20\" Heavy Metals Filter",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520PP, RFCTY4520KDF, RFCTY45205CTO"
+     },
+     "url": "https://briowater.com/products/brio-3-stage-whole-house-filtration-system-heavy-metals"
+    },
+    {
+     "model": "FSWH300IMR",
+     "label": "20\" Iron & Manganese",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520PP, RFCTY45205CTO, RFCTY45205IMR"
+     },
+     "url": "https://briowater.com/products/brio-3-stage-whole-house-filtration-system-with-iron-manganese-removal"
+    },
+    {
+     "model": "FSWH300STD",
+     "label": "20\" Multi-Purpose Filter",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520PP, RFCTY4520GAC, RFCTY45205CTO"
+     },
+     "url": "https://briowater.com/products/brio-3-stage-whole-house-filtration-system-multi-purpose"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-counter-820",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 820 series bottleless countertop dispenser",
+   "photo": "prod-brio-dispensers-counter-820",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLCTPOU820UVF2_01.webp?v=1672822935",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLCTPOU820UVF2",
+     "label": "Stainless Steel Bottleless Countertop Water Dispenser - Model 820",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-800-series-countertop-bottleless-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 1,
+   "id": "whole-house-wh1",
+   "brand": "Brio",
+   "cat": "whole-house",
+   "name": "Brio single-stage whole house filtration",
+   "photo": "prod-brio-whole-house-wh1",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH110PHO_2000x2000_Frame_01.jpg?v=1745010998",
+   "how": "Water passes through the filters in the housings before it reaches your pipes. Each stage holds back a different kind of particle or taste, so the stages you pick depend on what is in your water. Cartridges are replaced on a schedule that depends on use.",
+   "variants": [
+    {
+     "model": "FSWH110PHO",
+     "label": "10\" Anti-Scale",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal"
+     },
+     "url": "https://briowater.com/products/single-stage-home-filtration-system-anti-scale-reduction"
+    },
+    {
+     "model": "FSWH110KDF",
+     "label": "10\" Heavy Metals",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal",
+      "filters": "RFCTY4510KDF"
+     },
+     "url": "https://briowater.com/products/single-stage-home-filtration-system-heavy-metal-reduction"
+    },
+    {
+     "model": "FSWH110PP",
+     "label": "10\" Sediment",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal",
+      "filters": "RFCTY4510PP"
+     },
+     "url": "https://briowater.com/products/single-stage-home-filtration-system-10-inch-sediment-filter"
+    },
+    {
+     "model": "FSWH120PHO",
+     "label": "20\" Anti-Scale",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520PHO"
+     },
+     "url": "https://briowater.com/products/single-stage-home-filtration-system-with-20-inch-anti-scale-filter"
+    },
+    {
+     "model": "FSWH120CTO",
+     "label": "20\" CTO",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY45205CTO"
+     },
+     "url": "https://briowater.com/products/single-stage-home-filtration-system-with-20-chemical-removal-filter"
+    },
+    {
+     "model": "FSWH120KDF",
+     "label": "20\" Heavy Metals",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520KDF"
+     },
+     "url": "https://briowater.com/products/single-stage-home-filtration-system-20-inch-heavy-metal-reduction"
+    },
+    {
+     "model": "FSWH120PP",
+     "label": "20\" Sediment",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY45205PP"
+     },
+     "url": "https://briowater.com/products/single-stage-home-filtration-system-with-20-inch-sediment-filter"
+    },
+    {
+     "model": "FSWH110CTO",
+     "label": "10\" Carbon Block Filter",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal",
+      "filters": "RFCTY4510CTO"
+     },
+     "url": "https://briowater.com/products/one-stage-whole-house-filtration-with-10-inch-chemical-removal-filter"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-430",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 430 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-430",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430SC-Main-Image.jpg?v=1708723214",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL430SC",
+     "label": "Bottom Load Water Dispenser - Model 430",
+     "facts": {
+      "noise": "55 dB or less"
+     },
+     "url": "https://briowater.com/products/brio-430-series-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-stand-300",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 300 series bottleless floor-standing dispenser",
+   "photo": "prod-brio-dispensers-stand-300",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU320WUVF3P_01.jpg?v=1683228735",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLPOU320WUVF3P",
+     "label": "3-Stage White Bottleless Water Cooler - 300 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/clpou320wuvf3p"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-520",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 520 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-520",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLNLPOU520SCF2B_2000x2000_Frame_01.jpg?v=1746120526",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLNLPOU520SCF2B",
+     "label": "Black Stainless Bottom Load & Water Filtration Dispenser - Model 520 No-Line",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-500-series-no-line-bottom-load-water-cooler-black-stainless-steel"
+    },
+    {
+     "model": "CLBL520SCBLK",
+     "label": "Black Stainless Bottom Load Water Dispenser - Model 520",
+     "facts": {
+      "noise": "50 dB or less"
+     },
+     "url": "https://briowater.com/products/brio-500-series-self-cleaning-bottom-load-black-stainless-water-cooler"
+    },
+    {
+     "model": "CLNLPOU520SCF2",
+     "label": "Bottom Load No-Line Water Filtration Dispenser - Model 520",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-520-series-self-cleaning-no-line-tri-temperature-bottom-load-2-stage-filtration-water-cooler"
+    },
+    {
+     "model": "CLBL520SCBLK",
+     "label": "Bottom Load Water Dispenser - Model 520",
+     "facts": {},
+     "url": "https://briowater.com/products/bottom-load-water-dispenser-model-520"
+    },
+    {
+     "model": "CLBL520SC",
+     "label": "Stainless Steel Bottom Load Water Dispenser - Model 520",
+     "facts": {
+      "noise": "50 dB or less"
+     },
+     "url": "https://briowater.com/products/clbl520sc"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "under-sink-filters-pfas",
+   "brand": "Brio",
+   "cat": "under-sink-filters",
+   "name": "Brio premium under-sink filter, PFAS reduction",
+   "photo": "prod-brio-under-sink-filters-pfas",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100A11SS_Listing_Images_01.png?v=1790274044",
+   "how": "A filter housing sits under the sink and treats the cold water going to one tap. It has no tank and no membrane, so it does not waste water the way reverse osmosis does.",
+   "variants": [
+    {
+     "model": "FUS100A11SS",
+     "label": "11\" Premium Under Sink Filter PFAS-Reduction System",
+     "facts": {},
+     "url": "https://briowater.com/products/11-premium-under-sink-filter-pfas-reduction-system"
+    },
+    {
+     "model": "FUS100F11SS",
+     "label": "11\" Premium Under Sink Filter PFAS-Reduction System & Faucet",
+     "facts": {},
+     "url": "https://briowater.com/products/11-premium-under-sink-filter-pfas-reduction-system-faucet"
+    },
+    {
+     "model": "FUS100A16SS",
+     "label": "16\" Premium Under Sink Filter PFAS-Reduction System",
+     "facts": {},
+     "url": "https://briowater.com/products/16-premium-under-sink-filter-pfas-reduction-system"
+    },
+    {
+     "model": "FUS100F16SS",
+     "label": "16\" Premium Under Sink Filter PFAS-Reduction System & Faucet",
+     "facts": {},
+     "url": "https://briowater.com/products/16-premium-under-sink-filter-pfas-reduction-system-faucet"
+    },
+    {
+     "model": "FUS100A22SS",
+     "label": "22\" Premium Under Sink Filter PFAS-Reduction System",
+     "facts": {},
+     "url": "https://briowater.com/products/22-premium-under-sink-filter-pfas-reduction-system"
+    },
+    {
+     "model": "FUS100A26SS",
+     "label": "26\" Premium Under Sink Filter PFAS-Reduction System",
+     "facts": {
+      "filters": "RPFFUS100SS26"
+     },
+     "url": "https://briowater.com/products/26-premium-under-sink-filter-pfas-reduction-system"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-counter-simpl",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio SIMPL bottleless countertop dispenser",
+   "photo": "prod-brio-dispensers-counter-simpl",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOUW2_2000x2000_Frame_01.jpg?v=1738195549",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLCTPOUW2",
+     "label": "2-Stage Countertop Water Dispenser - SIMPL Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-countertop-water-dispenser-2-stage-filtration-refillable-tank"
+    },
+    {
+     "model": "CLCTPOUW2A",
+     "label": "3-Stage Dual Temp Countertop Water Dispenser - SIMPL Series",
+     "facts": {},
+     "url": "https://briowater.com/products/countertop-filtered-water-dispenser-3-stage-filtration-refillable-tank"
+    },
+    {
+     "model": "CLCTPOUW3UVF1",
+     "label": "SIMPL W3 Countertop 2-in-1 Mineralization Water Filter Dispenser",
+     "facts": {
+      "filters": "RFCLCTPOUW3UVF1"
+     },
+     "url": "https://briowater.com/products/brio-simpl-countertop-water-dispenser-with-2-7-liter-refillable-tank"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "ice-machines-nugget",
+   "brand": "Brio",
+   "cat": "ice-machines",
+   "name": "Brio 740i countertop nugget ice maker",
+   "photo": "prod-brio-ice-machines-nugget",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/IMCT740ISC_Listing_Images_01_f8d496b7-7363-4cf9-a50e-f59c03609e87.jpg?v=1776899599",
+   "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
+   "variants": [
+    {
+     "model": "IMCT740ISC",
+     "label": "Countertop Nugget Ice Maker - 740i",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-740i-countertop-nugget-ice-maker"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-m730",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio Moderna 730 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-m730",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL730SCCF_Listing_Images_01.jpg?v=1773996076",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL730SCCF",
+     "label": "Coffee Maker & Bottom Load Water Dispenser - Moderna 730 Cafe",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-coffee-maker-bottom-load-water-cooler"
+    },
+    {
+     "model": "CLBL730SC",
+     "label": "Self-Cleaning Stainless Steel Bottom Load Water Dispenser - Moderna 730",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-730-series-self-cleaning-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-top-320",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 320 series top-load water cooler",
+   "photo": "prod-brio-dispensers-top-320",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL320BSLDB_2000x2000_Frame_01.png?v=1760474451",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLTL320BSLDB",
+     "label": "Top Load Water Dispenser with Built-In Pet Station - Model 320",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-top-load-water-cooler-with-pet-station"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "ice-machines-monarch",
+   "brand": "Brio",
+   "cat": "ice-machines",
+   "name": "Brio Monarch commercial ice machines",
+   "photo": "prod-brio-ice-machines-monarch",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ICMB120FCM_2000x2000_Frame_01.jpg?v=1754593851",
+   "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
+   "variants": [
+    {
+     "model": "ICMB120FCM",
+     "label": "Monarch 120 lb. Capacity Ice Machine with 40 lb. Storage Bin",
+     "facts": {
+      "ice": "120 lb per day",
+      "bin": "40 lb"
+     },
+     "url": "https://briowater.com/products/monarch-120-lb-capacity-ice-machine-with-40-lb-storage-bin"
+    },
+    {
+     "model": "ICMB210FCM",
+     "label": "Monarch 210 lb Capacity Ice Machine with 80 lb Storage Bin",
+     "facts": {
+      "ice": "210 lb per day",
+      "bin": "80 lb"
+     },
+     "url": "https://briowater.com/products/monarch-210-lb-capacity-ice-machine-with-80-lb-storage-bin"
+    },
+    {
+     "model": "ICMB280FCM",
+     "label": "Monarch 280 lb. Capacity Ice Machine with 80 lb. Storage Bin",
+     "facts": {
+      "ice": "280 lb per day",
+      "bin": "80 lb"
+     },
+     "url": "https://briowater.com/products/monarch-280-lb-capacity-ice-machine-with-80-lb-storage-bin"
+    },
+    {
+     "model": "ICMB80FCM",
+     "label": "Monarch 80 Lb Capacity Ice Machine with 33 Lb Storage Bin",
+     "facts": {
+      "ice": "80 lb per day",
+      "bin": "33 lb"
+     },
+     "url": "https://briowater.com/products/monarch-80-lb-capacity-ice-machine-with-33-lb-storage-bin"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-425",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 425 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-425",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL425_2000x2000_Frame_01.jpg?v=1738790103",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL425",
+     "label": "Black Tri-Temperature Bottom Load Water Dispenser - Model 425",
+     "facts": {},
+     "url": "https://briowater.com/products/425-black-bottom-load-tri-temperature-water-cooler"
+    },
+    {
+     "model": "CLBL425SS",
+     "label": "Stainless Steel Bottom Load Tri Temperature Water Dispenser - Model 425",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-425-stainless-steel-bottom-load-tri-temperature-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-top-430",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 430 series top-load water cooler",
+   "photo": "prod-brio-dispensers-top-430",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430_2000x2000_Frame_01.jpg?v=1758150261",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLTL430",
+     "label": "Hot & Cold Top Load Water Cooler - 430 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-430-series-hot-cold-top-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-counter-630",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 630 series bottleless countertop dispenser",
+   "photo": "prod-brio-dispensers-counter-630",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU630UV2SB_2000x2000_Frame_01.jpg?v=1739835800",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLCTPOU630UV2SB",
+     "label": "2-Stage Sparkling Countertop Water Dispenser - 630 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/two-stage-sparkling-countertop-water-dispenser-with-refillable-5l-tank"
+    },
+    {
+     "model": "CLCTPOU630UVROB",
+     "label": "3-Stage Reverse Osmosis Countertop Water Dispenser - 630 Series",
+     "facts": {
+      "filters": "NFMPP5M, "
+     },
+     "url": "https://briowater.com/products/3-stage-reverse-osmosis-countertop-water-dispenser-with-tri-temp-dispensing"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "under-sink-filters-allinone",
+   "brand": "Brio",
+   "cat": "under-sink-filters",
+   "name": "Brio high-capacity all-in-one under-sink filter",
+   "photo": "prod-brio-under-sink-filters-allinone",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100A11_2000x2000_Frame_01_57fbec8b-5eba-493d-828f-b766b9f586ae.jpg?v=1740423106",
+   "how": "A filter housing sits under the sink and treats the cold water going to one tap. It has no tank and no membrane, so it does not waste water the way reverse osmosis does.",
+   "variants": [
+    {
+     "model": "FUS100A11",
+     "label": "11\" High Capacity All-in-One Under Sink Water Filter",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-11-single-housing-undersink-water-filtration-system"
+    },
+    {
+     "model": "FUS100F11",
+     "label": "11\" High Capacity All-in-One Under Sink Water Filter & Faucet",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-11-single-housing-undersink-water-filtration-system-with-faucet"
+    },
+    {
+     "model": "FUS100A16",
+     "label": "16\" High Capacity All-in-One Under Sink Water Filter",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-16-single-housing-undersink-water-filtration-system"
+    },
+    {
+     "model": "FUS100F16",
+     "label": "16\" High Capacity All-in-One Under Sink Water Filter & Faucet",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-16-single-housing-undersink-water-filtration-system-with-faucet"
+    },
+    {
+     "model": "FUS100A22",
+     "label": "22\" High Capacity All-in-One Under Sink Water Filter",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-22-single-housing-undersink-water-filtration-system"
+    },
+    {
+     "model": "FUS100F22",
+     "label": "22\" High Capacity All-in-One Under Sink Water Filter & Faucet",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-22-single-housing-undersink-water-filtration-system-with-faucet"
+    },
+    {
+     "model": "FUS100A26",
+     "label": "26\" High Capacity All-in-One Under Sink Water Filter",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-26-single-housing-undersink-water-filtration-system"
+    },
+    {
+     "model": "FUS100F26",
+     "label": "26\" High Capacity All-in-One Under Sink Water Filter & Faucet",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-26-single-housing-undersink-water-filtration-system-with-faucet"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-top-130",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 130 series top-load water cooler",
+   "photo": "prod-brio-dispensers-top-130",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL130_2000x2000_Frame_01.png?v=1754338957",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLTL130",
+     "label": "Top Load Water Cooler - 130 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-130-black-top-load-water-cooler"
+    },
+    {
+     "model": "CLTL130SS",
+     "label": "Top Load Water Cooler Stainless Steel- 130 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-130-stainless-steel-top-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-130",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 130 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-130",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL130_2000x2000_Frame_01.jpg?v=1747267713",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL130",
+     "label": "Black Bottom Load Water Dispenser - Model 130",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-130-series-bottom-load-water-cooler-black"
+    },
+    {
+     "model": "CLBL130SS",
+     "label": "Stainless Steel Bottom Load Water Dispenser - Model 130",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-130-series-stainless-steel-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-745",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 745 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-745",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL745SC_2000x2000_Frame_01.jpg?v=1739926610",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL745SC",
+     "label": "Bottom Load Tri-Temp Water Dispenser - Model 745",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-745-series-self-cleaning-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-top-530",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 530 series top-load water cooler",
+   "photo": "prod-brio-dispensers-top-530",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL530_2000x2000_Frame_01.jpg?v=1738784943",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLTL530",
+     "label": "Hot & Cold Top Load Water Cooler - 530 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-530-black-stainless-steel-top-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 2,
+   "id": "whole-house-wh2",
+   "brand": "Brio",
+   "cat": "whole-house",
+   "name": "Brio 2-stage whole house filtration",
+   "photo": "prod-brio-whole-house-wh2",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH210PHO_2000x2000_Frame_01.jpg?v=1745272764",
+   "how": "Water passes through the filters in the housings before it reaches your pipes. Each stage holds back a different kind of particle or taste, so the stages you pick depend on what is in your water. Cartridges are replaced on a schedule that depends on use.",
+   "variants": [
+    {
+     "model": "FSWH210PHO",
+     "label": "10\" Anti-Scale",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal"
+     },
+     "url": "https://briowater.com/products/two-stage-home-filtration-system-10-inch-anti-scale-reduction"
+    },
+    {
+     "model": "FSWH210KDF",
+     "label": "10\" Heavy Metals",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal"
+     },
+     "url": "https://briowater.com/products/two-stage-home-filtration-system-heavy-metal-reduction"
+    },
+    {
+     "model": "FSWH210STD",
+     "label": "10\" Multi-Purpose",
+     "facts": {
+      "flow": "720 GPH",
+      "life": "12 mo or 50,000 gal"
+     },
+     "url": "https://briowater.com/products/two-stage-home-filtration-system-10-inch-multi-purpose"
+    },
+    {
+     "model": "FSWH220PHO",
+     "label": "20\" Anti-Scale",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520PHO, RFCTY45205CTO"
+     },
+     "url": "https://briowater.com/products/two-stage-home-filtration-system-20-inch-anti-scale-reduction"
+    },
+    {
+     "model": "FSWH220KDF",
+     "label": "20\" Heavy Metals",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520PP, RFCTY4520KDF"
+     },
+     "url": "https://briowater.com/products/two-stage-home-filtration-system-20-inch-heavy-metals"
+    },
+    {
+     "model": "FSWH220STD",
+     "label": "20\" Multi-Purpose",
+     "facts": {
+      "flow": "900 GPH",
+      "life": "12 mo or 100,000 gal",
+      "filters": "RFCTY4520PP, RFCTY45205CTO"
+     },
+     "url": "https://briowater.com/products/two-stage-home-filtration-system-20-inch-multi-purpose"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-740",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 740 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-740",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL740SC_2000x2000_Frame_01.jpg?v=1738717295",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL740SCW",
+     "label": "Bottom Load Water Dispenser - Model 740",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-740-series-self-cleaning-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "faucets-curvy",
+   "brand": "Brio",
+   "cat": "faucets",
+   "name": "Brio Curvy Classic series faucet",
+   "photo": "prod-brio-faucets-curvy",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBB_2000x2000_Frame_01.jpg?v=1746554446",
+   "how": "A separate faucet on the sink dispenses the filtered water from your under-sink system. Pick the style and finish that matches your kitchen.",
+   "variants": [
+    {
+     "model": "ACFC307MBB",
+     "label": "Brushed Bronze",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-curvy-classic-series-water-faucet-brushed-bronze"
+    },
+    {
+     "model": "ACFC307MBG",
+     "label": "Brushed Gold",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-curvy-classic-series-water-faucet-brushed-gold"
+    },
+    {
+     "model": "ACFC307MBN",
+     "label": "Brushed Nickel",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-water-faucet-for-filtration-system-curvy-classic-series-lead-free-brushed-nickel-finish"
+    },
+    {
+     "model": "ACFC307MC",
+     "label": "Chrome",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-water-faucet-for-filtration-system-curvy-classic-series-chrome-finish"
+    },
+    {
+     "model": "ACFC307MWHT",
+     "label": "White",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-water-faucet-for-filtration-system-curvy-classic-series-white-finish"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "faucets-modern",
+   "brand": "Brio",
+   "cat": "faucets",
+   "name": "Brio Modern series faucet",
+   "photo": "prod-brio-faucets-modern",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC705M273BB_2000x2000_Frame_01.jpg?v=1746554020",
+   "how": "A separate faucet on the sink dispenses the filtered water from your under-sink system. Pick the style and finish that matches your kitchen.",
+   "variants": [
+    {
+     "model": "ACFC705M273BB",
+     "label": "Brushed Bronze",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-modern-series-water-faucet-brushed-bronze"
+    },
+    {
+     "model": "ACFC705M273BG",
+     "label": "Brushed Gold",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-modern-series-water-faucet-brushed-gold"
+    },
+    {
+     "model": "ACFC705M273C",
+     "label": "Chrome",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-modern-series-water-faucet-chrome"
+    },
+    {
+     "model": "ACFC705M273WHT",
+     "label": "White",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-modern-series-water-faucet-white"
+    },
+    {
+     "model": "ACFC709BN",
+     "label": "Built-In Base",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-modern-series-water-faucet-built-in-base"
+    },
+    {
+     "model": "ACFC705M273BN",
+     "label": "Brushed Nickel",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-modern-series-water-faucet-brushed-nickel"
+    },
+    {
+     "model": "ACFC705M31BN",
+     "label": "31mm Brushed Nickel",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-modern-series-water-faucet-31mm-brushed-nickel"
+    },
+    {
+     "model": "ACFC705M273BLK",
+     "label": "Matte Black",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-modern-series-water-faucet-matte-black"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-counter-q60",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio Q60 bottleless countertop dispenser",
+   "photo": "prod-brio-dispensers-counter-q60",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU60UVRO1_2000x2000_Frame_01_1b69dfcc-cf4e-476a-afa1-e72aeac838d1.jpg?v=1755810950",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLCTPOU60UVRO1",
+     "label": "Reverse Osmosis Sparkling Countertop Water Dispenser - Model Q60",
+     "facts": {
+      "filters": "RFCLCTPOU60"
+     },
+     "url": "https://briowater.com/products/brio-4-stage-reverse-osmosis-sparkling-countertop-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-counter-q20",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio Q20 bottleless countertop dispenser",
+   "photo": "prod-brio-dispensers-counter-q20",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU20UVRO3_2000x2000_Frame_01.jpg?v=1739830244",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLCTPOU20UVRO3",
+     "label": "Reverse Osmosis Countertop Water Dispenser - Q20",
+     "facts": {
+      "filters": "RFROCLCTPOU20, RFPACCLCTPOU20, RFCTOCLCTPOU20"
+     },
+     "url": "https://briowater.com/products/brio-countertop-reverse-osmosis-water-dispenser-with-refillable-tank"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "specialty-uv",
+   "brand": "Brio",
+   "cat": "specialty",
+   "name": "Brio UV-C ultraviolet lights",
+   "photo": "prod-brio-specialty-uv",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/UVS10_2000x2000_Frame_01.jpg?v=1723488106",
+   "how": "Ultraviolet light inactivates microorganisms in water without chemicals. It is used after the filters, as a final step.",
+   "variants": [
+    {
+     "model": "UVS10",
+     "label": "UV-C Ultraviolet Light - 10 GPM",
+     "facts": {
+      "flow": "10 GPM",
+      "size": "34.8\"L x 2.5\"D, flow rate: 10 GPM, life expectancy: 8000 hours/1 year, 3/4\" MNPT inlet and",
+      "lamp": "8000 hours/1 year",
+      "ports": "3/4\" MNPT"
+     },
+     "url": "https://briowater.com/products/brio-uv-c-ultraviolet-light-10-gpm"
+    },
+    {
+     "model": "UVS12",
+     "label": "UV-C Ultraviolet Light - 12 GPM",
+     "facts": {
+      "flow": "12 GPM",
+      "size": "37.4\"L x 2.5\"D, flow rate: 12 GPM, life expectancy: 8000 hours/1 year, 3/4\" MNPT inlet and",
+      "lamp": "8000 hours/1 year",
+      "ports": "3/4\" MNPT"
+     },
+     "url": "https://briowater.com/products/brio-uv-c-ultraviolet-light-12-gpm"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "ice-machines-ice-520",
+   "brand": "Brio",
+   "cat": "ice-machines",
+   "name": "Brio 520 series ice and water dispenser",
+   "photo": "prod-brio-ice-machines-ice-520",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL520SCIC_2000x2000_Frame_01_d74f9579-3e56-42ef-a9ef-1a7a4ec5e2cd.jpg?v=1739902493",
+   "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
+   "variants": [
+    {
+     "model": "CLBL520SCIC",
+     "label": "Bottom Load Bullet Ice & Hot/Cold Water Dispenser - Model 520 Ice",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-520-ice-dispenser-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "ice-machines-ice-420",
+   "brand": "Brio",
+   "cat": "ice-machines",
+   "name": "Brio 420 series ice and water dispenser",
+   "photo": "prod-brio-ice-machines-ice-420",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL420SCIC_2000x2000_Frame_01_90cf32fe-3107-482d-8e6e-03bee3fc3d77.jpg?v=1739901442",
+   "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
+   "variants": [
+    {
+     "model": "CLBL420SCIC",
+     "label": "Bottom Load Bullet Ice & Hot/Cold Water Dispenser - Model 420 Ice",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-420-ice-dispenser-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "ice-machines-ice-320",
+   "brand": "Brio",
+   "cat": "ice-machines",
+   "name": "Brio 320 series ice and water dispenser",
+   "photo": "prod-brio-ice-machines-ice-320",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_01_50b8401c-29a2-4742-bfc6-a4780bf29e40.jpg?v=1739901243",
+   "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
+   "variants": [
+    {
+     "model": "CLBL320SCIC",
+     "label": "Bottom Load Bullet Ice & Hot/Cold Water Dispenser - Model 320 Ice",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-320-ice-dispenser-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-counter-m720",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio Moderna 720 series bottleless countertop dispenser",
+   "photo": "prod-brio-dispensers-counter-m720",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/1_8cfeeaba-42ea-4126-a8fb-21eaa06db68e.webp?v=1672811665",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLCTPOU720UVF3",
+     "label": "Stainless Steel Bottleless Countertop Water Dispenser - Moderna 720",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-3-stage-countertop-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "faucets-classic",
+   "brand": "Brio",
+   "cat": "faucets",
+   "name": "Brio Classic series faucet",
+   "photo": "prod-brio-faucets-classic",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBLK_2000x2000_Frame_01.jpg?v=1746547567",
+   "how": "A separate faucet on the sink dispenses the filtered water from your under-sink system. Pick the style and finish that matches your kitchen.",
+   "variants": [
+    {
+     "model": "ACFC307MBLK",
+     "label": "Matte Black",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-classic-series-water-faucet-matte-black"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-stand-430",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 430 series bottleless floor-standing dispenser",
+   "photo": "prod-brio-dispensers-stand-430",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU430UVF3_2000x2000_Frame_01.jpg?v=1705442264",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLPOU430UVF3",
+     "label": "3-Stage Bottleless Water Filtration Dispenser - 430 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-430-series-3-stage-bottleless-water-cooler"
+    },
+    {
+     "model": "CLPOU430UVRO4",
+     "label": "4-Stage Reverse Osmosis Bottleless Water Filtration Dispenser - 430 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-430-series-4-stage-ro-bottleless-water-dispenser-filters-included"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-stand-530",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 530 series bottleless floor-standing dispenser",
+   "photo": "prod-brio-dispensers-stand-530",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU530UVF3_2000x2000_Frame_01.jpg?v=1704935793",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLPOU530UVF3",
+     "label": "3-Stage Bottleless Water Filtration Dispenser - 530 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-530-series-3-stage-bottle-less-water-dispenser-filters-included"
+    },
+    {
+     "model": "CLPOU530UVRO4",
+     "label": "4-Stage Reverse Osmosis Filtration Water Dispenser - 530",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-530-series-4-stage-ro-bottle-less-water-dispenser-filters-included"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-530",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 530 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-530",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_01.jpg?v=1705439638",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL530SCW",
+     "label": "Stainless Steel Bottom Load Water Dispenser - Model 530 BL",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-530-series-bottom-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "ice-machines-ice-m720",
+   "brand": "Brio",
+   "cat": "ice-machines",
+   "name": "Brio Moderna 720 series ice and water dispenser",
+   "photo": "prod-brio-ice-machines-ice-m720",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SCIC_01.jpg?v=1698785502",
+   "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
+   "variants": [
+    {
+     "model": "CLBL720SCIC",
+     "label": "Bottom Load Bullet Ice & Hot/Cold Water Stainless Steel Dispenser - Moderna 720 Ice",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-bottom-load-water-cooler-and-ice-dispenser-hot-and-cold-water"
+    },
+    {
+     "model": "CLPOU720UVF3IC",
+     "label": "Filtered Bullet Ice & Water Stainless Steel Dispenser - Moderna 720 Ice",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-3-stage-filtered-water-cooler-ice-maker"
+    },
+    {
+     "model": "CLPOU720UVRO4IC",
+     "label": "Reverse Osmosis Filtered Bullet Ice & Hot/Cold Water Stainless Steel Dispenser - Moderna 720 Ice",
+     "facts": {},
+     "url": "https://briowater.com/products/moderna-4-stage-reverse-osmosis-bottleless-water-dispenser-ice-maker"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-320",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 320 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-320",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320BSCP_2000x2000_Frame_01.jpg?v=1683059757",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL320BSCP",
+     "label": "Black Bottom Load Water Dispenser - Model 320",
+     "facts": {},
+     "url": "https://briowater.com/products/clbl320bscp"
+    },
+    {
+     "model": "CLBL320SCP",
+     "label": "Stainless Steel Bottom Load Water Dispenser - Model 320",
+     "facts": {},
+     "url": "https://briowater.com/products/clbl320scp"
+    },
+    {
+     "model": "CLBL320WSCP",
+     "label": "White Bottom Load Water Dispenser - Model 320",
+     "facts": {},
+     "url": "https://briowater.com/products/clbl320wscp"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-top-420",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 420 series top-load water cooler",
+   "photo": "prod-brio-dispensers-top-420",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL420-01.webp?v=1672819345",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLTL420V2",
+     "label": "Top Load Water Cooler - 420 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/cltl420"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-stand-420",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 420 series bottleless floor-standing dispenser",
+   "photo": "prod-brio-dispensers-stand-420",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOURO420SCV2_2000x2000_Frame_01_5df62a9e-4081-428e-81ad-730f6e17cbe4.jpg?v=1742237092",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLPOURO420SCV2",
+     "label": "Reverse Osmosis Bottleless Water Dispenser - Model 420 RO",
+     "facts": {},
+     "url": "https://briowater.com/products/clpouro420sc"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-top-520",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 520 series top-load water cooler",
+   "photo": "prod-brio-dispensers-top-520",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL520BLK-01_52d61604-40bb-4e35-b92e-f0146c771f2a.webp?v=1672823011",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLTL520BLK",
+     "label": "Black Stainless Top Load Water Cooler - 520 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-500-series-top-load-black-stainless-water-cooler"
+    },
+    {
+     "model": "CLCTTL520",
+     "label": "Countertop Top Load Water Cooler - 520 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-countertop-tri-temp-point-of-use-water-cooler"
+    },
+    {
+     "model": "CL520",
+     "label": "Hot & Cold Top Load Water Cooler - 520 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/cl520"
+    },
+    {
+     "model": "CLTL520",
+     "label": "Stainless Top Load Water Cooler - 520 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-essential-series-tri-temp-top-load-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-top-500",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 500 series top-load water cooler",
+   "photo": "prod-brio-dispensers-top-500",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CL500-01.webp?v=1672814857",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CL500",
+     "label": "Hot & Cold Top Load Water Cooler - 500 Series",
+     "facts": {},
+     "url": "https://briowater.com/products/cl500"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-counter-moderna",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio Moderna series bottleless countertop dispenser",
+   "photo": "prod-brio-dispensers-counter-moderna",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/1_986fa0b9-f27e-4bc8-8c8a-fd5ccad849c2.webp?v=1672811757",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLCTPOU720UVF3B",
+     "label": "3-Stage Black Stainless Filtered Countertop Water Cooler - Moderna Series",
+     "facts": {},
+     "url": "https://briowater.com/products/bsp_draft-brio-moderna-countertop-bottleless-water-cooler"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-counter-520",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio 520 series bottleless countertop dispenser",
+   "photo": "prod-brio-dispensers-counter-520",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU520UVF2_Listing_Images_01.jpg?v=1768513185",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLCTPOU520UVF2",
+     "label": "Bottleless Countertop Water Dispenser - Model 520",
+     "facts": {
+      "filters": "NFMPP5M"
+     },
+     "url": "https://briowater.com/products/brio-tri-temp-2-stage-countertop-point-of-use-water-cooler-w-uv-self-cleaning"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 9,
+   "id": "dispensers-bottom-m720",
+   "brand": "Brio",
+   "cat": "dispensers",
+   "name": "Brio Moderna 720 series bottom-load water dispenser",
+   "photo": "prod-brio-dispensers-bottom-m720",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SCBLK_Listing_Images_01.jpg?v=1764895313",
+   "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
+   "variants": [
+    {
+     "model": "CLBL720SCBLK",
+     "label": "Black Stainless Bottom Load Water Dispenser - Moderna 720",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-self-cleaning-bottom-load-water-cooler-black-stainless"
+    },
+    {
+     "model": "CLBL720SC",
+     "label": "Bottom Load Water Dispenser - 720 Moderna",
+     "facts": {},
+     "url": "https://briowater.com/products/brio-moderna-tri-temp-bottom-load-water-cooler-stainless-steel"
+    }
+   ],
+   "checked": "2026-12-21"
+  }
+ ],
+ "filters": [
+  {
+   "model": "RPFFUS10011",
+   "label": "11\" High Capacity All-in-One Under Sink Replacement Filter",
+   "url": "https://briowater.com/products/brio-11-multi-stage-replacement-filter"
+  },
+  {
+   "model": "FTKGPOC11U",
+   "label": "11\" Post Carbon Inline 1/4\" U-Type Filter",
+   "url": "https://briowater.com/products/brio-11-post-carbon-inline-1-4-u-type-filter"
+  },
+  {
+   "model": "FTKGPRC11I",
+   "label": "11\" Pre Carbon Inline 1/4\" I-Type Filter",
+   "url": "https://briowater.com/products/brio-11-pre-carbon-inline-1-4-i-type-filter"
+  },
+  {
+   "model": "FTKGPRC11U",
+   "label": "11\" Pre Carbon Inline 1/4\" U-Type Filter",
+   "url": "https://briowater.com/products/brio-11-pre-carbon-inline-1-4-u-type-filter"
+  },
+  {
+   "model": "RPFFUS100SS11",
+   "label": "11\" Premium Under Sink Filter - 825 Gallon Capacity",
+   "url": "https://briowater.com/products/11-premium-undersink-replacement-filter-825-gallon-capacity"
+  },
+  {
+   "model": "FTKGSED11U",
+   "label": "11\" Sediment Inline 1/4\" U-Type Filter",
+   "url": "https://briowater.com/products/brio-11-sediment-inline-1-4-u-type-filter"
+  },
+  {
+   "model": "RPFFUS10016",
+   "label": "16\" High Capacity All-in-One Under Sink Replacement Filter",
+   "url": "https://briowater.com/products/brio-16-multi-stage-replacement-filter"
+  },
+  {
+   "model": "RPFFUS100SS16",
+   "label": "16\" Premium Under Sink Filter - 1200 Gal. Capacity",
+   "url": "https://briowater.com/products/16-premium-undersink-replacement-filter-1200-gallon-capacity"
+  },
+  {
+   "model": "RFPACCLCTPOU20",
+   "label": "2-in-1 PAC Filter - Q20 Dispenser",
+   "url": "https://briowater.com/products/2-in-1-pac-replacement-filter-for-q20-countertop-dispenser"
+  },
+  {
+   "model": "RPFFUS10022",
+   "label": "22\" High Capacity All-in-One Under Sink Replacement Filter",
+   "url": "https://briowater.com/products/brio-22-multi-stage-replacement-filter"
+  },
+  {
+   "model": "RPFFUS100SS22",
+   "label": "22\" Premium Under Sink Filter - 1650 Gal. Capacity",
+   "url": "https://briowater.com/products/22-premium-undersink-replacement-filter-1650-gallon-capacity"
+  },
+  {
+   "model": "RPFFUS10026",
+   "label": "26\" High Capacity All-in-One Under Sink Replacement Filter",
+   "url": "https://briowater.com/products/brio-26-multi-stage-replacement-filter"
+  },
+  {
+   "model": "RPFFUS100SS26",
+   "label": "26\" Premium Under Sink Filter - 1950 Gal. Capacity",
+   "url": "https://briowater.com/products/26-premium-undersink-replacement-filter-1950-gallon-capacity"
+  },
+  {
+   "model": "RPFUF100F",
+   "label": "3-in-1 Ultrafiltration Filter for Amphora Under Sink Systems",
+   "url": "https://briowater.com/products/brio-3-stage-ultra-filtration-water-filter-replacement-for-filtration-systems-uf100fblk-and-uf100fwht"
+  },
+  {
+   "model": "RPFROP100",
+   "label": "5-in-1 RO Filter - ROP100 Series",
+   "url": "https://briowater.com/products/brio-5-stage-water-filter-replacement-for-filtration-system-rop100"
+  },
+  {
+   "model": "FTKGPOC6U",
+   "label": "6\" Post Carbon Inline 1/4\" U-Type Filter",
+   "url": "https://briowater.com/products/brio-6-inch-post-carbon-inline-1-4-inch-u-type-filter"
+  },
+  {
+   "model": "FTKGPRC6U",
+   "label": "6\" Pre Carbon Inline 1/4\" U-Type Filter",
+   "url": "https://briowater.com/products/brio-6-inch-pre-carbon-inline-1-4-inch-u-type-filter"
+  },
+  {
+   "model": "ALK4520DIV2",
+   "label": "Alkafuse Drop-In Alkaline Filter, 150,000 L, 4.5\" x 20\"",
+   "url": "https://briowater.com/products/brio-alkafuse-drop-in-alkaline-filter-replacement-150000-liters"
+  },
+  {
+   "model": "ALKC11S",
+   "label": "Alkafuse In-Line Alkaline Filter, 8,000 L, 1/4\" quick-fit",
+   "url": "https://briowater.com/products/brio-alkafuse-in-line-alkaline-filter-for-standard-under-sink-water-filter-systems-8000-liters"
+  },
+  {
+   "model": "MIB200PKF",
+   "label": "Brio 2-Stage Filter Kit - UVF2-1500 Models",
+   "url": "https://briowater.com/products/brio-2-stage-water-cooler-filter-replacement-kit-for-models-with-uvf2-1500-gallons"
+  },
+  {
+   "model": "MIB300PKF",
+   "label": "Brio 3-Stage Filter Kit - UVF3 Models",
+   "url": "https://briowater.com/products/brio-3-stage-water-cooler-filter-replacement-kit-for-models-with-uvf3"
+  },
+  {
+   "model": "MI4PKRO",
+   "label": "Brio 4-Stage Filter Kit - RO Systems",
+   "url": "https://briowater.com/products/brio-4-stage-ro-water-cooler-filter-replacement-kit-for-model-clpourosc420ro"
+  },
+  {
+   "model": "MIB400PKUF",
+   "label": "Brio 4-Stage Filter Kit - UVF4 Models",
+   "url": "https://briowater.com/products/brio-4-stage-uf-water-cooler-filter-replacement-kit-for-models-with-uvf4"
+  },
+  {
+   "model": "MIB400PKRM",
+   "label": "Brio 4-Stage Filter Kit with Mineralization - UVRO Systems",
+   "url": "https://briowater.com/products/brio-4-stage-filter-kit-with-mineralization-uvro-systems"
+  },
+  {
+   "model": "MIB400PKRO",
+   "label": "Brio 4-Stage Filter Kit- UVRO Models",
+   "url": "https://briowater.com/products/brio-4-stage-filter-kit-uvro-model"
+  },
+  {
+   "model": "RFCT25105CTO",
+   "label": "CTO Coconut Shell Activated Carbon-Block Cartridge 2.5\" x 10\"; 5 Micron",
+   "url": "https://briowater.com/products/brio-cto-coconut-shell-activated-carbon-block-cartridge-2-5-10-5-micron"
+  },
+  {
+   "model": "RFCTOCLCTPOU20",
+   "label": "Carbon Rod Filter - Q20 Dispenser",
+   "url": "https://briowater.com/products/carbon-rod-replacement-filter-for-q20-countertop-dispenser"
+  },
+  {
+   "model": "FLRM2825",
+   "label": "Commercial Reverse Osmosis Membrane 2200 GPD",
+   "url": "https://briowater.com/products/brio-commercial-reverse-osmosis-membrane-2200-gpd"
+  },
+  {
+   "model": "FLRM1132",
+   "label": "Commercial Reverse Osmosis Membrane 2500 GPD",
+   "url": "https://briowater.com/products/brio-ulp-4040-ro-membrane"
+  },
+  {
+   "model": "TW30-PRO-4040",
+   "label": "DuPont FilmTec Commercial Reverse Osmosis Membrane 2600 GPD Tape",
+   "url": "https://briowater.com/products/dupont-filmtec-commercial-reverse-osmosis-membrane-2600-gpd-tape"
+  },
+  {
+   "model": "XLEPRO4040",
+   "label": "DuPont FilmTec Commercial Reverse Osmosis Membrane 2750 GPD",
+   "url": "https://briowater.com/products/dupont-filmtec-commercial-reverse-osmosis-membrane-2750-gpd"
+  },
+  {
+   "model": "LFCTQ105",
+   "label": "Final Carbon Filter - Legacy Series",
+   "url": "https://briowater.com/products/lfctq105"
+  },
+  {
+   "model": "RFCT2510GAC",
+   "label": "GAC Coconut shell activated carbon cartridge 2.5\"X10\" - SKU RFCT2510GAC",
+   "url": "https://briowater.com/products/brio-gac-coconut-shell-activated-carbon-cartridge-2-5-10-sku-rfct2510gac"
+  },
+  {
+   "model": "FLRM1156",
+   "label": "Industrial Reverse Osmosis Membrane 11,100 GPD",
+   "url": "https://briowater.com/products/brio-industrial-reverse-osmosis-membrane-11-100-gpd"
+  },
+  {
+   "model": "RFCLCTPOU60",
+   "label": "Multi-Stage RO Filter 200GPD - Q60 Dispenser",
+   "url": "https://briowater.com/products/multi-stage-ro-filter-for-q60-countertop-water-dispenser"
+  },
+  {
+   "model": "RPFROSL700PCB",
+   "label": "PCB 3-Stage Filter - ROSL700, ROSL700BLK, ROSL700WHT",
+   "url": "https://briowater.com/products/brio-3-stage-water-filter-replacement-for-filtration-systems-rosl700-rosl700blk-rosl700wht"
+  },
+  {
+   "model": "RPFTROE1000COLP",
+   "label": "PCB 3-Stage Filter - TROE1000COL Model",
+   "url": "https://briowater.com/products/brio-pcb-3-stage-filter-for-troe1000col-model-tankless-ro-system"
+  },
+  {
+   "model": "RPFTROE1200COLP",
+   "label": "PCB 3-Stage Filter - TROE1200COL Model",
+   "url": "https://briowater.com/products/brio-pcb-3-stage-filter-for-troe1200col-tankless-ro-system-1200-gpd"
+  },
+  {
+   "model": "RPFTROE600COLPC",
+   "label": "PCB 3-Stage Filter - TROE600COL",
+   "url": "https://briowater.com/products/brio-pcb-3-stage-water-filter-replacement-for-filtration-system-troe600col"
+  },
+  {
+   "model": "RPFTROE800COLPC",
+   "label": "PCB 3-Stage Filter - TROE800COL Model",
+   "url": "https://briowater.com/products/brio-pcb-3-stage-water-filter-replacement-for-filtration-system-troe800col"
+  },
+  {
+   "model": "RPFROSL500PCB",
+   "label": "PCB 3-Stage Filter for G-10 Series Tankless RO Systems",
+   "url": "https://briowater.com/products/brio-3-stage-water-filter-replacement-for-filtration-systems"
+  },
+  {
+   "model": "RFCT25105PP",
+   "label": "PP Sediment Filter 2.5x10 - 5 Micron",
+   "url": "https://briowater.com/products/pp-sediment-filter-2-5x10-5-micron"
+  },
+  {
+   "model": "RFIL2010GAC",
+   "label": "Post Carbon Filter For Reverse Osmosis Systems",
+   "url": "https://briowater.com/products/brio-post-carbon-filter-for-reverse-osmosis-systems"
+  },
+  {
+   "model": "RPFTROE1000COLR",
+   "label": "RO Membrane Filter 1000GPD - TROE1000COL",
+   "url": "https://briowater.com/products/brio-ro-membrane-filter-for-troe1000col-tankless-ro-system-1000gpd"
+  },
+  {
+   "model": "RPFTROE1200COLR",
+   "label": "RO Membrane Filter 1200GPD - TROE1200COL",
+   "url": "https://briowater.com/products/brio-reverse-osmosis-membrane-filter-for-troe1200col-model-1200-gpd"
+  },
+  {
+   "model": "RFROCLCTPOU20",
+   "label": "RO Membrane Filter 200GPD - Q20 Dispenser",
+   "url": "https://briowater.com/products/reverse-osmosis-replacement-filter-for-q20-countertop-dispenser"
+  },
+  {
+   "model": "RPFROSL500RO",
+   "label": "RO Membrane Filter 500GPD - ROSL500, ROSL500WHT",
+   "url": "https://briowater.com/products/brio-reverse-osmosis-membrane-replacement-for-rosl500-and-rosl500wht"
+  },
+  {
+   "model": "RPFTROE600PRMRO",
+   "label": "RO Membrane Filter 600GPD - TROE600PRISM",
+   "url": "https://briowater.com/products/brio-reverse-osmosis-membrane-replacement-filter-for-brio-model-troe600prism"
+  },
+  {
+   "model": "RPFTROE600COLRO",
+   "label": "RO Membrane Filter 600GPD- TROE600COL",
+   "url": "https://briowater.com/products/brio-reverse-osmosis-membrane-replacement-filter-for-brio-model-troe600col"
+  },
+  {
+   "model": "RPFROSL700RO",
+   "label": "RO Membrane Filter 700GPD - ROSL700, ROSL700BLK, ROSL700WHT",
+   "url": "https://briowater.com/products/brio-reverse-osmosis-membrane-replacement-for-rosl700-rosl700blk-rosl700wht"
+  },
+  {
+   "model": "RPFTROE800COLRO",
+   "label": "RO Membrane Filter 800GPD- TROE800COL",
+   "url": "https://briowater.com/products/brio-reverse-osmosis-membrane-replacement-filter-for-brio-model-troe800col"
+  },
+  {
+   "model": "FLRM1125",
+   "label": "Reverse Osmosis Membrane 100 GPD",
+   "url": "https://briowater.com/products/brio-reverse-osmosis-membrane-100-gpd-1"
+  },
+  {
+   "model": "FLRM1101",
+   "label": "Reverse Osmosis Membrane 50 GPD",
+   "url": "https://briowater.com/products/brio-50-gpd-ro-membrane-1-8x12-nsf58-approved-sku-flrm1101"
+  },
+  {
+   "model": "FLRM1118",
+   "label": "Reverse Osmosis Membrane 75 GPD",
+   "url": "https://briowater.com/products/brio-reverse-osmosis-membrane-75-gpd"
+  },
+  {
+   "model": "RFCLCTPOUW3UVF1",
+   "label": "SIMPL 2-in-1 Filter with Mineralization",
+   "url": "https://briowater.com/products/2-in-1-mineralization-filter-for-brio-simpl-clctpouw3uvf1-countertop-dispenser"
+  },
+  {
+   "model": "RFCLCTPOUW2",
+   "label": "SIMPL PAC 2-in-1 Composite Filter",
+   "url": "https://briowater.com/products/brio-pac-2-in-1-composite-filter-for-clctpow2-simpl-countertop-dispenser"
+  },
+  {
+   "model": "RPFTROM400PAC",
+   "label": "SIMPL PAC Sediment Filter - TROM400STD",
+   "url": "https://briowater.com/products/brio-pac-filter-for-brio-simpl-trom400std-ro-system"
+  },
+  {
+   "model": "RPFTROM68PAC",
+   "label": "SIMPL PAC Sediment Filter - TROM600STD, TROM800STD",
+   "url": "https://briowater.com/products/brio-smpl-post-activated-carbon-3-in-1-sediment-filter"
+  },
+  {
+   "model": "RPFTROM400RO",
+   "label": "SIMPL Reverse Osmosis Membrane 400GPD - TROM400STD",
+   "url": "https://briowater.com/products/reverse-osmosis-membrane-filter-for-brio-simpl-trom400std"
+  },
+  {
+   "model": "RPFTROM600RO",
+   "label": "SIMPL Reverse Osmosis Membrane 600GPD - TROM600STD",
+   "url": "https://briowater.com/products/reverse-osmosis-membrane-for-brio-simpl-trom600std"
+  },
+  {
+   "model": "RPFTROM800RO",
+   "label": "SIMPL Reverse Osmosis Membrane 800GPD - TROM800STD",
+   "url": "https://briowater.com/products/reverse-osmosis-membrane-for-brio-simpl-trom800std"
+  },
+  {
+   "model": "RFCLCTPOUW2A",
+   "label": "SMPL 3-in-1 Composite Ultrafiltration Filter",
+   "url": "https://briowater.com/products/3-in-1-composite-ultrafiltration-filter-for-brio-simpl-clctpow2a-water-dispenser"
+  },
+  {
+   "model": "MISEDQ5M",
+   "label": "Stage 1 Sediment Filter - CLPOURO420SCV2",
+   "url": "https://briowater.com/products/brio-stage-1-sediment-replacement-filter-for-cooler-model-clpouro420scv2"
+  },
+  {
+   "model": "LFSQ105",
+   "label": "Stage 1 Sediment Filter - Legacy Series",
+   "url": "https://briowater.com/products/brio-legacy-quick-change-10-sediment-filter"
+  },
+  {
+   "model": "RPFUSPP5M",
+   "label": "Stage 1 Sediment Filter for 2 & 3 Stage Under Sink Systems",
+   "url": "https://briowater.com/products/brio-sediment-water-filter-replacement-for-filtration-systems-fus200r-and-fus300r"
+  },
+  {
+   "model": "NFMPP5M",
+   "label": "Stage 1 Sediment Filter for Water Dispensers",
+   "url": "https://briowater.com/products/brio-stage-1-melt-blown-polypropylene-sediment-replacement-water-cooler-filter"
+  },
+  {
+   "model": "RPFUSCTO5MS2",
+   "label": "Stage 2 Carbon Block Filter for 2 & 3 Stage Under Sink Systems",
+   "url": "https://briowater.com/products/brio-carbon-block-water-filter-replacement-for-filtration-systems-fus200r-and-fus300r"
+  },
+  {
+   "model": "NFMCTO5MS2",
+   "label": "Stage 2 Carbon Block Filter for Water 2-Stage Water Dispensers",
+   "url": "https://briowater.com/products/brio-stage-2-coconut-carbon-block-replacement-water-filter"
+  },
+  {
+   "model": "LFGACQ10",
+   "label": "Stage 2 Granular Activated Carbon Filter - Legacy Series",
+   "url": "https://briowater.com/products/brio-legacy-quick-change-10-filter"
+  },
+  {
+   "model": "MIGACQ",
+   "label": "Stage 2 Pre-Carbon Filter - CLPOURO420SCV2",
+   "url": "https://briowater.com/products/brio-stage-2-pre-carbon-replacement-filter-for-cooler-model-clpouro420scv2"
+  },
+  {
+   "model": "NFMGAC",
+   "label": "Stage 2 Pre-Carbon Filter For 4-Stage Water Dispensers",
+   "url": "https://briowater.com/products/brio-pre-carbon-granular-activated-carbon-replacement-filter"
+  },
+  {
+   "model": "NFMCTO5MS3",
+   "label": "Stage 3 Carbon Block Filter for 3-Stage Water Dispensers",
+   "url": "https://briowater.com/products/brio-stage-3-coconut-carbon-block-replacement-water-filter"
+  },
+  {
+   "model": "RPFUSGAC5MS3",
+   "label": "Stage 3 Post-Carbon Water Filter For 3 Stage Under Sink Systems",
+   "url": "https://briowater.com/products/brio-post-carbon-water-filter-replacement-for-water-filtration-system-fus300r"
+  },
+  {
+   "model": "MIMQ50GPD",
+   "label": "Stage 3 RO Membrane Filter - CLPOURO420SCV2",
+   "url": "https://briowater.com/products/brio-stage-3-reverse-osmosis-50-gpd-ro-membrane-replacement-filter-for-cooler-model-clpouro420scv2"
+  },
+  {
+   "model": "NFMRO75GPD",
+   "label": "Stage 3 RO Membrane For 4-Stage Reverse Osmosis Dispensers",
+   "url": "https://briowater.com/products/brio-stage-3-ro-membrane-reverse-osmosis-replacement-water-cooler-filter"
+  },
+  {
+   "model": "NFMUF",
+   "label": "Stage 3 Ultrafiltration Filter for 4-Stage Water Dispensers - Non RO",
+   "url": "https://briowater.com/products/brio-stage-3-ultrafiltration-replacement-water-cooler-filter"
+  },
+  {
+   "model": "NFMGACMIN",
+   "label": "Stage 4 Mineralization Filter for 4-Stage RO Water Dispensers",
+   "url": "https://briowater.com/products/brio-stage-4-mineralization-filter"
+  },
+  {
+   "model": "MICARQ5M",
+   "label": "Stage 4 Post-Carbon Filter - CLPOURO420SCV2",
+   "url": "https://briowater.com/products/brio-stage-4-post-carbon-replacement-filter-for-cooler-model-clpouro420scv2"
+  },
+  {
+   "model": "NFMCTO5MS4",
+   "label": "Stage 4 Post-Carbon Filter for 4-Stage Water Dispensers",
+   "url": "https://briowater.com/products/brio-stage-4-post-carbon-coconut-carbon-replacement-water-filter"
+  },
+  {
+   "model": "RFCTY4510PHO",
+   "label": "Whole House 10\" Anti-Scale Filter",
+   "url": "https://briowater.com/products/brio-whole-house-10-inch-anti-scale-filter"
+  },
+  {
+   "model": "RFCTY4510CTO",
+   "label": "Whole House 10\" Carbon Block Filter",
+   "url": "https://briowater.com/products/brio-whole-house-10-inch-carbon-block-filter"
+  },
+  {
+   "model": "RFCTY4510GAC",
+   "label": "Whole House 10\" Granular Activated Carbon Filter",
+   "url": "https://briowater.com/products/brio-whole-house-10-inch-granular-activated-carbon-filter"
+  },
+  {
+   "model": "RFCTY4510KDF",
+   "label": "Whole House 10\" Heavy Metal Filter",
+   "url": "https://briowater.com/products/brio-whole-house-10-inch-heavy-metal-filter"
+  },
+  {
+   "model": "RFCTY4510IMR",
+   "label": "Whole House 10\" Iron & Manganese Filter",
+   "url": "https://briowater.com/products/brio-whole-house-10-inch-iron-manganese-filter"
+  },
+  {
+   "model": "RFCTY4510PP",
+   "label": "Whole House 10\" Sediment Filter",
+   "url": "https://briowater.com/products/brio-whole-house-10-inch-sediment-filter"
+  },
+  {
+   "model": "RFCTY4520PHO",
+   "label": "Whole House 20\" Anti-Scale Filter",
+   "url": "https://briowater.com/products/brio-whole-house-20-anti-scale-filter"
+  },
+  {
+   "model": "RFCTY45205CTO",
+   "label": "Whole House 20\" Carbon Block Filter",
+   "url": "https://briowater.com/products/brio-whole-house-20-carbon-block-filter"
+  },
+  {
+   "model": "RFCTY4520GAC",
+   "label": "Whole House 20\" GAC Filter",
+   "url": "https://briowater.com/products/brio-whole-house-20-gac-filter"
+  },
+  {
+   "model": "RFCTY4520KDF",
+   "label": "Whole House 20\" Heavy Metal Filter",
+   "url": "https://briowater.com/products/brio-whole-house-20-heavy-metal-filter"
+  },
+  {
+   "model": "RFCTY45205IMR",
+   "label": "Whole House 20\" Iron & Manganese Filter",
+   "url": "https://briowater.com/products/brio-whole-house-20-iron-manganese-filter"
+  },
+  {
+   "model": "RFCTY45205PP",
+   "label": "Whole House 20\" Sediment Filter",
+   "url": "https://briowater.com/products/brio-whole-house-20-sediment-filter"
+  }
+ ]
+}

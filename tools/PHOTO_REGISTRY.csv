@@ -1,4 +1,12 @@
 photo,orientation,size_800,used_on
+brio-alkafuse,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/under-sink-filters
+brio-aquus,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/ro /equipment/
+brio-g10u,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/ro
+brio-g20u,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/ro
+brio-hot,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/faucets
+brio-hot-digital,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/faucets
+brio-simpl,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/ro
+brio-smart-faucet,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/faucets
 p-copper-main,portrait,450x640,/guides/water-pressure
 p-faucet-arches,portrait,540x576,/
 p-faucet-black,landscape,800x542,/equipment/ro
@@ -15,18 +23,77 @@ p-ro-tank-mat,landscape,800x441,/guides/burbank-water
 p-ro-undersink-maple,landscape,800x527,/guides/tank-vs-tankless-ro
 p-sediment-gauge,portrait,600x800,
 p-sideyard-grey,portrait,412x800,/equipment/skin-hair-issues
+p-softener-copper-wall,portrait,561x800,/equipment/softener
 p-softener-corner,portrait,548x800,/guides/softener-vs-salt-free
 p-softener-drop-blue,portrait,516x770,/
 p-softener-garage,portrait,391x800,/equipment/hard-water-scale
 p-softener-garage-front,landscape,800x702,/
 p-softener-garage-side,portrait,391x800,/equipment/softener
 p-softener-stone-carbon,portrait,361x800,/guides/encino-water /
-p-softener-copper-wall,portrait,561x800,/equipment/softener
 p-softener-stone-side,portrait,333x800,
 p-stainless-garage,portrait,357x660,/
 p-wholehouse-garage-front,portrait,560x800,/equipment/whole-house
 problem-hard-water-1,landscape,800x500,
 problem-hard-water-2,landscape,800x500,
+prod-brio-dispensers-bottom-130,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-320,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-425,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-430,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-520,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-530,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-740,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-745,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-m720,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-bottom-m730,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-counter-520,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-counter-630,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-counter-820,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-counter-m720,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-counter-moderna,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-counter-q20,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-counter-q60,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-counter-simpl,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-stand-300,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-stand-420,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-stand-430,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-stand-520,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers /equipment/
+prod-brio-dispensers-stand-530,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-stand-m730,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-top-130,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-top-320,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-top-420,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-top-430,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-top-500,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-top-520,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-dispensers-top-530,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/dispensers
+prod-brio-faucets-classic,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/faucets
+prod-brio-faucets-curvy,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/faucets /equipment/
+prod-brio-faucets-modern,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/faucets
+prod-brio-ice-machines-ice-320,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/ice-machines
+prod-brio-ice-machines-ice-420,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/ice-machines
+prod-brio-ice-machines-ice-520,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/ice-machines
+prod-brio-ice-machines-ice-m720,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/ice-machines
+prod-brio-ice-machines-monarch,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/ice-machines
+prod-brio-ice-machines-nugget,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/ice-machines /equipment/
+prod-brio-specialty-uv,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/specialty /equipment/
+prod-brio-under-sink-filters-allinone,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/under-sink-filters
+prod-brio-under-sink-filters-pfas,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/under-sink-filters /equipment/
+prod-brio-whole-house-wh1,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/whole-house
+prod-brio-whole-house-wh2,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/whole-house
+prod-brio-whole-house-wh3,landscape,800x800,/equipment/catalog/brand-brio /equipment/catalog/whole-house /equipment/
+prod-drop-alert,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/leak-protection
+prod-drop-city-smart-water-softener,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/softeners
+prod-drop-home-protection-valve,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/leak-protection
+prod-drop-hub,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/leak-protection /equipment/
+prod-drop-leak-detectors,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/leak-protection
+prod-drop-pioneer-cartridge-filter,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/whole-house
+prod-drop-pump-controller,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/leak-protection
+prod-drop-relay-box,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/leak-protection
+prod-drop-remote,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/leak-protection
+prod-drop-single-tank-aeration-filter,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/specialty
+prod-drop-smart-water-softeners,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/softeners /equipment/
+prod-drop-whole-house-backwashing-filter,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/whole-house
+prod-drop-whole-house-cartridge-filter,landscape,800x800,/equipment/catalog/brand-drop /equipment/catalog/whole-house
 ro1,landscape,800x500,
 ro8,landscape,800x602,/
 ro9,landscape,800x500,/equipment/ro
@@ -39,11 +106,3 @@ whole-house,landscape,800x600,
 wholehouse1,landscape,800x500,/
 wholehouse2,landscape,800x500,/equipment/chlorine-smell-bad-taste
 wholehouse3,landscape,800x500,/guides/chloramine-los-angeles
-brio-aquus,square,800x800,/equipment/brio-drinking-water /equipment/
-brio-simpl,square,800x800,/equipment/brio-drinking-water /equipment/
-brio-g10u,square,800x800,/equipment/brio-drinking-water /equipment/
-brio-g20u,square,800x800,/equipment/brio-drinking-water /equipment/
-brio-smart-faucet,square,800x800,/equipment/brio-drinking-water /equipment/
-brio-alkafuse,square,800x800,/equipment/brio-drinking-water /equipment/
-brio-hot,square,800x800,/equipment/brio-drinking-water /equipment/
-brio-hot-digital,square,800x800,/equipment/brio-drinking-water /equipment/
