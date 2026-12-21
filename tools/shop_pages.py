@@ -78,7 +78,10 @@ document.getElementById('gzoom').addEventListener('click',big);
 lb.querySelector('.lx').addEventListener('click',function(){lb.close()});
 lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
 [].forEach.call(lb.querySelectorAll('.lnav'),function(b){b.hidden=th.length<2;b.addEventListener('click',function(){show(cur+parseInt(b.getAttribute('data-d'),10));big()})});
-document.addEventListener('keydown',function(e){if(!lb.open||th.length<2)return;if(e.key==='ArrowRight'){show(cur+1);big()}if(e.key==='ArrowLeft'){show(cur-1);big()}});})();"""
+document.addEventListener('keydown',function(e){if(!lb.open||th.length<2)return;if(e.key==='ArrowRight'){show(cur+1);big()}if(e.key==='ArrowLeft'){show(cur-1);big()}});
+function sw(el,f){var x=0,y=0;el.addEventListener('touchstart',function(e){x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});el.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(th.length>1&&Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3){f(dx<0?1:-1);el._sw=Date.now()}},{passive:true})}
+sw(lb,function(d){show(cur+d);big()});sw(document.getElementById('gzoom'),function(d){show(cur+d)});
+document.getElementById('gzoom').addEventListener('click',function(e){if(Date.now()-(this._sw||0)<400){e.stopImmediatePropagation()}},true);})();"""
 
 CLOSING = '''<section class="closing tint">
   <div class="wrap">

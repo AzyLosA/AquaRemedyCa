@@ -268,7 +268,9 @@ const show=n=>{i=(n+P.length)%P.length;im.src=P[i][0];im.alt=P[i][1];cap.textCon
 document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{show(+b.dataset.i);d.showModal()}));
 d.querySelector('.close').onclick=()=>d.close();d.querySelector('.prev').onclick=()=>show(i-1);d.querySelector('.next').onclick=()=>show(i+1);
 d.addEventListener('click',e=>{if(e.target===d||e.target.tagName==='FIGURE')d.close()});
-d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});})();
+d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+let sx=0,sy=0;d.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+d.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3)show(dx<0?i+1:i-1)},{passive:true});})();
 </script>
 <script>
 (function(){var t=document.getElementById('rtrack');if(!t)return;
