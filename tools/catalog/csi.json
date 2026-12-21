@@ -48,6 +48,12 @@
       "Footprint and height": "23 x 14 x 45 in"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-cabinet"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Cabinet.png?v=1790882517"
    ]
   },
   {
@@ -117,7 +123,13 @@
      }
     }
    ],
-   "note": "Vortech versions carry a V in the model code (for example MS32V-S4). The 96 size is made only as a Vortech unit."
+   "note": "Vortech versions carry a V in the model code (for example MS32V-S4). The 96 size is made only as a Vortech unit.",
+   "photos": [
+    "prod-csi-two-tank"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Softener.png?v=1790882517"
+   ]
   },
   {
    "id": "csi-terminatr",
@@ -178,6 +190,12 @@
       "Mineral tank": "13 x 65 in"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-terminatr"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Softener.png?v=1790882517"
    ]
   },
   {
@@ -222,7 +240,15 @@
      }
     }
    ],
-   "note": "A TC series (MSC32TC-S4, MSC48TC-S4) keeps resin and carbon in two separate tanks for easy media change."
+   "note": "A TC series (MSC32TC-S4, MSC48TC-S4) keeps resin and carbon in two separate tanks for easy media change.",
+   "photos": [
+    "prod-csi-city",
+    "prod-csi-city-2"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/TC_City_Softener.png?v=1790882517",
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Softener.png?v=1790882517"
+   ]
   },
   {
    "id": "csi-twin",
@@ -284,7 +310,13 @@
      }
     }
    ],
-   "note": "V models (for example SD48V-TW) use the Vortech option."
+   "note": "V models (for example SD48V-TW) use the Vortech option.",
+   "photos": [
+    "prod-csi-twin"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Twin_Softener.png?v=1790882517"
+   ]
   },
   {
    "id": "csi-tannin",
@@ -336,6 +368,12 @@
       "Mineral tank": "12 x 52 in"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-tannin"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Softener.png?v=1790882517"
    ]
   },
   {
@@ -373,6 +411,12 @@
       "Mineral tank": "13 x 54 in"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-nitrate"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Softener.png?v=1790882517"
    ]
   },
   {
@@ -410,6 +454,12 @@
       "Mineral tank": "13 x 65 in"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-optimizr"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Softener.png?v=1790882517"
    ]
   },
   {
@@ -479,7 +529,13 @@
      }
     }
    ],
-   "note": "Sold without media; the media is chosen for the water."
+   "note": "Sold without media; the media is chosen for the water.",
+   "photos": [
+    "prod-csi-wf"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Filter.png?v=1790882517"
+   ]
   },
   {
    "id": "csi-upflow",
@@ -533,7 +589,13 @@
      }
     }
    ],
-   "note": "Sold without media. Chemical regenerants are not used."
+   "note": "Sold without media. Chemical regenerants are not used.",
+   "photos": [
+    "prod-csi-upflow"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Upflow.png?v=1790882517"
+   ]
   },
   {
    "id": "csi-smd",
@@ -568,6 +630,14 @@
       "Backwash flow": "7 gpm"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-smd",
+    "prod-csi-smd-2"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Premium_Side_Mount_Upflow.png?v=1791222994",
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Premium_Side_Mount.png?v=1790882517"
    ]
   },
   {
@@ -614,6 +684,12 @@
       "Footprint and height": "10 x 10 x 64 in"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-ftp"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/FreshTap.png?v=1790882517"
    ]
   },
   {
@@ -638,7 +714,13 @@
      }
     }
    ],
-   "note": "Cartridges (carbon block 20 and 5 micron, chloramine, sediment) are listed in the manufacturer catalog, page 15."
+   "note": "Cartridges (carbon block 20 and 5 micron, chloramine, sediment) are listed in the manufacturer catalog, page 15.",
+   "photos": [
+    "prod-csi-mf40"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Monstr_Flow.png?v=1790882517"
+   ]
   },
   {
    "id": "csi-wfa",
@@ -688,7 +770,13 @@
      }
     }
    ],
-   "note": "The manufacturer asks to contact the factory for pretreatment needs and media capacity for each project."
+   "note": "The manufacturer asks to contact the factory for pretreatment needs and media capacity for each project.",
+   "photos": [
+    "prod-csi-wfa"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Filter.png?v=1790882517"
+   ]
   },
   {
    "id": "csi-uf",
@@ -713,6 +801,12 @@
       "Footprint and height": "8 x 14 x 56 in"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-uf"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Ultrafilter.png?v=1790882517"
    ]
   },
   {
@@ -767,7 +861,15 @@
      }
     }
    ],
-   "note": "Nitro (NTF15, NTF25 and the S versions) is the same idea on the Signature 3 valve, catalog pages 26-27."
+   "note": "Nitro (NTF15, NTF25 and the S versions) is the same idea on the Signature 3 valve, catalog pages 26-27.",
+   "photos": [
+    "prod-csi-aeration",
+    "prod-csi-aeration-2"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Sidekick_e33cf306-196b-4155-9f30-293951dfd47b.png?v=1790882778",
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Sidekick_e33cf306-196b-4155-9f30-293951dfd47b.png?v=1790882778"
+   ]
   },
   {
    "id": "csi-reactr",
@@ -825,7 +927,15 @@
      }
     }
    ],
-   "note": "The ReactR VS version (RF-VS-S3) is made for constant-pressure and jet pump systems."
+   "note": "The ReactR VS version (RF-VS-S3) is made for constant-pressure and jet pump systems.",
+   "photos": [
+    "prod-csi-reactr",
+    "prod-csi-reactr-2"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/WebPic.png?v=1792778088",
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/Reactr.png?v=1790882517"
+   ]
   },
   {
    "id": "csi-zappr",
@@ -848,7 +958,9 @@
      }
     }
    ],
-   "note": "Needs a pressure tank with 12 gallons of draw-down downstream (not included)."
+   "note": "Needs a pressure tank with 12 gallons of draw-down downstream (not included).",
+   "photos": [],
+   "photo_src": []
   },
   {
    "id": "csi-uv",
@@ -906,7 +1018,13 @@
      }
     }
    ],
-   "note": "Flow rates are at 30 mJ/cm2. Water should have hardness below 7 gpg, iron below 0.3 ppm, manganese below 0.05 ppm and turbidity below 1 NTU."
+   "note": "Flow rates are at 30 mJ/cm2. Water should have hardness below 7 gpg, iron below 0.3 ppm, manganese below 0.05 ppm and turbidity below 1 NTU.",
+   "photos": [
+    "prod-csi-uv"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/UV.png?v=1790882755"
+   ]
   },
   {
    "id": "csi-tfc",
@@ -950,7 +1068,13 @@
      }
     }
    ],
-   "note": "TFC3 and TFC4 are NSF certified. TFC4 adds a carbon polishing filter. Production ratings are at 50 psi, 77 F and 750 mg/L TDS."
+   "note": "TFC3 and TFC4 are NSF certified. TFC4 adds a carbon polishing filter. Production ratings are at 50 psi, 77 F and 750 mg/L TDS.",
+   "photos": [
+    "prod-csi-tfc"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/TFC.png?v=1790882755"
+   ]
   },
   {
    "id": "csi-pfas",
@@ -973,6 +1097,12 @@
       "Replacement filter": "200000X003"
      }
     }
+   ],
+   "photos": [
+    "prod-csi-pfas"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/PFAS.png?v=1790882755"
    ]
   },
   {
@@ -1023,7 +1153,13 @@
      }
     }
    ],
-   "note": "Each model also comes as a K1 kit with a flow meter (for example B-PC115-25-K1)."
+   "note": "Each model also comes as a K1 kit with a flow meter (for example B-PC115-25-K1).",
+   "photos": [
+    "prod-csi-bluq"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/BluQ.png?v=1790882755"
+   ]
   }
  ]
 }
