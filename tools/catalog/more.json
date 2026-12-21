@@ -1,0 +1,267 @@
+{
+ "checked": "2026-12-21",
+ "families": [
+  {
+   "id": "dab-esybox-mini-3",
+   "brand": "DAB",
+   "cat": "pumps",
+   "name": "DAB E.sybox Mini 3 constant-pressure pump",
+   "how": "Pump, variable-speed drive, sensors and expansion tank in one cabinet. You set the pressure (50 or 55 PSI) and the pump runs only as fast as needed to hold it, so taps keep steady pressure while several are open.",
+   "checked": "2026-12-21",
+   "variants": [
+    {
+     "model": "60212610",
+     "label": "NPT",
+     "facts": {
+      "Max flow": "22 gpm",
+      "Max pressure": "80 psi",
+      "Voltage": "115 V or 230 V (auto-sensing)",
+      "Noise": "Under 50 dB",
+      "Size": "about 17.4 x 10.7 x 9.5 in"
+     }
+    }
+   ],
+   "photos": [
+    "prod-dab-esybox-mini-3"
+   ],
+   "photo_src": [
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/12/dab-esybox-mini-3.jpg"
+   ],
+   "note": "Suited to homes up to 3 floors and 2 bathrooms, per the manufacturer. Mounts vertical, horizontal or on the wall. Two 1 in connections."
+  },
+  {
+   "id": "dab-esybox",
+   "brand": "DAB",
+   "cat": "pumps",
+   "name": "DAB E.sybox constant-pressure pump",
+   "how": "The larger E.sybox keeps pressure steady in bigger homes and light commercial buildings. Pump, drive, sensors and expansion tank are built into one cabinet.",
+   "checked": "2026-12-21",
+   "variants": [
+    {
+     "model": "60212311",
+     "label": "NPT, 230 V",
+     "facts": {
+      "Max flow": "32 gpm",
+      "Voltage": "230 V",
+      "Noise": "Under 50 dB",
+      "Size": "about 22.4 x 10.6 x 13.8 in"
+     }
+    }
+   ],
+   "photos": [
+    "prod-dab-esybox"
+   ],
+   "photo_src": [
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/12/dab-esybox.jpg"
+   ],
+   "note": "Suited to homes up to 6 floors or 9 apartments, per the manufacturer. Mounts vertical, horizontal or on the wall. Two 1 in connections."
+  },
+  {
+   "id": "dab-esytank",
+   "brand": "DAB",
+   "cat": "pumps",
+   "name": "DAB E.sytank water storage tank",
+   "how": "A storage tank built around the pump, a natural pairing with whole-home reverse osmosis. A mechanical float valve is already fitted and the tank is slim enough to pass through a doorway. Tanks can be linked for more storage.",
+   "checked": "2026-12-21",
+   "variants": [
+    {
+     "model": "60219002",
+     "label": "E.sytank 500 for E.sybox Mini 3",
+     "facts": {
+      "Capacity": "about 500 L (130 US gal)"
+     }
+    },
+    {
+     "model": "60166063",
+     "label": "E.sytank auxiliary tank",
+     "facts": {}
+    },
+    {
+     "model": "60166008",
+     "label": "E.sytank linking kit",
+     "facts": {}
+    },
+    {
+     "model": "60161442",
+     "label": "E.sywall wall mounting kit",
+     "facts": {}
+    },
+    {
+     "model": "60218780",
+     "label": "E.sytwin Mini dock (two Mini 3 pumps)",
+     "facts": {}
+    },
+    {
+     "model": "60162081",
+     "label": "E.sytwin dock (two E.sybox pumps)",
+     "facts": {}
+    }
+   ],
+   "photos": [
+    "prod-dab-esytank"
+   ],
+   "photo_src": [
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/12/dab-esytank.jpg"
+   ],
+   "note": "The pump is a separate product."
+  },
+  {
+   "id": "streamlabs-control",
+   "brand": "StreamLabs",
+   "cat": "leak-protection",
+   "name": "StreamLabs Control whole-home monitor and shut-off",
+   "how": "Fits at the water entry point after the main valve. An ultrasonic sensor watches flow around the clock, learns normal use and closes the valve on a failure event. It keeps monitoring even if the Wi-Fi drops.",
+   "checked": "2026-12-21",
+   "variants": [
+    {
+     "model": "UFCV-1000",
+     "label": "Control (fittings separate)",
+     "facts": {
+      "Smallest flow detected": "0.1 gpm",
+      "Body": "1 in lead-free brass, stainless ball valve",
+      "Certifications": "NSF 61, NSF 372, CSA, UL"
+     }
+    },
+    {
+     "model": "UFAC-2001",
+     "label": "Fittings kit 3/4 in SharkBite",
+     "facts": {}
+    },
+    {
+     "model": "UFAC-2002",
+     "label": "Fittings kit 1 in SharkBite",
+     "facts": {}
+    },
+    {
+     "model": "UFAC-2011",
+     "label": "Fittings kit 3/4 in FNPT",
+     "facts": {}
+    },
+    {
+     "model": "UFAC-2012",
+     "label": "Fittings kit 1 in FNPT",
+     "facts": {}
+    },
+    {
+     "model": "UFAC-2013",
+     "label": "Fittings kit 1-1/4 in FNPT",
+     "facts": {}
+    }
+   ],
+   "photos": [
+    "prod-streamlabs-control",
+    "prod-streamlabs-control-2"
+   ],
+   "photo_src": [
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/09/streamlabs-control-UFCV-1000.jpg",
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/09/streamlabs-control-sharkbite-fittings.jpg"
+   ],
+   "note": "Daily Drip Detect check finds pinhole leaks, with inline pressure, temperature and humidity sensors. A 9V battery gives manual valve control during a power outage. For indoor or weather-protected placement."
+  },
+  {
+   "id": "streamlabs-scout",
+   "brand": "StreamLabs",
+   "cat": "leak-protection",
+   "name": "StreamLabs Scout point-of-leak sensor",
+   "how": "A small Wi-Fi sensor for places a main-line monitor cannot see: under sinks, behind toilets, beside the water heater. It sounds an alarm and sends an alert the moment water touches it, and can tell a StreamLabs Control to close the water.",
+   "checked": "2026-12-21",
+   "variants": [
+    {
+     "model": "SLFP-10000-B",
+     "label": "Black",
+     "facts": {
+      "Size": "2.76 x 2.95 x 0.95 in",
+      "Battery": "CR123A, 15 to 18 months",
+      "Wi-Fi": "2.4 GHz b/g/n",
+      "Warranty": "1 year"
+     }
+    },
+    {
+     "model": "SLFP-10000-W",
+     "label": "White",
+     "facts": {}
+    },
+    {
+     "model": "FPAC-2001",
+     "label": "Point-of-leak cable, 3 ft",
+     "facts": {}
+    },
+    {
+     "model": "FPAC-4001",
+     "label": "Wall mount sleeve",
+     "facts": {}
+    }
+   ],
+   "photos": [
+    "prod-streamlabs-scout",
+    "prod-streamlabs-scout-2",
+    "prod-streamlabs-scout-3"
+   ],
+   "photo_src": [
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/09/streamlabs-scout-point-of-leak-sensor.jpg",
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/09/streamlabs-scout-3-pack.jpg",
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/09/streamlabs-scout-installed-under-sink.png"
+   ],
+   "note": "Also senses temperature and humidity (freeze and mold-risk warnings). Reusable after a leak. Multi-packs are available."
+  },
+  {
+   "id": "flo-moen-shutoff",
+   "brand": "FLO by Moen",
+   "cat": "leak-protection",
+   "name": "FLO by Moen Smart Water Monitor and Shut-off",
+   "how": "Monitors pressure, temperature and flow across the home 24/7 and learns how the property uses water. On a detected leak it texts, emails or calls, and can shut the water off automatically.",
+   "checked": "2026-12-21",
+   "variants": [
+    {
+     "model": "900-001",
+     "label": "3/4 in",
+     "facts": {}
+    },
+    {
+     "model": "900-006",
+     "label": "1 in",
+     "facts": {}
+    },
+    {
+     "model": "900-002",
+     "label": "1-1/4 in",
+     "facts": {}
+    }
+   ],
+   "photos": [
+    "prod-flo-moen-shutoff"
+   ],
+   "photo_src": [
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/09/flo-by-moen-smart-water-shutoff-900-001.jpg"
+   ],
+   "note": "MicroLeak daily testing of household plumbing, usage analysis and goal setting, configurable alerts, remote shut-off from the app."
+  },
+  {
+   "id": "flo-moen-detector",
+   "brand": "FLO by Moen",
+   "cat": "leak-protection",
+   "name": "FLO by Moen Smart Water Detector",
+   "how": "A low-profile spot sensor for under a refrigerator, dishwasher, water heater or filter system. It sounds an alert on water, high humidity or freezing temperatures.",
+   "checked": "2026-12-21",
+   "variants": [
+    {
+     "model": "920-004",
+     "label": "1 pack",
+     "facts": {}
+    },
+    {
+     "model": "920-005",
+     "label": "3 pack",
+     "facts": {}
+    }
+   ],
+   "photos": [
+    "prod-flo-moen-detector"
+   ],
+   "photo_src": [
+    "https://goodwaterwarehouse.com/wp-content/uploads/2026/09/flo-by-moen-smart-water-detector-3pack-920-005.png"
+   ],
+   "note": "Works with a FLO by Moen whole-house unit for automatic shut-off."
+  }
+ ]
+}
