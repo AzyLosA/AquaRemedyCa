@@ -40,4 +40,4 @@ Hardness (grains per gallon), total chlorine, pH, total dissolved solids, static
 - Reviews: [Google](https://maps.app.goo.gl/63tp7vv8SpdgB3py7) · [Yelp](https://www.yelp.com/biz/aqua-remedy-los-angeles-3) · [Thumbtack](https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748)
 
 ## For developers
-Static site in `New Site w:o pictures/` (HTML + `assets/site.css`), deployed by Cloudflare Workers on every push to `main` (`wrangler.jsonc`). Service pages and guides are generated with `python3 tools/build.py "New Site w:o pictures"` from `tools/pages.json` and `tools/guides.json`.
+Static site in `New Site w:o pictures/` (HTML + `assets/site.css`), deployed by Cloudflare Workers on every push to `main` (`wrangler.jsonc`). Service pages and guides are generated with `python3 tools/build.py "New Site w:o pictures"` from `tools/pages.json` and `tools/guides.json`. The Brio drinking water catalog (`/equipment/brio-drinking-water`) is built from `tools/brio_catalog.json` (manufacturer data with a source URL and date on every card): `python3 tools/build.py "New Site w:o pictures" --catalog-only`.

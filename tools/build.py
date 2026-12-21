@@ -1,6 +1,8 @@
 import json, html, sys, os
 from PIL import Image
 ROOT = sys.argv[1]
+# --catalog-only: write only the Brio catalog page (live HTML of other pages has diverged from pages.json; do not regenerate them blindly)
+CATALOG_ONLY = '--catalog-only' in sys.argv
 
 def tall(f):
     p=os.path.join(ROOT,'images','opt',f+'-800.webp')
@@ -124,7 +126,7 @@ def page(p):
 </html>
 '''
 
-PAGES = json.load(open(os.path.join(os.path.dirname(__file__),'pages.json'))) + json.load(open(os.path.join(os.path.dirname(__file__),'guides.json')))
+PAGES = [] if CATALOG_ONLY else json.load(open(os.path.join(os.path.dirname(__file__),'pages.json'))) + json.load(open(os.path.join(os.path.dirname(__file__),'guides.json')))
 for p in PAGES:
     os.makedirs(os.path.join(ROOT,p.get('dir','equipment')),exist_ok=True); open(os.path.join(ROOT,p.get('dir','equipment'),p['slug']+'.html'),'w').write(page(p))
     print('wrote', p['slug'])
@@ -145,6 +147,14 @@ idx=f'''<!DOCTYPE html>
 {FOOTER}
 </body></html>
 '''
-os.makedirs(os.path.join(ROOT,'guides'),exist_ok=True)
-open(os.path.join(ROOT,'guides','index.html'),'w').write(idx)
-print('wrote guides index')
+if not CATALOG_ONLY:
+    os.makedirs(os.path.join(ROOT,'guides'),exist_ok=True)
+    open(os.path.join(ROOT,'guides','index.html'),'w').write(idx)
+    print('wrote guides index')
+
+# Brio drinking water catalog (tools/brio_catalog.json)
+sys.path.insert(0, os.path.dirname(__file__))
+from brio_page import brio_page
+os.makedirs(os.path.join(ROOT,'equipment'),exist_ok=True)
+open(os.path.join(ROOT,'equipment','brio-drinking-water.html'),'w').write(brio_page(HEADER, FOOTER, esc, BOOK, SITE))
+print('wrote brio-drinking-water')

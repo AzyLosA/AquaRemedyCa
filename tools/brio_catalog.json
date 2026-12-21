@@ -1,0 +1,259 @@
+{
+  "checked": "2026-12-21",
+  "manufacturer": "Brio",
+  "manufacturer_site": "https://briowater.com/",
+  "notes": "Facts only, from briowater.com product pages and Brio PDF manuals. Descriptions in 'how' are our own words. No prices, stock or warranty terms. No certification is listed because none is stated on the pages or manuals read (checked 2026-12-21). Brio lists no under-sink RO with a storage tank and no under-sink chillers on briowater.com at this date.",
+  "sections": [
+    {
+      "id": "ro",
+      "h2": "Under-sink reverse osmosis (tankless)",
+      "intro": "Brio's under-sink reverse osmosis range on briowater.com is tankless: no storage tank, water is made as you draw it. Four series, each in several daily-production (GPD) sizes.",
+      "cards": [
+        {
+          "id": "aquus",
+          "name": "Brio AQUUS tankless RO, with smart faucet",
+          "variants": "TROE600COL (600 GPD) · TROE800COL (800 GPD) · TROE1000COL (1,000 GPD) · TROE1200COL (1,200 GPD)",
+          "photo": "brio-aquus",
+          "photo_alt": "Brio AQUUS tankless reverse osmosis unit in dark grey with its two-lever smart faucet and small display",
+          "photo_src": "https://briowater.com/cdn/shop/files/TROE1200COL_2000x2000_Frame_01.png?v=1749081357",
+          "specs": [
+            ["Daily production", "600 / 800 / 1,000 / 1,200 GPD"],
+            ["Pure-to-drain ratio", "1.5:1 (600 GPD); 2:1 (800, 1,000 and 1,200 GPD)"],
+            ["Filtration", "4-in-2 filtration, as Brio names it: a PCB filter and an RO membrane filter"],
+            ["Faucet", "Smart faucet with two levers (filtered water and RO water), display with filter-life indicator and TDS meter"],
+            ["Size (W × H × D)", "5.2 × 16.6 × 18.2 in"],
+            ["Power", "100–125 V / 60 Hz; 80 W (600 GPD), 85 W (800 and 1,000 GPD), 135 W (1,200 GPD)"],
+            ["Inlet water pressure", "14–87 psi"],
+            ["Source water", "Municipal tap water, TDS under 500 ppm"]
+          ],
+          "how": "Tap water passes through a carbon-based filter first, then through a fine membrane that holds back most dissolved solids. You choose between filtered and RO water with the two levers on the faucet, and the display shows the TDS reading and when the filters are due. There is no tank, so the unit makes water while the faucet is open.",
+          "source_url": "https://briowater.com/products/brio-aquus-tankless-ro-undersink-filtration-system-1200-gpd",
+          "spec_sheet_url": "https://briowater.com/cdn/shop/files/TROE1200COL_Manual_WEB_V7.pdf",
+          "model_pages": [
+            "https://briowater.com/products/brio-aquus-tankless-ro-undersink-filtration-system",
+            "https://briowater.com/products/brio-aquus-tankless-ro-undersink-filtration-system-800-gpd-1",
+            "https://briowater.com/products/brio-aquus-tankless-ro-undersink-filtration-system-1000-gpd",
+            "https://briowater.com/products/brio-aquus-tankless-ro-undersink-filtration-system-1200-gpd"
+          ],
+          "models": ["TROE600COL", "TROE800COL", "TROE1000COL", "TROE1200COL"]
+        },
+        {
+          "id": "simpl",
+          "name": "Brio SIMPL tankless RO",
+          "variants": "TROM400STD (400 GPD) · TROM600STD (600 GPD) · TROM800STD (800 GPD)",
+          "photo": "brio-simpl",
+          "photo_alt": "White Brio SIMPL tankless reverse osmosis unit with two round filter dials and a brushed nickel faucet beside it",
+          "photo_src": "https://briowater.com/cdn/shop/files/TROM800STD_2000x2000_Frame_01.jpg?v=1743544446",
+          "specs": [
+            ["Daily production", "400 / 600 / 800 GPD"],
+            ["Pure-to-drain ratio", "1:1 (400 GPD); 1.5:1 (600 GPD); 2:1 (800 GPD)"],
+            ["Filtration", "4-in-2 filtration, as Brio names it: a PAC filter and an RO membrane filter, quick-change from the front"],
+            ["Size (W × H × D)", "5.2 × 13.7 × 14.0 in"],
+            ["Power", "110–120 V / 60 Hz; 60 W (400 GPD), 85 W (600 and 800 GPD)"],
+            ["Inlet water pressure", "14–100 psi"],
+            ["Source water", "Municipal water, TDS under 750 ppm"],
+            ["Noise", "45 dBA or less"]
+          ],
+          "how": "The SIMPL is the compact model in the range. Water goes through a carbon filter and then a fine membrane, and the result comes out at a separate faucet that comes with the unit. The two cartridges sit at the front so they can be swapped without pulling the unit out.",
+          "source_url": "https://briowater.com/products/brio-simpl-800-gpd-tankless-reverse-osmosis-undersink-filtration-system",
+          "spec_sheet_url": "https://briowater.com/cdn/shop/files/TROM400_600_800STD_Manual_WEB_V20.pdf",
+          "model_pages": [
+            "https://briowater.com/products/brio-simpl-tankless-reverse-osmosis-system-4-stage-filtration-400-gpd",
+            "https://briowater.com/products/brio-smpl-under-sink-tankless-reverse-osmosis-system-600-gpd",
+            "https://briowater.com/products/brio-simpl-800-gpd-tankless-reverse-osmosis-undersink-filtration-system"
+          ],
+          "models": ["TROM400STD", "TROM600STD", "TROM800STD"]
+        },
+        {
+          "id": "g10u",
+          "name": "Brio G10-U tankless RO, with smart faucet",
+          "variants": "ROSL500 (500 GPD, black) · ROSL500WHT (500 GPD, white)",
+          "photo": "brio-g10u",
+          "photo_alt": "Black Brio G10-U tankless reverse osmosis unit with two round filter dials and a faucet with a small display",
+          "photo_src": "https://briowater.com/cdn/shop/files/ROSL500_2000x2000_Frame_01.jpg?v=1683590320",
+          "specs": [
+            ["Daily production", "500 GPD"],
+            ["Pure-to-drain ratio", "2:1"],
+            ["Filtration", "4-in-2 filtration, as Brio names it: a PCB filter and an RO membrane filter"],
+            ["Faucet", "Smart faucet with a TDS display and filter-life indicators"],
+            ["Size (W × H × D)", "5.2 × 16.5 × 18.2 in"],
+            ["Power", "24 V / 50-60 Hz rating, 80 W"],
+            ["Inlet water pressure", "0.1–0.4 MPa (about 14.5–58 psi)"],
+            ["Source water", "Municipal tap water, TDS under 500 ppm"]
+          ],
+          "how": "A tankless unit with two filter cartridges: a carbon-based filter, then a fine membrane. The faucet has a small display that shows the TDS reading of the RO water as it runs and lights up when a filter is due. Without a tank, it makes water on demand.",
+          "source_url": "https://briowater.com/products/brio-g10-u-ro-undersink-filtration-system-color-black",
+          "spec_sheet_url": "https://briowater.com/cdn/shop/files/ROSL500_Manual_WEB_V15.pdf",
+          "model_pages": [
+            "https://briowater.com/products/brio-g10-u-ro-undersink-filtration-system-color-black",
+            "https://briowater.com/products/brio-g10-u-ro-undersink-filtration-system-color-white"
+          ],
+          "models": ["ROSL500", "ROSL500WHT"]
+        },
+        {
+          "id": "g20u",
+          "name": "Brio G20-U tankless RO, with smart faucet",
+          "variants": "ROSL700BLK (700 GPD, black) · ROSL700WHT (700 GPD, white) · ROSL700 (700 GPD, natural finish)",
+          "photo": "brio-g20u",
+          "photo_alt": "Black Brio G20-U tankless reverse osmosis unit with two round filter dials and a faucet with a small display",
+          "photo_src": "https://briowater.com/cdn/shop/files/ROSL700BLK_2000x2000_Frame_01.jpg?v=1683591374",
+          "specs": [
+            ["Daily production", "700 GPD"],
+            ["Pure-to-drain ratio", "2:1"],
+            ["Filtration", "4-in-2 filtration, as Brio names it: a PCB filter and an RO membrane filter"],
+            ["Faucet", "Smart faucet with a TDS display and filter-life indicators"],
+            ["Size (W × H × D)", "5.2 × 16.5 × 18.2 in"],
+            ["Power", "24 V / 50-60 Hz rating, 80 W"],
+            ["Inlet water pressure", "0.1–0.4 MPa (about 14.5–58 psi)"],
+            ["Source water", "Municipal tap water, TDS under 500 ppm"]
+          ],
+          "how": "Same layout as the G10-U with a higher daily production rate. Water goes through a carbon-based filter and then a fine membrane, and the faucet display shows the TDS reading and filter status. It has no storage tank.",
+          "source_url": "https://briowater.com/products/brio-g20-u-ro-undersink-filtration-system-color-black",
+          "spec_sheet_url": "https://briowater.com/cdn/shop/files/ROSL700BLK_Manual_WEB_V6.pdf",
+          "model_pages": [
+            "https://briowater.com/products/brio-g20-u-ro-undersink-filtration-system-color-black",
+            "https://briowater.com/products/brio-g20-u-ro-undersink-filtration-system-color-white",
+            "https://briowater.com/products/brio-reverse-osmosis-water-filtration-system-700-gpd-tank-less-under-sink-faucet-moun"
+          ],
+          "models": ["ROSL700BLK", "ROSL700WHT", "ROSL700"]
+        }
+      ]
+    },
+    {
+      "id": "faucet-minerals",
+      "h2": "Smart faucet and mineral stage",
+      "intro": "Two Brio add-ons that go with the RO systems above.",
+      "cards": [
+        {
+          "id": "smart-faucet",
+          "name": "Brio dual-water smart faucet",
+          "variants": "ACFS1996",
+          "photo": "brio-smart-faucet",
+          "photo_alt": "Brio smart faucet with its power cord, mounting ring and clips laid out on a white background",
+          "photo_src": "https://briowater.com/cdn/shop/files/ACFS1996_25c5ee8f-65a3-459c-a63c-a90edf27bb14.jpg?v=1709140566",
+          "specs": [
+            ["Model", "ACFS1996"],
+            ["Dispenses", "Filtered water and RO water"],
+            ["Display", "LED TDS reading and filter-life indicator"],
+            ["Works with", "TROE600COL, TROE800COL, TROE1000COL, TROE1200COL, ROSL500, ROSL500WHT, ROSL700, ROSL700BLK, ROSL700WHT"]
+          ],
+          "how": "A two-lever faucet for the sink: one lever for filtered water, one for RO water. Its display shows the TDS reading of the water and when the filters are due. It is the same faucet type that comes with the AQUUS, G10-U and G20-U systems.",
+          "source_url": "https://briowater.com/products/dual-water-smart-faucet-with-led-tds-and-filter-life-indicator",
+          "spec_sheet_url": null
+        },
+        {
+          "id": "alkafuse",
+          "name": "Brio Alkafuse in-line mineral filter",
+          "variants": "ALKC11S",
+          "photo": "brio-alkafuse",
+          "photo_alt": "Brio Alkafuse in-line alkaline mineral filter cartridge standing next to its purple and white box",
+          "photo_src": "https://briowater.com/cdn/shop/products/ALKC11S_2000x2000_Frame_01.jpg?v=1667241000",
+          "specs": [
+            ["Model", "ALKC11S"],
+            ["Minerals added (per manufacturer)", "Magnesium, calcium and potassium"],
+            ["Capacity (per manufacturer)", "8,000 liters, up to 12 months"],
+            ["Extra stage", "Post-carbon stage, per Brio"],
+            ["Size", "2.5 in wide × 11 in long"],
+            ["Fitting size", "1/4 in"],
+            ["Works with", "Standard under-sink RO systems, per Brio"]
+          ],
+          "how": "RO water has most of its minerals removed. This cartridge works in the water line of an under-sink RO system and adds a small amount of minerals back into the water. Ask us if it suits the system you are looking at.",
+          "source_url": "https://briowater.com/products/brio-alkafuse-in-line-alkaline-filter-for-standard-under-sink-water-filter-systems-8000-liters",
+          "spec_sheet_url": null
+        }
+      ]
+    },
+    {
+      "id": "hot",
+      "h2": "Instant hot water under the sink",
+      "intro": "Brio sells under-sink instant hot water units that come with a three-stage filter set and a faucet that gives room-temperature and hot water. Each comes in six faucet finishes: brushed gold, brushed nickel, chrome plated, matte black, oil-rubbed bronze and rose gold.",
+      "cards": [
+        {
+          "id": "hot-dial",
+          "name": "Brio 3-stage instant hot water unit",
+          "variants": "CLIH300BG · CLIH300BN · CLIH300CP · CLIH300BLK · CLIH300RB · CLIH300RG",
+          "photo": "brio-hot",
+          "photo_alt": "Brio instant hot water unit with a black boiler tank, three filter cartridges and a chrome faucet",
+          "photo_src": "https://briowater.com/cdn/shop/files/CLIH300CP_2000x2000_Frame_01.jpg?v=1706316116",
+          "specs": [
+            ["Hot water temperature", "203 °F or 208 °F (selector switch)"],
+            ["Output", "Up to 55 cups per hour"],
+            ["Tank", "2.4 L stainless steel"],
+            ["Filtration", "3 stages: sediment, carbon block, post-carbon"],
+            ["Power", "1,500 W, 110–120 V / 60 Hz"],
+            ["Water pressure", "Manual: 30–43.5 psi optimal. Product page: 40–80 psi recommended"],
+            ["Size, heater (W × H × D)", "7.48 × 10.44 × 7.48 in"],
+            ["Size, filter set (W × H × D)", "16.9 × 15.4 × 5.5 in"]
+          ],
+          "how": "A small heater tank sits under the sink next to a three-cartridge filter set. The faucet has one handle for room-temperature water and a locking handle for hot water. A sensor shuts the heater off if the tank runs dry.",
+          "source_url": "https://briowater.com/products/brio-3-stage-instant-hot-water-undersink-dispenser-system-chrome-plated",
+          "spec_sheet_url": "https://briowater.com/cdn/shop/files/CLIH300_Boiler_Set_WEB_Manual_V15.pdf"
+        },
+        {
+          "id": "hot-digital",
+          "name": "Brio 3-stage digital instant hot water unit",
+          "variants": "CLIHD300BG · CLIHD300BN · CLIHD300CP · CLIHD300BLK · CLIHD300RB · CLIHD300RG",
+          "photo": "brio-hot-digital",
+          "photo_alt": "Brio digital instant hot water unit with a black boiler tank showing a temperature display, three filter cartridges and a chrome faucet",
+          "photo_src": "https://briowater.com/cdn/shop/files/CLIHD300CP_2000x2000_Frame_01.jpg?v=1706658223",
+          "specs": [
+            ["Hot water temperature", "14 settings, 113–208 °F (digital control)"],
+            ["Output", "Up to 55 cups per hour"],
+            ["Tank", "2.4 L stainless steel"],
+            ["Filtration", "3 stages: sediment, carbon block, post-carbon"],
+            ["Power", "1,500 W, 110–120 V / 60 Hz"],
+            ["Water pressure", "Manual: 30–43.5 psi optimal. Product page: 40–80 psi recommended"],
+            ["Size, heater (W × H × D)", "7.48 × 10.44 × 7.48 in"],
+            ["Size, filter set (W × H × D)", "16.9 × 15.4 × 5.5 in"]
+          ],
+          "how": "Same heater and filter set as the dial model, with a digital panel instead of a switch so you can pick the water temperature in small steps. The faucet gives room-temperature water on one handle and hot water on a locking handle.",
+          "source_url": "https://briowater.com/products/brio-3-stage-digital-instant-hot-water-undersink-dispenser-system-chrome-plated",
+          "spec_sheet_url": "https://briowater.com/cdn/shop/files/CLIHD300_Digital_Boiler_Set_Manual_WEB_V8.pdf"
+        }
+      ]
+    }
+  ],
+  "filters": {
+    "id": "filters",
+    "h2": "Replacement filter sets",
+    "intro": "Cartridge model numbers and the replacement intervals Brio publishes for each series. Actual life depends on how much water you use and on your source water.",
+    "rows": [
+      {
+        "series": "AQUUS",
+        "cartridges": "PCB: RPFTROE600COLPC (600 GPD), RPFTROE800COLPC (800), RPFTROE1000COLP (1,000), RPFTROE1200COLP (1,200). RO membrane: RPFTROE600COLRO, RPFTROE800COLRO, RPFTROE1000COLR, RPFTROE1200COLR",
+        "interval": "PCB: every 6–12 months or 3,600 liters. RO: every 12–24 months or 7,200 liters",
+        "source_url": "https://briowater.com/products/brio-aquus-tankless-ro-undersink-filtration-system-1200-gpd"
+      },
+      {
+        "series": "SIMPL",
+        "cartridges": "PAC: RPFTROM400PAC (400 GPD), RPFTROM68PAC (600 and 800 GPD). RO membrane: RPFTROM400RO, RPFTROM600RO, RPFTROM800RO",
+        "interval": "PAC: every 12 months or 3,600 liters. RO: every 24 months or 7,200 liters",
+        "source_url": "https://briowater.com/products/brio-simpl-800-gpd-tankless-reverse-osmosis-undersink-filtration-system"
+      },
+      {
+        "series": "G10-U",
+        "cartridges": "PCB: RPFROSL500PCB. RO membrane: RPFROSL500RO",
+        "interval": "PCB: every 6–12 months or 3,600 liters. RO: every 12–24 months or 7,200 liters",
+        "source_url": "https://briowater.com/products/brio-g10-u-ro-undersink-filtration-system-color-black"
+      },
+      {
+        "series": "G20-U",
+        "cartridges": "PCB: RPFROSL700PCB. RO membrane: RPFROSL700RO",
+        "interval": "PCB: every 6–12 months or 3,600 liters. RO: every 12–24 months or 7,200 liters",
+        "source_url": "https://briowater.com/products/brio-g20-u-ro-undersink-filtration-system-color-black"
+      },
+      {
+        "series": "Instant hot water units (CLIH300, CLIHD300)",
+        "cartridges": "Sediment RPFUSPP5M, carbon block RPFUSCTO5MS2, post-carbon RPFUSGAC5MS3",
+        "interval": "Every 6 months",
+        "source_url": "https://briowater.com/products/brio-3-stage-digital-instant-hot-water-undersink-dispenser-system-chrome-plated"
+      },
+      {
+        "series": "Alkafuse mineral filter (ALKC11S)",
+        "cartridges": "ALKC11S",
+        "interval": "Up to 12 months or 8,000 liters, per manufacturer",
+        "source_url": "https://briowater.com/products/brio-alkafuse-in-line-alkaline-filter-for-standard-under-sink-water-filter-systems-8000-liters"
+      }
+    ]
+  }
+}
