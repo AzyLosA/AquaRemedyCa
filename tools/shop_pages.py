@@ -101,7 +101,6 @@ def shell(HEADER, FOOTER, esc, BOOK, *, title, desc, url, crumbs, h1, lead, body
   <p class="crumbs">{crumb_html}</p>
   <h1>{esc(h1)}</h1>
   <p class="lead">{esc(lead)}</p>
-  <p style="margin-top:24px"><a class="btn btn-primary" href="{BOOK}">Book a water test</a></p>
   <div class="shopgrid">
     {sidebar}
     <div class="shopmain">
@@ -253,23 +252,22 @@ def build_all(HEADER, FOOTER, esc, BOOK, ROOT):
             h1=f'{bname} equipment', lead=lead, body=body, sidebar=side(esc, counts, brand=bslug), ld=ld, og_img=og)
 
     # hub
-    tiles = ''
+    def pcard(f):
+        pic = (f'<img loading="lazy" src="/images/opt/{f["photo"]}-800.webp" width="800" height="800" alt="">' if f.get('photo') else f'<span class="ic" aria-hidden="true">{icon(f.get("icon"))}</span>')
+        n = len(f['variants']) if f.get('variants') else 0
+        meta = f'{n} model' + ('s' if n != 1 else '') if n > 1 else (f['variants'][0]['model'] if n == 1 and f['variants'][0]['model'] else 'See specifications')
+        href = f.get('href') or f"/equipment/catalog/{f['cat']}#{f['id']}"
+        return (f'<li><a class="gcard" href="{href}"><span class="gph">{pic}</span><span class="gb"><span class="pbrand">{esc(f["brand"])}</span>'
+                f'<b>{esc(f["name"])}</b><span class="gm">{esc(meta)}</span></span></a></li>')
+    body = ''
     for cid, name, intro in CATS:
-        L = cat_fams(cid)
-        ph = next((f for f in L if f.get('photo')), None)
-        brands = ', '.join(sorted({f['brand'] for f in L}, key={'Brio': 0, 'Chandler Systems': 1, 'DROP': 2}.get)) if L else 'Brio'
-        n = len(filters) if cid == 'filters' else len(L)
-        unit = 'filters' if cid == 'filters' else 'product lines'
-        pic = (f'<img loading="lazy" src="/images/opt/{ph["photo"]}-800.webp" width="800" height="800" alt="">' if ph else f'<span class="ic" aria-hidden="true">{icon("filter")}</span>')
-        tiles += (f'<li><a class="tile" href="/equipment/catalog/{cid}"><span class="tph">{pic}</span><span class="tbody"><b>{esc(name)}</b><span class="tin">{esc(intro)}</span>'
-                  f'<span class="tmeta">{n} {unit} · {esc(brands)}</span></span></a></li>')
-    brand_cards = ''.join(f'<li><a class="bcl" href="/equipment/catalog/brand-{s}"><b>{esc(n)}</b><span>{esc(d)}</span><span class="go">All {esc(n)} equipment &rarr;</span></a></li>' for n, s, d in BRANDS)
-    body = (f'<h2 class="hh">Shop by category</h2><ul class="tiles">{tiles}</ul>'
-            f'<h2 class="hh">Shop by brand</h2><ul class="bcls c3">{brand_cards}</ul>'
-            f'<h2 class="hh">Guides to systems</h2><ul class="bcls"><li><a class="bcl" href="/equipment/softener"><b>Softeners</b><span>How salt-based softening works and what size fits.</span><span class="go">Read &rarr;</span></a></li>'
-            f'<li><a class="bcl" href="/equipment/whole-house"><b>Whole house filtration</b><span>What goes where the water enters your home.</span><span class="go">Read &rarr;</span></a></li>'
-            f'<li><a class="bcl" href="/equipment/ro"><b>Drinking water</b><span>Reverse osmosis under the kitchen sink.</span><span class="go">Read &rarr;</span></a></li>'
-            f'<li><a class="bcl" href="/equipment/smart"><b>Leak protection</b><span>Sensors and automatic shutoff.</span><span class="go">Read &rarr;</span></a></li></ul>')
+        if cid == 'filters': continue
+        L = sort_fams(cat_fams(cid))
+        L = sorted(L, key=lambda f: not f.get('photo'))[:4]
+        body += (f'<section class="catblock hubcat"><div class="hubhead"><h2>{esc(name)}</h2><a href="/equipment/catalog/{cid}">See all {counts[cid]} &rarr;</a></div>'
+                 f'<ul class="gcards">{"".join(pcard(f) for f in L)}</ul></section>')
+    body += (f'<section class="catblock hubcat"><div class="hubhead"><h2>Replacement filters</h2><a href="/equipment/catalog/filters">See all {len(filters)} &rarr;</a></div>'
+             f'<p class="sintro">Brio cartridges and membranes by model code.</p></section>')
     total = sum(counts[c[0]] for c in CATS if c[0] != 'filters')
     url = f'{SITE}/equipment/'
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Water treatment equipment catalog", "url": url,
@@ -277,7 +275,7 @@ def build_all(HEADER, FOOTER, esc, BOOK, ROOT):
     out['equipment/index.html'] = shell(HEADER, FOOTER, esc, BOOK, title='Water Treatment Equipment Catalog | AquaRemedy',
         desc='Browse water treatment equipment by category and brand: softeners, whole house filtration, reverse osmosis, dispensers, ice machines, leak protection and replacement filters, with manufacturer specifications.',
         url=url, crumbs=[('Home', '/'), ('Equipment', None)], h1='Equipment catalog',
-        lead=f'{total} product lines from Brio, Chandler Systems and DROP, with the manufacturer\'s specifications. We are an authorized Brio dealer and we help you choose.',
+        lead='Water treatment equipment from Brio, Chandler Systems and DROP. We are an authorized Brio dealer and we help you choose.',
         body=body, sidebar=side(esc, counts), ld=ld, og_img=next(f['photo'] for f in fams if f.get('photo')))
     for k, v in out.items():
         os.makedirs(os.path.dirname(os.path.join(ROOT, k)), exist_ok=True)
