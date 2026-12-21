@@ -9,12 +9,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://aquaremedyca.com"
 
 CATS = [
- ('softeners', 'Water softeners', 'Salt-based systems for hard water: less scale on fixtures, glass and appliances, and less soap used.'),
- ('whole-house', 'Whole house filtration', 'Treats the water where it enters the home, so every tap gets it. Sized to your flow and your water.'),
- ('specialty', 'Well water and specialty treatment', 'Iron, sulfur, nitrate, arsenic and microorganisms. Chosen from a lab test of the water.'),
  ('ro', 'Reverse osmosis and drinking water', 'Under-sink systems for the kitchen tap: tankless reverse osmosis and point-of-use filters.'),
  ('under-sink-filters', 'Under-sink filters', 'Single-housing filters for one tap, including PFAS-reduction models. No membrane and no drain line.'),
  ('faucets', 'Faucets and instant hot water', 'Faucets for filtered water, smart faucets and instant hot water units.'),
+ ('whole-house', 'Whole house filtration', 'Treats the water where it enters the home, so every tap gets it. Sized to your flow and your water.'),
+ ('softeners', 'Water softeners', 'Salt-based systems for hard water: less scale on fixtures, glass and appliances, and less soap used.'),
+ ('specialty', 'Well water and specialty treatment', 'Iron, sulfur, nitrate, arsenic and microorganisms. Chosen from a lab test of the water.'),
  ('dispensers', 'Water dispensers and coolers', 'Hot, cold and room-temperature water for homes and offices: bottle and bottleless, floor and countertop.'),
  ('ice-machines', 'Ice machines and ice dispensers', 'Commercial ice machines with storage bins, a countertop nugget ice maker and water dispensers with ice.'),
  ('pumps', 'Pumps and pressure', 'Constant-pressure pumps and water storage that keep pressure steady at every tap.'),
