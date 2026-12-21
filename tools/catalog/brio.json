@@ -195,7 +195,13 @@
      "url": "https://briowater.com/products/brio-3-stage-whole-house-filtration-system-multi-purpose"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 9,
@@ -326,7 +332,13 @@
      "url": "https://briowater.com/products/one-stage-whole-house-filtration-with-10-inch-chemical-removal-filter"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 9,
@@ -504,7 +516,19 @@
      "url": "https://briowater.com/products/26-premium-under-sink-filter-pfas-reduction-system"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "faucets-modern",
+    "faucets-classic",
+    "faucets-curvy",
+    "brio-smart-faucet"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 9,
@@ -871,7 +895,19 @@
      "url": "https://briowater.com/products/brio-26-single-housing-undersink-water-filtration-system-with-faucet"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "faucets-modern",
+    "faucets-classic",
+    "faucets-curvy",
+    "brio-smart-faucet"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 9,
@@ -1079,7 +1115,13 @@
      "url": "https://briowater.com/products/two-stage-home-filtration-system-20-inch-multi-purpose"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 9,
@@ -1161,7 +1203,21 @@
      "url": "https://briowater.com/products/brio-water-faucet-for-filtration-system-curvy-classic-series-white-finish"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "brio-aquus",
+    "brio-simpl",
+    "brio-g10u",
+    "brio-g20u",
+    "under-sink-filters-pfas",
+    "under-sink-filters-allinone"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 9,
@@ -1232,7 +1288,21 @@
      "url": "https://briowater.com/products/brio-modern-series-water-faucet-matte-black"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "brio-aquus",
+    "brio-simpl",
+    "brio-g10u",
+    "brio-g20u",
+    "under-sink-filters-pfas",
+    "under-sink-filters-allinone"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 9,
@@ -1484,7 +1554,21 @@
      "url": "https://briowater.com/products/brio-classic-series-water-faucet-matte-black"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "brio-aquus",
+    "brio-simpl",
+    "brio-g10u",
+    "brio-g20u",
+    "under-sink-filters-pfas",
+    "under-sink-filters-allinone"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 9,
@@ -1950,6 +2034,8 @@
      "Municipal tap water, TDS under 500 ppm"
     ]
    ],
+   "source_url": "https://briowater.com/products/brio-aquus-tankless-ro-undersink-filtration-system-1200-gpd",
+   "spec_sheet_url": "https://briowater.com/cdn/shop/files/TROE1200COL_Manual_WEB_V7.pdf",
    "variants": [
     {
      "model": "TROE600COL (600 GPD)",
@@ -1972,7 +2058,19 @@
      "facts": {}
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "faucets-modern",
+    "faucets-classic",
+    "faucets-curvy",
+    "brio-smart-faucet"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 0,
@@ -2026,6 +2124,8 @@
      "45 dBA or less"
     ]
    ],
+   "source_url": "https://briowater.com/products/brio-simpl-800-gpd-tankless-reverse-osmosis-undersink-filtration-system",
+   "spec_sheet_url": "https://briowater.com/cdn/shop/files/TROM400_600_800STD_Manual_WEB_V20.pdf",
    "variants": [
     {
      "model": "TROM400STD (400 GPD)",
@@ -2043,7 +2143,19 @@
      "facts": {}
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "faucets-modern",
+    "faucets-classic",
+    "faucets-curvy",
+    "brio-smart-faucet"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 0,
@@ -2095,6 +2207,8 @@
      "Municipal tap water, TDS under 500 ppm"
     ]
    ],
+   "source_url": "https://briowater.com/products/brio-g10-u-ro-undersink-filtration-system-color-black",
+   "spec_sheet_url": "https://briowater.com/cdn/shop/files/ROSL500_Manual_WEB_V15.pdf",
    "variants": [
     {
      "model": "ROSL500 (500 GPD, black)",
@@ -2107,7 +2221,19 @@
      "facts": {}
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "faucets-modern",
+    "faucets-classic",
+    "faucets-curvy",
+    "brio-smart-faucet"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 0,
@@ -2161,6 +2287,8 @@
      "Municipal tap water, TDS under 500 ppm"
     ]
    ],
+   "source_url": "https://briowater.com/products/brio-g20-u-ro-undersink-filtration-system-color-black",
+   "spec_sheet_url": "https://briowater.com/cdn/shop/files/ROSL700BLK_Manual_WEB_V6.pdf",
    "variants": [
     {
      "model": "ROSL700BLK (700 GPD, black)",
@@ -2178,7 +2306,19 @@
      "facts": {}
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "faucets-modern",
+    "faucets-classic",
+    "faucets-curvy",
+    "brio-smart-faucet"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 0,
@@ -2212,6 +2352,7 @@
      "TROE600COL, TROE800COL, TROE1000COL, TROE1200COL, ROSL500, ROSL500WHT, ROSL700, ROSL700BLK, ROSL700WHT"
     ]
    ],
+   "source_url": "https://briowater.com/products/dual-water-smart-faucet-with-led-tds-and-filter-life-indicator",
    "variants": [
     {
      "model": "ACFS1996",
@@ -2219,7 +2360,21 @@
      "facts": {}
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "brio-aquus",
+    "brio-simpl",
+    "brio-g10u",
+    "brio-g20u",
+    "under-sink-filters-pfas",
+    "under-sink-filters-allinone"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 0,
@@ -2265,6 +2420,7 @@
      "Standard under-sink RO systems, per Brio"
     ]
    ],
+   "source_url": "https://briowater.com/products/brio-alkafuse-in-line-alkaline-filter-for-standard-under-sink-water-filter-systems-8000-liters",
    "variants": [
     {
      "model": "ALKC11S",
@@ -2272,7 +2428,19 @@
      "facts": {}
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "faucets-modern",
+    "faucets-classic",
+    "faucets-curvy",
+    "brio-smart-faucet"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 0,
@@ -2322,6 +2490,8 @@
      "16.9 × 15.4 × 5.5 in"
     ]
    ],
+   "source_url": "https://briowater.com/products/brio-3-stage-instant-hot-water-undersink-dispenser-system-chrome-plated",
+   "spec_sheet_url": "https://briowater.com/cdn/shop/files/CLIH300_Boiler_Set_WEB_Manual_V15.pdf",
    "variants": [
     {
      "model": "CLIH300BG",
@@ -2354,7 +2524,16 @@
      "facts": {}
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "brio-hot-digital"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   },
   {
    "ord": 0,
@@ -2404,6 +2583,8 @@
      "16.9 × 15.4 × 5.5 in"
     ]
    ],
+   "source_url": "https://briowater.com/products/brio-3-stage-digital-instant-hot-water-undersink-dispenser-system-chrome-plated",
+   "spec_sheet_url": "https://briowater.com/cdn/shop/files/CLIHD300_Digital_Boiler_Set_Manual_WEB_V8.pdf",
    "variants": [
     {
      "model": "CLIHD300BG",
@@ -2436,7 +2617,16 @@
      "facts": {}
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "see": [
+    "brio-hot-dial"
+   ],
+   "see_links": [
+    [
+     "Replacement filters",
+     "/equipment/brio-drinking-water#filters"
+    ]
+   ]
   }
  ],
  "filters": [

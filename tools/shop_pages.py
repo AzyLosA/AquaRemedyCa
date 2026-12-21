@@ -1,6 +1,7 @@
 """Equipment shop: hub (/equipment/), category pages (/equipment/catalog/<cat>), brand pages (/equipment/catalog/brand-<brand>)
 and one page per product (/equipment/p/<id>) with a photo gallery and zoom.
-Data: tools/catalog/{brio,csi,drop}.json. Only products that have photos are shown. No prices, no cart, no links to other sites.
+Data: tools/catalog/{brio,csi,drop}.json. Only products that have photos are shown. No prices, no cart.
+Brio product pages end with a Source block (briowater.com product pages and the check date).
 Called from build.py."""
 import json, os, re
 
@@ -31,7 +32,8 @@ BRANDS = [('Brio', 'brio', 'Authorized dealer. Drinking water, whole house, disp
           ('StreamLabs', 'streamlabs', 'Whole-home water monitoring and point-of-leak sensors.', 'StreamLabs'),
           ('FLO by Moen', 'flo-by-moen', 'Smart water monitor, shut-off and leak detectors.', 'FLO by Moen')]
 BSLUG = {b[0]: b[1] for b in BRANDS}; BCAT = {b[0]: b[3] for b in BRANDS}; BORD = {b[0]: i for i, b in enumerate(BRANDS)}
-LABELS = {'flow': 'Flow', 'life': 'Filter life', 'noise': 'Noise', 'ice': 'Ice per day', 'bin': 'Storage', 'size': 'Size', 'lamp': 'Lamp life', 'ports': 'Ports', 'filters': 'Cartridges'}
+LABELS = {'flow': 'Flow', 'life': 'Filter life', 'noise': 'Noise', 'ice': 'Ice per day', 'bin': 'Storage', 'size': 'Size', 'lamp': 'Lamp life', 'ports': 'Ports', 'filters': 'Cartridges',
+          'adds': 'Adds height', 'fits': 'Fits', 'stand': 'Stand', 'caps': 'Valves included', 'capacity': 'Capacity', 'cap': 'Cap', 'material': 'Material'}
 BASE_CSS = open(os.path.join(HERE, 'shop.css')).read()
 
 def mdy(d):
@@ -179,6 +181,22 @@ def product_page(f, fams, esc, HEADER, FOOTER, BOOK):
     related = [g for g in fams if g['cat'] == f['cat'] and g['id'] != f['id']]
     related = sorted(related, key=lambda g: (g['brand'] != f['brand'], 0))[:4]
     rel = (f'<h2>More in {esc(CATD[f["cat"]][1])}</h2><ul class="gcards">{"".join(card(g, esc) for g in related)}</ul>') if related else ''
+    byid = {g['id']: g for g in fams}
+    see = [byid[i] for i in f.get('see', []) if i in byid][:6]
+    seel = ''.join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for t, u in f.get('see_links', []))
+    seeh = ''
+    if see or seel:
+        seeh = '<h2>Related products</h2>' + (f'<ul class="gcards">{"".join(card(g, esc) for g in see)}</ul>' if see else '') + (f'<ul class="mchips rel">{seel}</ul>' if seel else '')
+    srch = ''
+    if f['brand'] == 'Brio':
+        links = []
+        if f.get('source_url'): links.append(f'<li><a href="{esc(f["source_url"])}" rel="noopener">Brio product page</a></li>')
+        if f.get('spec_sheet_url'): links.append(f'<li><a href="{esc(f["spec_sheet_url"])}" rel="noopener">Manual / spec sheet (PDF)</a></li>')
+        if not f.get('source_url'):
+            links += [f'<li><a href="{esc(v["url"])}" rel="noopener">{esc(v["model"])}</a></li>' for v in f['variants'] if v.get('url')]
+        if links:
+            srch = (f'<h2>Source</h2><p class="src2">Facts on this page come from the manufacturer, Brio Water Technology (briowater.com). Checked {mdy(f["checked"])}. '
+                    f'AquaRemedy is an authorized Brio dealer.</p><ul class="mchips rel">{"".join(links)}</ul>')
     cn = CATD[f['cat']][1]
     url = f'{SITE}/equipment/p/{f["id"]}'
     facts = ''
@@ -189,7 +207,7 @@ def product_page(f, fams, esc, HEADER, FOOTER, BOOK):
     body = (f'<div class="pdp"><div class="pdp-g">{gal}</div><div class="pdp-i"><span class="pbrand">{esc(f["brand"])}</span><h1>{esc(f["name"])}</h1>'
             f'<p class="how">{esc(f["how"])}</p>{facts}'
             f'<p class="src">Ask us which model fits your water: we choose from a test of your water. Specifications and performance figures are the manufacturer\'s.</p></div></div>'
-            f'{models}{specs}{note}'
+            f'{models}{specs}{note}{seeh}{srch}'
             f'<p class="fromcat">From the {esc(BCAT[f["brand"]])} catalog. <a href="/equipment/catalog/brand-{BSLUG[f["brand"]]}">All {esc(f["brand"])} products &rarr;</a></p>{rel}{lb}')
     ld = [{"@context": "https://schema.org", "@type": "Product", "name": f['name'], "brand": {"@type": "Brand", "name": f['brand']}, "description": f['how'], "url": url,
            "image": [f"{SITE}/images/opt/{p}-1600.webp" for p in f['photos']], "category": cn,

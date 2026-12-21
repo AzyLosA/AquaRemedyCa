@@ -153,9 +153,29 @@ def build():
             imgs = uniq[1:4]  # first photo is the existing one (c['photo'])
             out.append({'ord': 0, 'id': 'brio-' + c['id'], 'brand': 'Brio', 'cat': link[c['id']], 'name': c['name'], 'how': c['how'],
                         'photos': [c['photo']] + [f'prod-brio-{c["id"]}-{i}' for i in range(2, 2 + len(imgs))], 'photo_src': [None] + imgs,
-                        'photo_alt': c['photo_alt'], 'specs': c['specs'],
+                        'photo_alt': c['photo_alt'], 'specs': c['specs'], 'source_url': c['source_url'], **({'spec_sheet_url': c['spec_sheet_url']} if c.get('spec_sheet_url') else {}),
                         'variants': [{'model': m.strip(), 'label': '', 'facts': {}} for m in c['variants'].split('·')], 'checked': CHECKED})
+    link_related(out)
     return out, flt
+
+def link_related(out):
+    """Related products: faucet -> RO / under-sink system -> replacement filters; cooler bases <-> dispensers they fit (by model code)."""
+    by = {f['id']: f for f in out}
+    FILT = ['Replacement filters', '/equipment/brio-drinking-water#filters']
+    faucets = ['faucets-modern', 'faucets-classic', 'faucets-curvy', 'brio-smart-faucet']
+    ro = ['brio-aquus', 'brio-simpl', 'brio-g10u', 'brio-g20u']
+    us = ['under-sink-filters-pfas', 'under-sink-filters-allinone', 'brio-alkafuse']
+    def put(ids, see=None, links=None):
+        for i in ids:
+            f = by.get(i)
+            if not f: continue
+            if see: f['see'] = [x for x in see if x != i and x in by]
+            if links: f['see_links'] = links
+    put(faucets, ro + us[:2], [FILT])
+    put(ro, faucets, [FILT])
+    put(us, faucets, [FILT])
+    put(['brio-hot-dial'], ['brio-hot-digital'], [FILT]); put(['brio-hot-digital'], ['brio-hot-dial'], [FILT])
+    put([f['id'] for f in out if f['cat'] == 'whole-house'], None, [FILT])
 
 if __name__ == '__main__':
     out, flt = build()
