@@ -7,8 +7,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 520 series bottleless floor-standing dispenser",
-   "photo": "prod-brio-dispensers-stand-520",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLPOU520UVF2_01.webp?v=1672822683",
+   "photos": [
+    "prod-brio-dispensers-stand-520",
+    "prod-brio-dispensers-stand-520-2",
+    "prod-brio-dispensers-stand-520-3",
+    "prod-brio-dispensers-stand-520-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLPOU520UVF2_01.webp?v=1672822683",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU520UVF4BLK_2000x2000_Frame_01.jpg?v=1693002175",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU520UVRO4_2000x2000_Frame_01.jpg?v=1742499912",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU520UVF4_2000x2000_Frame_01.jpg?v=1692732850"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -46,8 +56,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio Moderna 730 series bottleless floor-standing dispenser",
-   "photo": "prod-brio-dispensers-stand-m730",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU730UVF3_2000x2000_Frame_01_86f7bcdb-8c2e-4c80-9e71-676f89e3419d.jpg?v=1750974895",
+   "photos": [
+    "prod-brio-dispensers-stand-m730",
+    "prod-brio-dispensers-stand-m730-2",
+    "prod-brio-dispensers-stand-m730-3",
+    "prod-brio-dispensers-stand-m730-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU730UVF3_2000x2000_Frame_01_86f7bcdb-8c2e-4c80-9e71-676f89e3419d.jpg?v=1750974895",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU730UVF3CF_Listing_Images_01.jpg?v=1773996659",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU730UVRO4CF_Listing_Images_01.jpg?v=1774041757",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU730UVRO4_2000x2000_Frame_01_64d781ea-b134-4b50-bdfe-8a69a14aa0ce.jpg?v=1750975067"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -83,8 +103,18 @@
    "brand": "Brio",
    "cat": "whole-house",
    "name": "Brio 3-stage whole house filtration",
-   "photo": "prod-brio-whole-house-wh3",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH310PHO_2000x2000_Frame_01.jpg?v=1745340072",
+   "photos": [
+    "prod-brio-whole-house-wh3",
+    "prod-brio-whole-house-wh3-2",
+    "prod-brio-whole-house-wh3-3",
+    "prod-brio-whole-house-wh3-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH310PHO_2000x2000_Frame_01.jpg?v=1745340072",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH310KDF_2000x2000_Frame_01.jpg?v=1745338879",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH310IMR_2000x2000_Frame_01.jpg?v=1745338053",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH310STD_2000x2000_Frame_01.jpg?v=1745341257"
+   ],
    "how": "Water passes through the filters in the housings before it reaches your pipes. Each stage holds back a different kind of particle or taste, so the stages you pick depend on what is in your water. Cartridges are replaced on a schedule that depends on use.",
    "variants": [
     {
@@ -173,8 +203,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 820 series bottleless countertop dispenser",
-   "photo": "prod-brio-dispensers-counter-820",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLCTPOU820UVF2_01.webp?v=1672822935",
+   "photos": [
+    "prod-brio-dispensers-counter-820",
+    "prod-brio-dispensers-counter-820-2",
+    "prod-brio-dispensers-counter-820-3",
+    "prod-brio-dispensers-counter-820-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLCTPOU820UVF2_01.webp?v=1672822935",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLCTPOU820UVF2_02.webp?v=1672822929",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLCTPOU820UVF2_03.webp?v=1672822924",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLCTPOU820UVF2_04.webp?v=1672822918"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -192,8 +232,18 @@
    "brand": "Brio",
    "cat": "whole-house",
    "name": "Brio single-stage whole house filtration",
-   "photo": "prod-brio-whole-house-wh1",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH110PHO_2000x2000_Frame_01.jpg?v=1745010998",
+   "photos": [
+    "prod-brio-whole-house-wh1",
+    "prod-brio-whole-house-wh1-2",
+    "prod-brio-whole-house-wh1-3",
+    "prod-brio-whole-house-wh1-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH110PHO_2000x2000_Frame_01.jpg?v=1745010998",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH110KDF_2000x2000_Frame_01.jpg?v=1745007908",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH110PP_2000x2000_Frame_01.jpg?v=1745012062",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH120PHO_2000x2000_Frame_01.jpg?v=1745019595"
+   ],
    "how": "Water passes through the filters in the housings before it reaches your pipes. Each stage holds back a different kind of particle or taste, so the stages you pick depend on what is in your water. Cartridges are replaced on a schedule that depends on use.",
    "variants": [
     {
@@ -284,8 +334,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 430 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-430",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430SC-Main-Image.jpg?v=1708723214",
+   "photos": [
+    "prod-brio-dispensers-bottom-430",
+    "prod-brio-dispensers-bottom-430-2",
+    "prod-brio-dispensers-bottom-430-3",
+    "prod-brio-dispensers-bottom-430-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430SC-Main-Image.jpg?v=1708723214",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430SC_2000x2000_Frame_02.jpg?v=1708723214",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430SC_2000x2000_Frame_03.jpg?v=1708723214",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430SC_2000x2000_Frame_04.jpg?v=1708723214"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -305,8 +365,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 300 series bottleless floor-standing dispenser",
-   "photo": "prod-brio-dispensers-stand-300",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU320WUVF3P_01.jpg?v=1683228735",
+   "photos": [
+    "prod-brio-dispensers-stand-300",
+    "prod-brio-dispensers-stand-300-2",
+    "prod-brio-dispensers-stand-300-3",
+    "prod-brio-dispensers-stand-300-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU320WUVF3P_01.jpg?v=1683228735",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU320WUVF3P_02.jpg?v=1683228756",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU320WUVF3P_03.jpg?v=1683228759",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU320WUVF3P_04.jpg?v=1683228765"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -324,8 +394,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 520 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-520",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLNLPOU520SCF2B_2000x2000_Frame_01.jpg?v=1746120526",
+   "photos": [
+    "prod-brio-dispensers-bottom-520",
+    "prod-brio-dispensers-bottom-520-2",
+    "prod-brio-dispensers-bottom-520-3",
+    "prod-brio-dispensers-bottom-520-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLNLPOU520SCF2B_2000x2000_Frame_01.jpg?v=1746120526",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL520SCBLK_2000x2000_Frame_01.jpg?v=1742494720",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLNLPOU520SCF2_2000x2000_Frame_01.jpg?v=1746120067",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL520SC_2000x2000_Frame_01.jpg?v=1742494219"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -371,8 +451,18 @@
    "brand": "Brio",
    "cat": "under-sink-filters",
    "name": "Brio premium under-sink filter, PFAS reduction",
-   "photo": "prod-brio-under-sink-filters-pfas",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100A11SS_Listing_Images_01.png?v=1790274044",
+   "photos": [
+    "prod-brio-under-sink-filters-pfas",
+    "prod-brio-under-sink-filters-pfas-2",
+    "prod-brio-under-sink-filters-pfas-3",
+    "prod-brio-under-sink-filters-pfas-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100A11SS_Listing_Images_01.png?v=1790274044",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100F11SS_2000x2000_Listing_Images_Frame_01.png?v=1786040414",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100A16SS_Listing_Images_01.png?v=1790274162",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100F16SS_2000x2000_Listing_Images_Frame_01_eec39ea2-1805-42ac-8470-aba97b9410ba.png?v=1786040457"
+   ],
    "how": "A filter housing sits under the sink and treats the cold water going to one tap. It has no tank and no membrane, so it does not waste water the way reverse osmosis does.",
    "variants": [
     {
@@ -422,8 +512,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio SIMPL bottleless countertop dispenser",
-   "photo": "prod-brio-dispensers-counter-simpl",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOUW2_2000x2000_Frame_01.jpg?v=1738195549",
+   "photos": [
+    "prod-brio-dispensers-counter-simpl",
+    "prod-brio-dispensers-counter-simpl-2",
+    "prod-brio-dispensers-counter-simpl-3",
+    "prod-brio-dispensers-counter-simpl-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOUW2_2000x2000_Frame_01.jpg?v=1738195549",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOUW2A_2000x2000_Frame_01.jpg?v=1738198292",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOUW3UVF1_2000x2000_Frame_01_4a2f7956-c26c-41f4-b4f5-012294f1b400.jpg?v=1774041504",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOUW2_2000x2000_Frame_02.jpg?v=1738195550"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -455,8 +555,18 @@
    "brand": "Brio",
    "cat": "ice-machines",
    "name": "Brio 740i countertop nugget ice maker",
-   "photo": "prod-brio-ice-machines-nugget",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/IMCT740ISC_Listing_Images_01_f8d496b7-7363-4cf9-a50e-f59c03609e87.jpg?v=1776899599",
+   "photos": [
+    "prod-brio-ice-machines-nugget",
+    "prod-brio-ice-machines-nugget-2",
+    "prod-brio-ice-machines-nugget-3",
+    "prod-brio-ice-machines-nugget-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/IMCT740ISC_Listing_Images_01_f8d496b7-7363-4cf9-a50e-f59c03609e87.jpg?v=1776899599",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/IMCT740ISC_Listing_Images_02.jpg?v=1776899598",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/IMCT740ISC_Listing_Images_03.jpg?v=1776899598",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/IMCT740ISC_Listing_Images_04.jpg?v=1776899598"
+   ],
    "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
    "variants": [
     {
@@ -474,8 +584,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio Moderna 730 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-m730",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL730SCCF_Listing_Images_01.jpg?v=1773996076",
+   "photos": [
+    "prod-brio-dispensers-bottom-m730",
+    "prod-brio-dispensers-bottom-m730-2",
+    "prod-brio-dispensers-bottom-m730-3",
+    "prod-brio-dispensers-bottom-m730-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL730SCCF_Listing_Images_01.jpg?v=1773996076",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL730SC_2000x2000_Frame_01.jpg?v=1750971709",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL730SCCF_Listing_Images_02.jpg?v=1773996076",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL730SCCF_Listing_Images_03.jpg?v=1773996076"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -499,8 +619,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 320 series top-load water cooler",
-   "photo": "prod-brio-dispensers-top-320",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL320BSLDB_2000x2000_Frame_01.png?v=1760474451",
+   "photos": [
+    "prod-brio-dispensers-top-320",
+    "prod-brio-dispensers-top-320-2",
+    "prod-brio-dispensers-top-320-3",
+    "prod-brio-dispensers-top-320-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL320BSLDB_2000x2000_Frame_01.png?v=1760474451",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL320BSLDB_2000x2000_Frame_02_New.png?v=1760474452",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL320BSLDB_2000x2000_Frame_03.png?v=1760474451",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL320BSLDB_2000x2000_Frame_04.png?v=1760474451"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -518,8 +648,18 @@
    "brand": "Brio",
    "cat": "ice-machines",
    "name": "Brio Monarch commercial ice machines",
-   "photo": "prod-brio-ice-machines-monarch",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ICMB120FCM_2000x2000_Frame_01.jpg?v=1754593851",
+   "photos": [
+    "prod-brio-ice-machines-monarch",
+    "prod-brio-ice-machines-monarch-2",
+    "prod-brio-ice-machines-monarch-3",
+    "prod-brio-ice-machines-monarch-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ICMB120FCM_2000x2000_Frame_01.jpg?v=1754593851",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ICMB210FCM_2000x2000_Frame_01.jpg?v=1754596078",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ICMB280FCM_2000x2000_Frame_01.jpg?v=1754681984",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ICMB80FCM_2000x2000_Frame_01.jpg?v=1754591493"
+   ],
    "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
    "variants": [
     {
@@ -567,8 +707,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 425 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-425",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL425_2000x2000_Frame_01.jpg?v=1738790103",
+   "photos": [
+    "prod-brio-dispensers-bottom-425",
+    "prod-brio-dispensers-bottom-425-2",
+    "prod-brio-dispensers-bottom-425-3",
+    "prod-brio-dispensers-bottom-425-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL425_2000x2000_Frame_01.jpg?v=1738790103",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL425SS_2000x2000_Frame_01.jpg?v=1742513822",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL425_2000x2000_Frame_02.jpg?v=1738790103",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL425_2000x2000_Frame_03.jpg?v=1738790103"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -592,8 +742,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 430 series top-load water cooler",
-   "photo": "prod-brio-dispensers-top-430",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430_2000x2000_Frame_01.jpg?v=1758150261",
+   "photos": [
+    "prod-brio-dispensers-top-430",
+    "prod-brio-dispensers-top-430-2",
+    "prod-brio-dispensers-top-430-3",
+    "prod-brio-dispensers-top-430-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL430_2000x2000_Frame_01.jpg?v=1758150261",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL430_2000x2000_Frame_02.jpg?v=1758150261",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL430_2000x2000_Frame_03.jpg?v=1758150261",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL430_2000x2000_Frame_04.jpg?v=1758150261"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -611,8 +771,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 630 series bottleless countertop dispenser",
-   "photo": "prod-brio-dispensers-counter-630",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU630UV2SB_2000x2000_Frame_01.jpg?v=1739835800",
+   "photos": [
+    "prod-brio-dispensers-counter-630",
+    "prod-brio-dispensers-counter-630-2",
+    "prod-brio-dispensers-counter-630-3",
+    "prod-brio-dispensers-counter-630-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU630UV2SB_2000x2000_Frame_01.jpg?v=1739835800",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU630UVROB_2000x2000_Frame_01.jpg?v=1739841300",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU630UV2SB_2000x2000_Frame_02.jpg?v=1739835800",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU630UV2SB_2000x2000_Frame_03.jpg?v=1739835800"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -638,8 +808,18 @@
    "brand": "Brio",
    "cat": "under-sink-filters",
    "name": "Brio high-capacity all-in-one under-sink filter",
-   "photo": "prod-brio-under-sink-filters-allinone",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100A11_2000x2000_Frame_01_57fbec8b-5eba-493d-828f-b766b9f586ae.jpg?v=1740423106",
+   "photos": [
+    "prod-brio-under-sink-filters-allinone",
+    "prod-brio-under-sink-filters-allinone-2",
+    "prod-brio-under-sink-filters-allinone-3",
+    "prod-brio-under-sink-filters-allinone-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100A11_2000x2000_Frame_01_57fbec8b-5eba-493d-828f-b766b9f586ae.jpg?v=1740423106",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100F11_2000x2000_Frame_01_4c74c3f8-89c7-47bb-b4dc-a26e58203a44.jpg?v=1740429468",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100A16_2000x2000_Frame_01_bf7b1bf1-a089-4308-b9df-3edf6884eb59.jpg?v=1740426242",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FUS100F16_2000x2000_Frame_01_ddfb76e5-1851-4fec-9359-79b74780add4.jpg?v=1740430070"
+   ],
    "how": "A filter housing sits under the sink and treats the cold water going to one tap. It has no tank and no membrane, so it does not waste water the way reverse osmosis does.",
    "variants": [
     {
@@ -699,8 +879,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 130 series top-load water cooler",
-   "photo": "prod-brio-dispensers-top-130",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL130_2000x2000_Frame_01.png?v=1754338957",
+   "photos": [
+    "prod-brio-dispensers-top-130",
+    "prod-brio-dispensers-top-130-2",
+    "prod-brio-dispensers-top-130-3",
+    "prod-brio-dispensers-top-130-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL130_2000x2000_Frame_01.png?v=1754338957",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL130SS_2000x2000_Frame_01.png?v=1754346516",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL130_2000x2000_Frame_02.png?v=1754338958",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL130_2000x2000_Frame_03_Updated.png?v=1754338957"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -724,8 +914,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 130 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-130",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL130_2000x2000_Frame_01.jpg?v=1747267713",
+   "photos": [
+    "prod-brio-dispensers-bottom-130",
+    "prod-brio-dispensers-bottom-130-2",
+    "prod-brio-dispensers-bottom-130-3",
+    "prod-brio-dispensers-bottom-130-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL130_2000x2000_Frame_01.jpg?v=1747267713",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL130SS_2000x2000_Frame_01.jpg?v=1747268716",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL130_2000x2000_Frame_02.jpg?v=1747267713",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL130_2000x2000_Frame_03.jpg?v=1747267713"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -749,8 +949,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 745 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-745",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL745SC_2000x2000_Frame_01.jpg?v=1739926610",
+   "photos": [
+    "prod-brio-dispensers-bottom-745",
+    "prod-brio-dispensers-bottom-745-2",
+    "prod-brio-dispensers-bottom-745-3",
+    "prod-brio-dispensers-bottom-745-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL745SC_2000x2000_Frame_01.jpg?v=1739926610",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL745SC_2000x2000_Frame_02.jpg?v=1739926610",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL745SC_2000x2000_Frame_03.jpg?v=1739926610",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL745SC_2000x2000_Frame_04.jpg?v=1739926610"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -768,8 +978,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 530 series top-load water cooler",
-   "photo": "prod-brio-dispensers-top-530",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL530_2000x2000_Frame_01.jpg?v=1738784943",
+   "photos": [
+    "prod-brio-dispensers-top-530",
+    "prod-brio-dispensers-top-530-2",
+    "prod-brio-dispensers-top-530-3",
+    "prod-brio-dispensers-top-530-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL530_2000x2000_Frame_01.jpg?v=1738784943",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL530_2000x2000_Frame_02.jpg?v=1738784943",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL530_2000x2000_Frame_03.jpg?v=1738784943",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLTL530_2000x2000_Frame_04.jpg?v=1738784943"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -787,8 +1007,18 @@
    "brand": "Brio",
    "cat": "whole-house",
    "name": "Brio 2-stage whole house filtration",
-   "photo": "prod-brio-whole-house-wh2",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH210PHO_2000x2000_Frame_01.jpg?v=1745272764",
+   "photos": [
+    "prod-brio-whole-house-wh2",
+    "prod-brio-whole-house-wh2-2",
+    "prod-brio-whole-house-wh2-3",
+    "prod-brio-whole-house-wh2-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH210PHO_2000x2000_Frame_01.jpg?v=1745272764",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH210KDF_2000x2000_Frame_01.jpg?v=1745271271",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH210STD_2000x2000_Frame_01.jpg?v=1745273678",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/FSWH220PHO_2000x2000_Frame_01.jpg?v=1745276062"
+   ],
    "how": "Water passes through the filters in the housings before it reaches your pipes. Each stage holds back a different kind of particle or taste, so the stages you pick depend on what is in your water. Cartridges are replaced on a schedule that depends on use.",
    "variants": [
     {
@@ -857,8 +1087,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 740 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-740",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL740SC_2000x2000_Frame_01.jpg?v=1738717295",
+   "photos": [
+    "prod-brio-dispensers-bottom-740",
+    "prod-brio-dispensers-bottom-740-2",
+    "prod-brio-dispensers-bottom-740-3",
+    "prod-brio-dispensers-bottom-740-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL740SC_2000x2000_Frame_01.jpg?v=1738717295",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL740SC_2000x2000_Frame_02.jpg?v=1738717295",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL740SC_2000x2000_Frame_03.jpg?v=1738717295",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL740SC_2000x2000_Frame_04.jpg?v=1738717295"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -876,8 +1116,18 @@
    "brand": "Brio",
    "cat": "faucets",
    "name": "Brio Curvy Classic series faucet",
-   "photo": "prod-brio-faucets-curvy",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBB_2000x2000_Frame_01.jpg?v=1746554446",
+   "photos": [
+    "prod-brio-faucets-curvy",
+    "prod-brio-faucets-curvy-2",
+    "prod-brio-faucets-curvy-3",
+    "prod-brio-faucets-curvy-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBB_2000x2000_Frame_01.jpg?v=1746554446",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBG_2000x2000_Frame_01.jpg?v=1746550119",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBN_2000x2000_Frame_01.jpg?v=1746547735",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MC_2000x2000_Frame_01.jpg?v=1746547895"
+   ],
    "how": "A separate faucet on the sink dispenses the filtered water from your under-sink system. Pick the style and finish that matches your kitchen.",
    "variants": [
     {
@@ -919,8 +1169,18 @@
    "brand": "Brio",
    "cat": "faucets",
    "name": "Brio Modern series faucet",
-   "photo": "prod-brio-faucets-modern",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC705M273BB_2000x2000_Frame_01.jpg?v=1746554020",
+   "photos": [
+    "prod-brio-faucets-modern",
+    "prod-brio-faucets-modern-2",
+    "prod-brio-faucets-modern-3",
+    "prod-brio-faucets-modern-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC705M273BB_2000x2000_Frame_01.jpg?v=1746554020",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC705M273BG_2000x2000_Frame_01.jpg?v=1746552212",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC705M273C_2000x2000_Frame_01.jpg?v=1746551508",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC705M273WHT_2000x2000_Frame_01.jpg?v=1746551384"
+   ],
    "how": "A separate faucet on the sink dispenses the filtered water from your under-sink system. Pick the style and finish that matches your kitchen.",
    "variants": [
     {
@@ -980,8 +1240,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio Q60 bottleless countertop dispenser",
-   "photo": "prod-brio-dispensers-counter-q60",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU60UVRO1_2000x2000_Frame_01_1b69dfcc-cf4e-476a-afa1-e72aeac838d1.jpg?v=1755810950",
+   "photos": [
+    "prod-brio-dispensers-counter-q60",
+    "prod-brio-dispensers-counter-q60-2",
+    "prod-brio-dispensers-counter-q60-3",
+    "prod-brio-dispensers-counter-q60-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU60UVRO1_2000x2000_Frame_01_1b69dfcc-cf4e-476a-afa1-e72aeac838d1.jpg?v=1755810950",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU60UVRO1_2000x2000_Frame_02_95ba0cde-94a3-4850-ad56-ac158267df13.jpg?v=1755810950",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU60UVRO1_2000x2000_Frame_02_ALT.jpg?v=1755810950",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU60UVRO1_2000x2000_Frame_03_eec76177-4273-47fc-a1a3-31c4c37f0213.jpg?v=1755810950"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1001,8 +1271,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio Q20 bottleless countertop dispenser",
-   "photo": "prod-brio-dispensers-counter-q20",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU20UVRO3_2000x2000_Frame_01.jpg?v=1739830244",
+   "photos": [
+    "prod-brio-dispensers-counter-q20",
+    "prod-brio-dispensers-counter-q20-2",
+    "prod-brio-dispensers-counter-q20-3",
+    "prod-brio-dispensers-counter-q20-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU20UVRO3_2000x2000_Frame_01.jpg?v=1739830244",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU20UVRO3_2000x2000_Frame_02.jpg?v=1739830244",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU20UVRO3_2000x2000_Frame_03.jpg?v=1739830244",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU20UVRO3_2000x2000_Frame_04.jpg?v=1739830244"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1022,8 +1302,18 @@
    "brand": "Brio",
    "cat": "specialty",
    "name": "Brio UV-C ultraviolet lights",
-   "photo": "prod-brio-specialty-uv",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/UVS10_2000x2000_Frame_01.jpg?v=1723488106",
+   "photos": [
+    "prod-brio-specialty-uv",
+    "prod-brio-specialty-uv-2",
+    "prod-brio-specialty-uv-3",
+    "prod-brio-specialty-uv-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/UVS10_2000x2000_Frame_01.jpg?v=1723488106",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/UVS12_2000x2000_Frame_01.jpg?v=1723488721",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/UVS10_2000x2000_Frame_02.jpg?v=1723488106",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/UVS10_2000x2000_Frame_03.jpg?v=1723488106"
+   ],
    "how": "Ultraviolet light inactivates microorganisms in water without chemicals. It is used after the filters, as a final step.",
    "variants": [
     {
@@ -1057,8 +1347,18 @@
    "brand": "Brio",
    "cat": "ice-machines",
    "name": "Brio 520 series ice and water dispenser",
-   "photo": "prod-brio-ice-machines-ice-520",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL520SCIC_2000x2000_Frame_01_d74f9579-3e56-42ef-a9ef-1a7a4ec5e2cd.jpg?v=1739902493",
+   "photos": [
+    "prod-brio-ice-machines-ice-520",
+    "prod-brio-ice-machines-ice-520-2",
+    "prod-brio-ice-machines-ice-520-3",
+    "prod-brio-ice-machines-ice-520-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL520SCIC_2000x2000_Frame_01_d74f9579-3e56-42ef-a9ef-1a7a4ec5e2cd.jpg?v=1739902493",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL520SCIC_2000x2000_Frame_02_a0b8fbc5-7e60-48c6-af80-eed422682530.jpg?v=1739902493",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL520SCIC_2000x2000_Frame_03_3f01ad2b-ba46-45b8-b4b8-29acf4926e4b.jpg?v=1739902493",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL520SCIC_2000x2000_Frame_04_0ad89ba0-cc86-42b4-a3b4-369ed878e66e.jpg?v=1739902493"
+   ],
    "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
    "variants": [
     {
@@ -1076,8 +1376,18 @@
    "brand": "Brio",
    "cat": "ice-machines",
    "name": "Brio 420 series ice and water dispenser",
-   "photo": "prod-brio-ice-machines-ice-420",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL420SCIC_2000x2000_Frame_01_90cf32fe-3107-482d-8e6e-03bee3fc3d77.jpg?v=1739901442",
+   "photos": [
+    "prod-brio-ice-machines-ice-420",
+    "prod-brio-ice-machines-ice-420-2",
+    "prod-brio-ice-machines-ice-420-3",
+    "prod-brio-ice-machines-ice-420-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL420SCIC_2000x2000_Frame_01_90cf32fe-3107-482d-8e6e-03bee3fc3d77.jpg?v=1739901442",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL420SCIC_2000x2000_Frame_02_3c14bf36-8e4c-44c9-b15d-aa527a211257.jpg?v=1739901442",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL420SCIC_2000x2000_Frame_03_ddc29e39-b449-4f94-afad-89cc2759e8db.jpg?v=1739901442",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL420SCIC_2000x2000_Frame_04_e3ea0fcd-642b-4002-900d-87608ce2562e.jpg?v=1739901442"
+   ],
    "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
    "variants": [
     {
@@ -1095,8 +1405,18 @@
    "brand": "Brio",
    "cat": "ice-machines",
    "name": "Brio 320 series ice and water dispenser",
-   "photo": "prod-brio-ice-machines-ice-320",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_01_50b8401c-29a2-4742-bfc6-a4780bf29e40.jpg?v=1739901243",
+   "photos": [
+    "prod-brio-ice-machines-ice-320",
+    "prod-brio-ice-machines-ice-320-2",
+    "prod-brio-ice-machines-ice-320-3",
+    "prod-brio-ice-machines-ice-320-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_01_50b8401c-29a2-4742-bfc6-a4780bf29e40.jpg?v=1739901243",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_02_fc258513-f937-47c4-bec9-7f1b216f1162.jpg?v=1739901243",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_03_da9e10bc-3fcd-40bb-8099-d4f4ef88d7a5.jpg?v=1739901243",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCIC_2000x2000_Frame_04_9584f527-d492-4a15-b519-1b90bc3cd97f.jpg?v=1739901243"
+   ],
    "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
    "variants": [
     {
@@ -1114,8 +1434,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio Moderna 720 series bottleless countertop dispenser",
-   "photo": "prod-brio-dispensers-counter-m720",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/1_8cfeeaba-42ea-4126-a8fb-21eaa06db68e.webp?v=1672811665",
+   "photos": [
+    "prod-brio-dispensers-counter-m720",
+    "prod-brio-dispensers-counter-m720-2",
+    "prod-brio-dispensers-counter-m720-3",
+    "prod-brio-dispensers-counter-m720-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/1_8cfeeaba-42ea-4126-a8fb-21eaa06db68e.webp?v=1672811665",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/2_f8947e87-146b-4bdf-b1bc-94b9018c838e.webp?v=1672811657",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/3_e3354d9c-f95d-4289-aa23-1d49f41d784b.webp?v=1672811652",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/5_1457015f-65e6-4aad-8e3e-147f1b2e5cac.webp?v=1672811646"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1133,8 +1463,18 @@
    "brand": "Brio",
    "cat": "faucets",
    "name": "Brio Classic series faucet",
-   "photo": "prod-brio-faucets-classic",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBLK_2000x2000_Frame_01.jpg?v=1746547567",
+   "photos": [
+    "prod-brio-faucets-classic",
+    "prod-brio-faucets-classic-2",
+    "prod-brio-faucets-classic-3",
+    "prod-brio-faucets-classic-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBLK_2000x2000_Frame_01.jpg?v=1746547567",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBLK_2000x2000_Frame_02.jpg?v=1746547567",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBLK_2000x2000_Frame_03.jpg?v=1746547567",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ACFC307MBLK_2000x2000_Frame_04.jpg?v=1746547567"
+   ],
    "how": "A separate faucet on the sink dispenses the filtered water from your under-sink system. Pick the style and finish that matches your kitchen.",
    "variants": [
     {
@@ -1152,8 +1492,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 430 series bottleless floor-standing dispenser",
-   "photo": "prod-brio-dispensers-stand-430",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU430UVF3_2000x2000_Frame_01.jpg?v=1705442264",
+   "photos": [
+    "prod-brio-dispensers-stand-430",
+    "prod-brio-dispensers-stand-430-2",
+    "prod-brio-dispensers-stand-430-3",
+    "prod-brio-dispensers-stand-430-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU430UVF3_2000x2000_Frame_01.jpg?v=1705442264",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU430UVRO4_2000x2000_Frame_01.jpg?v=1704934257",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU430UVF3_2000x2000_Frame_02.jpg?v=1705442262",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU430UVF3_2000x2000_Frame_03.jpg?v=1705442263"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1177,8 +1527,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 530 series bottleless floor-standing dispenser",
-   "photo": "prod-brio-dispensers-stand-530",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU530UVF3_2000x2000_Frame_01.jpg?v=1704935793",
+   "photos": [
+    "prod-brio-dispensers-stand-530",
+    "prod-brio-dispensers-stand-530-2",
+    "prod-brio-dispensers-stand-530-3",
+    "prod-brio-dispensers-stand-530-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU530UVF3_2000x2000_Frame_01.jpg?v=1704935793",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU530UVRO4_2000x2000_Frame_01.jpg?v=1704934965",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU530UVF3_2000x2000_Frame_02.jpg?v=1704935791",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU530UVF3_2000x2000_Frame_03.jpg?v=1704935791"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1202,8 +1562,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 530 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-530",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_01.jpg?v=1705439638",
+   "photos": [
+    "prod-brio-dispensers-bottom-530",
+    "prod-brio-dispensers-bottom-530-2",
+    "prod-brio-dispensers-bottom-530-3",
+    "prod-brio-dispensers-bottom-530-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_01.jpg?v=1705439638",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_02.jpg?v=1705439649",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_03.jpg?v=1705439648",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL530SC_2000x2000_Frame_04.jpg?v=1705439650"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1221,8 +1591,18 @@
    "brand": "Brio",
    "cat": "ice-machines",
    "name": "Brio Moderna 720 series ice and water dispenser",
-   "photo": "prod-brio-ice-machines-ice-m720",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SCIC_01.jpg?v=1698785502",
+   "photos": [
+    "prod-brio-ice-machines-ice-m720",
+    "prod-brio-ice-machines-ice-m720-2",
+    "prod-brio-ice-machines-ice-m720-3",
+    "prod-brio-ice-machines-ice-m720-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SCIC_01.jpg?v=1698785502",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU720UVF3IC_2000x2000_Frame_01_Alt.jpg?v=1698784595",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOU720UVRO4IC_2000x2000_Frame_01_Alt.jpg?v=1698784695",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLBL720SCIC_02.webp?v=1698785502"
+   ],
    "how": "Makes ice from filtered water and holds it in a bin until you need it. Commercial machines are rated by pounds of ice per day and bin size.",
    "variants": [
     {
@@ -1252,8 +1632,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 320 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-320",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320BSCP_2000x2000_Frame_01.jpg?v=1683059757",
+   "photos": [
+    "prod-brio-dispensers-bottom-320",
+    "prod-brio-dispensers-bottom-320-2",
+    "prod-brio-dispensers-bottom-320-3",
+    "prod-brio-dispensers-bottom-320-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320BSCP_2000x2000_Frame_01.jpg?v=1683059757",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320SCP_2000x2000_Frame_01.jpg?v=1686265765",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320WSCP_2000x2000_Frame_01.jpg?v=1683318379",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL320BSCP_2000x2000_Frame_03.jpg?v=1753221559"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1283,8 +1673,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 420 series top-load water cooler",
-   "photo": "prod-brio-dispensers-top-420",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL420-01.webp?v=1672819345",
+   "photos": [
+    "prod-brio-dispensers-top-420",
+    "prod-brio-dispensers-top-420-2",
+    "prod-brio-dispensers-top-420-3",
+    "prod-brio-dispensers-top-420-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL420-01.webp?v=1672819345",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL420-02.webp?v=1672819339",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL420-03.webp?v=1713387835",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL420-04.webp?v=1713387835"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1302,8 +1702,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 420 series bottleless floor-standing dispenser",
-   "photo": "prod-brio-dispensers-stand-420",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOURO420SCV2_2000x2000_Frame_01_5df62a9e-4081-428e-81ad-730f6e17cbe4.jpg?v=1742237092",
+   "photos": [
+    "prod-brio-dispensers-stand-420",
+    "prod-brio-dispensers-stand-420-2",
+    "prod-brio-dispensers-stand-420-3",
+    "prod-brio-dispensers-stand-420-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOURO420SCV2_2000x2000_Frame_01_5df62a9e-4081-428e-81ad-730f6e17cbe4.jpg?v=1742237092",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOURO420SCV2_2000x2000_Frame_02_dd2a6ca8-4136-482c-9895-08228dd9b7ee.jpg?v=1742237092",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOURO420SCV2_2000x2000_Frame_03_7638b514-2b01-478a-a147-0e30f9040fd3.jpg?v=1742237092",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLPOURO420SCV2_2000x2000_Frame_04_3cbf09c9-e25b-48e1-86bb-016b50a0e571.jpg?v=1742237092"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1321,8 +1731,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 520 series top-load water cooler",
-   "photo": "prod-brio-dispensers-top-520",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL520BLK-01_52d61604-40bb-4e35-b92e-f0146c771f2a.webp?v=1672823011",
+   "photos": [
+    "prod-brio-dispensers-top-520",
+    "prod-brio-dispensers-top-520-2",
+    "prod-brio-dispensers-top-520-3",
+    "prod-brio-dispensers-top-520-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLTL520BLK-01_52d61604-40bb-4e35-b92e-f0146c771f2a.webp?v=1672823011",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CLCTTL520_01ecom.webp?v=1672820639",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CL520-01.webp?v=1672814641",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/Brio_menu_new-08.webp?v=1672820065"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1358,8 +1778,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 500 series top-load water cooler",
-   "photo": "prod-brio-dispensers-top-500",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CL500-01.webp?v=1672814857",
+   "photos": [
+    "prod-brio-dispensers-top-500",
+    "prod-brio-dispensers-top-500-2",
+    "prod-brio-dispensers-top-500-3",
+    "prod-brio-dispensers-top-500-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CL500-01.webp?v=1672814857",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CL500-02.webp?v=1672814853",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CL500-03.webp?v=1672814845",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/CL500-04.webp?v=1672814785"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1377,8 +1807,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio Moderna series bottleless countertop dispenser",
-   "photo": "prod-brio-dispensers-counter-moderna",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/1_986fa0b9-f27e-4bc8-8c8a-fd5ccad849c2.webp?v=1672811757",
+   "photos": [
+    "prod-brio-dispensers-counter-moderna",
+    "prod-brio-dispensers-counter-moderna-2",
+    "prod-brio-dispensers-counter-moderna-3",
+    "prod-brio-dispensers-counter-moderna-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/1_986fa0b9-f27e-4bc8-8c8a-fd5ccad849c2.webp?v=1672811757",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/2_da130b66-bac4-42e4-8f8d-8237c6849e9f.webp?v=1672822582",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/3_ae2ca292-aa87-4b45-b390-2e02a3c10895.webp?v=1672822575",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/products/4_0d75dfc1-748a-40d0-b350-47ed7264b552.webp?v=1672822569"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1396,8 +1836,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio 520 series bottleless countertop dispenser",
-   "photo": "prod-brio-dispensers-counter-520",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU520UVF2_Listing_Images_01.jpg?v=1768513185",
+   "photos": [
+    "prod-brio-dispensers-counter-520",
+    "prod-brio-dispensers-counter-520-2",
+    "prod-brio-dispensers-counter-520-3",
+    "prod-brio-dispensers-counter-520-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU520UVF2_Listing_Images_01.jpg?v=1768513185",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU520UVF2_Listing_Images_02.jpg?v=1768513185",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU520UVF2_Listing_Images_03.jpg?v=1768513185",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLCTPOU520UVF2_Listing_Images_04.jpg?v=1768513185"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1417,8 +1867,18 @@
    "brand": "Brio",
    "cat": "dispensers",
    "name": "Brio Moderna 720 series bottom-load water dispenser",
-   "photo": "prod-brio-dispensers-bottom-m720",
-   "photo_src": "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SCBLK_Listing_Images_01.jpg?v=1764895313",
+   "photos": [
+    "prod-brio-dispensers-bottom-m720",
+    "prod-brio-dispensers-bottom-m720-2",
+    "prod-brio-dispensers-bottom-m720-3",
+    "prod-brio-dispensers-bottom-m720-4"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SCBLK_Listing_Images_01.jpg?v=1764895313",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SC_Listing_Images_01.jpg?v=1764894584",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SCBLK_Listing_Images_02.jpg?v=1764895313",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/CLBL720SCBLK_Listing_Images_03.jpg?v=1764895313"
+   ],
    "how": "A self-contained unit that gives hot, cold or room-temperature water at the push of a button. Bottle models use 5-gallon bottles. Bottleless models filter water from a line.",
    "variants": [
     {
@@ -1432,6 +1892,548 @@
      "label": "Bottom Load Water Dispenser - 720 Moderna",
      "facts": {},
      "url": "https://briowater.com/products/brio-moderna-tri-temp-bottom-load-water-cooler-stainless-steel"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 0,
+   "id": "brio-aquus",
+   "brand": "Brio",
+   "cat": "ro",
+   "name": "Brio AQUUS tankless RO, with smart faucet",
+   "how": "Tap water passes through a carbon-based filter first, then through a fine membrane that holds back most dissolved solids. You choose between filtered and RO water with the two levers on the faucet, and the display shows the TDS reading and when the filters are due. There is no tank, so the unit makes water while the faucet is open.",
+   "photos": [
+    "brio-aquus",
+    "prod-brio-aquus-2",
+    "prod-brio-aquus-3",
+    "prod-brio-aquus-4"
+   ],
+   "photo_src": [
+    null,
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/TROE600COL_2000x2000_Frame_01.png?v=1749080863",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/TROE800COL_2000x2000_Frame_01.png?v=1749081068",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/TROE1000COL_2000x2000_Frame_01.png?v=1749081233"
+   ],
+   "photo_alt": "Brio AQUUS tankless reverse osmosis unit in dark grey with its two-lever smart faucet and small display",
+   "specs": [
+    [
+     "Daily production",
+     "600 / 800 / 1,000 / 1,200 GPD"
+    ],
+    [
+     "Pure-to-drain ratio",
+     "1.5:1 (600 GPD); 2:1 (800, 1,000 and 1,200 GPD)"
+    ],
+    [
+     "Filtration",
+     "4-in-2 filtration, as Brio names it: a PCB filter and an RO membrane filter"
+    ],
+    [
+     "Faucet",
+     "Smart faucet with two levers (filtered water and RO water), display with filter-life indicator and TDS meter"
+    ],
+    [
+     "Size (W × H × D)",
+     "5.2 × 16.6 × 18.2 in"
+    ],
+    [
+     "Power",
+     "100–125 V / 60 Hz; 80 W (600 GPD), 85 W (800 and 1,000 GPD), 135 W (1,200 GPD)"
+    ],
+    [
+     "Inlet water pressure",
+     "14–87 psi"
+    ],
+    [
+     "Source water",
+     "Municipal tap water, TDS under 500 ppm"
+    ]
+   ],
+   "variants": [
+    {
+     "model": "TROE600COL (600 GPD)",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "TROE800COL (800 GPD)",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "TROE1000COL (1,000 GPD)",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "TROE1200COL (1,200 GPD)",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 0,
+   "id": "brio-simpl",
+   "brand": "Brio",
+   "cat": "ro",
+   "name": "Brio SIMPL tankless RO",
+   "how": "The SIMPL is the compact model in the range. Water goes through a carbon filter and then a fine membrane, and the result comes out at a separate faucet that comes with the unit. The two cartridges sit at the front so they can be swapped without pulling the unit out.",
+   "photos": [
+    "brio-simpl",
+    "prod-brio-simpl-2",
+    "prod-brio-simpl-3"
+   ],
+   "photo_src": [
+    null,
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/TROM400STD_2000x2000_Frame_01.jpg?v=1743617738",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/TROM600STD_2000x2000_Frame_01.jpg?v=1738370917"
+   ],
+   "photo_alt": "White Brio SIMPL tankless reverse osmosis unit with two round filter dials and a brushed nickel faucet beside it",
+   "specs": [
+    [
+     "Daily production",
+     "400 / 600 / 800 GPD"
+    ],
+    [
+     "Pure-to-drain ratio",
+     "1:1 (400 GPD); 1.5:1 (600 GPD); 2:1 (800 GPD)"
+    ],
+    [
+     "Filtration",
+     "4-in-2 filtration, as Brio names it: a PAC filter and an RO membrane filter, quick-change from the front"
+    ],
+    [
+     "Size (W × H × D)",
+     "5.2 × 13.7 × 14.0 in"
+    ],
+    [
+     "Power",
+     "110–120 V / 60 Hz; 60 W (400 GPD), 85 W (600 and 800 GPD)"
+    ],
+    [
+     "Inlet water pressure",
+     "14–100 psi"
+    ],
+    [
+     "Source water",
+     "Municipal water, TDS under 750 ppm"
+    ],
+    [
+     "Noise",
+     "45 dBA or less"
+    ]
+   ],
+   "variants": [
+    {
+     "model": "TROM400STD (400 GPD)",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "TROM600STD (600 GPD)",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "TROM800STD (800 GPD)",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 0,
+   "id": "brio-g10u",
+   "brand": "Brio",
+   "cat": "ro",
+   "name": "Brio G10-U tankless RO, with smart faucet",
+   "how": "A tankless unit with two filter cartridges: a carbon-based filter, then a fine membrane. The faucet has a small display that shows the TDS reading of the RO water as it runs and lights up when a filter is due. Without a tank, it makes water on demand.",
+   "photos": [
+    "brio-g10u",
+    "prod-brio-g10u-2"
+   ],
+   "photo_src": [
+    null,
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ROSL500WHT_2000x2000_Frame_01.jpg?v=1683591076"
+   ],
+   "photo_alt": "Black Brio G10-U tankless reverse osmosis unit with two round filter dials and a faucet with a small display",
+   "specs": [
+    [
+     "Daily production",
+     "500 GPD"
+    ],
+    [
+     "Pure-to-drain ratio",
+     "2:1"
+    ],
+    [
+     "Filtration",
+     "4-in-2 filtration, as Brio names it: a PCB filter and an RO membrane filter"
+    ],
+    [
+     "Faucet",
+     "Smart faucet with a TDS display and filter-life indicators"
+    ],
+    [
+     "Size (W × H × D)",
+     "5.2 × 16.5 × 18.2 in"
+    ],
+    [
+     "Power",
+     "24 V / 50-60 Hz rating, 80 W"
+    ],
+    [
+     "Inlet water pressure",
+     "0.1–0.4 MPa (about 14.5–58 psi)"
+    ],
+    [
+     "Source water",
+     "Municipal tap water, TDS under 500 ppm"
+    ]
+   ],
+   "variants": [
+    {
+     "model": "ROSL500 (500 GPD, black)",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "ROSL500WHT (500 GPD, white)",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 0,
+   "id": "brio-g20u",
+   "brand": "Brio",
+   "cat": "ro",
+   "name": "Brio G20-U tankless RO, with smart faucet",
+   "how": "Same layout as the G10-U with a higher daily production rate. Water goes through a carbon-based filter and then a fine membrane, and the faucet display shows the TDS reading and filter status. It has no storage tank.",
+   "photos": [
+    "brio-g20u",
+    "prod-brio-g20u-2",
+    "prod-brio-g20u-3"
+   ],
+   "photo_src": [
+    null,
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ROSL700WHT_2000x2000_Frame_01.jpg?v=1683591519",
+    "https://cdn.shopify.com/s/files/1/0560/8144/9004/files/ROSL700_2000x2000_Frame_01.jpg?v=1683591663"
+   ],
+   "photo_alt": "Black Brio G20-U tankless reverse osmosis unit with two round filter dials and a faucet with a small display",
+   "specs": [
+    [
+     "Daily production",
+     "700 GPD"
+    ],
+    [
+     "Pure-to-drain ratio",
+     "2:1"
+    ],
+    [
+     "Filtration",
+     "4-in-2 filtration, as Brio names it: a PCB filter and an RO membrane filter"
+    ],
+    [
+     "Faucet",
+     "Smart faucet with a TDS display and filter-life indicators"
+    ],
+    [
+     "Size (W × H × D)",
+     "5.2 × 16.5 × 18.2 in"
+    ],
+    [
+     "Power",
+     "24 V / 50-60 Hz rating, 80 W"
+    ],
+    [
+     "Inlet water pressure",
+     "0.1–0.4 MPa (about 14.5–58 psi)"
+    ],
+    [
+     "Source water",
+     "Municipal tap water, TDS under 500 ppm"
+    ]
+   ],
+   "variants": [
+    {
+     "model": "ROSL700BLK (700 GPD, black)",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "ROSL700WHT (700 GPD, white)",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "ROSL700 (700 GPD, natural finish)",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 0,
+   "id": "brio-smart-faucet",
+   "brand": "Brio",
+   "cat": "faucets",
+   "name": "Brio dual-water smart faucet",
+   "how": "A two-lever faucet for the sink: one lever for filtered water, one for RO water. Its display shows the TDS reading of the water and when the filters are due. It is the same faucet type that comes with the AQUUS, G10-U and G20-U systems.",
+   "photos": [
+    "brio-smart-faucet"
+   ],
+   "photo_src": [
+    null
+   ],
+   "photo_alt": "Brio smart faucet with its power cord, mounting ring and clips laid out on a white background",
+   "specs": [
+    [
+     "Model",
+     "ACFS1996"
+    ],
+    [
+     "Dispenses",
+     "Filtered water and RO water"
+    ],
+    [
+     "Display",
+     "LED TDS reading and filter-life indicator"
+    ],
+    [
+     "Works with",
+     "TROE600COL, TROE800COL, TROE1000COL, TROE1200COL, ROSL500, ROSL500WHT, ROSL700, ROSL700BLK, ROSL700WHT"
+    ]
+   ],
+   "variants": [
+    {
+     "model": "ACFS1996",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 0,
+   "id": "brio-alkafuse",
+   "brand": "Brio",
+   "cat": "under-sink-filters",
+   "name": "Brio Alkafuse in-line mineral filter",
+   "how": "RO water has most of its minerals removed. This cartridge works in the water line of an under-sink RO system and adds a small amount of minerals back into the water. Ask us if it suits the system you are looking at.",
+   "photos": [
+    "brio-alkafuse"
+   ],
+   "photo_src": [
+    null
+   ],
+   "photo_alt": "Brio Alkafuse in-line alkaline mineral filter cartridge standing next to its purple and white box",
+   "specs": [
+    [
+     "Model",
+     "ALKC11S"
+    ],
+    [
+     "Minerals added (per manufacturer)",
+     "Magnesium, calcium and potassium"
+    ],
+    [
+     "Capacity (per manufacturer)",
+     "8,000 liters, up to 12 months"
+    ],
+    [
+     "Extra stage",
+     "Post-carbon stage, per Brio"
+    ],
+    [
+     "Size",
+     "2.5 in wide × 11 in long"
+    ],
+    [
+     "Fitting size",
+     "1/4 in"
+    ],
+    [
+     "Works with",
+     "Standard under-sink RO systems, per Brio"
+    ]
+   ],
+   "variants": [
+    {
+     "model": "ALKC11S",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 0,
+   "id": "brio-hot-dial",
+   "brand": "Brio",
+   "cat": "faucets",
+   "name": "Brio 3-stage instant hot water unit",
+   "how": "A small heater tank sits under the sink next to a three-cartridge filter set. The faucet has one handle for room-temperature water and a locking handle for hot water. A sensor shuts the heater off if the tank runs dry.",
+   "photos": [
+    "brio-hot"
+   ],
+   "photo_src": [
+    null
+   ],
+   "photo_alt": "Brio instant hot water unit with a black boiler tank, three filter cartridges and a chrome faucet",
+   "specs": [
+    [
+     "Hot water temperature",
+     "203 °F or 208 °F (selector switch)"
+    ],
+    [
+     "Output",
+     "Up to 55 cups per hour"
+    ],
+    [
+     "Tank",
+     "2.4 L stainless steel"
+    ],
+    [
+     "Filtration",
+     "3 stages: sediment, carbon block, post-carbon"
+    ],
+    [
+     "Power",
+     "1,500 W, 110–120 V / 60 Hz"
+    ],
+    [
+     "Water pressure",
+     "Manual: 30–43.5 psi optimal. Product page: 40–80 psi recommended"
+    ],
+    [
+     "Size, heater (W × H × D)",
+     "7.48 × 10.44 × 7.48 in"
+    ],
+    [
+     "Size, filter set (W × H × D)",
+     "16.9 × 15.4 × 5.5 in"
+    ]
+   ],
+   "variants": [
+    {
+     "model": "CLIH300BG",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIH300BN",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIH300CP",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIH300BLK",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIH300RB",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIH300RG",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "ord": 0,
+   "id": "brio-hot-digital",
+   "brand": "Brio",
+   "cat": "faucets",
+   "name": "Brio 3-stage digital instant hot water unit",
+   "how": "Same heater and filter set as the dial model, with a digital panel instead of a switch so you can pick the water temperature in small steps. The faucet gives room-temperature water on one handle and hot water on a locking handle.",
+   "photos": [
+    "brio-hot-digital"
+   ],
+   "photo_src": [
+    null
+   ],
+   "photo_alt": "Brio digital instant hot water unit with a black boiler tank showing a temperature display, three filter cartridges and a chrome faucet",
+   "specs": [
+    [
+     "Hot water temperature",
+     "14 settings, 113–208 °F (digital control)"
+    ],
+    [
+     "Output",
+     "Up to 55 cups per hour"
+    ],
+    [
+     "Tank",
+     "2.4 L stainless steel"
+    ],
+    [
+     "Filtration",
+     "3 stages: sediment, carbon block, post-carbon"
+    ],
+    [
+     "Power",
+     "1,500 W, 110–120 V / 60 Hz"
+    ],
+    [
+     "Water pressure",
+     "Manual: 30–43.5 psi optimal. Product page: 40–80 psi recommended"
+    ],
+    [
+     "Size, heater (W × H × D)",
+     "7.48 × 10.44 × 7.48 in"
+    ],
+    [
+     "Size, filter set (W × H × D)",
+     "16.9 × 15.4 × 5.5 in"
+    ]
+   ],
+   "variants": [
+    {
+     "model": "CLIHD300BG",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIHD300BN",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIHD300CP",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIHD300BLK",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIHD300RB",
+     "label": "",
+     "facts": {}
+    },
+    {
+     "model": "CLIHD300RG",
+     "label": "",
+     "facts": {}
     }
    ],
    "checked": "2026-12-21"

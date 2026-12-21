@@ -119,25 +119,36 @@ def build_drop():
         p = P.get(handle) or P.get(handle.replace('%E2%84%A2', '™'))
         if not p: print('MISSING', handle); continue
         vs = [{'model': v['sku'], 'label': '' if v['title'] == 'Default Title' else v['title'], 'facts': {}} for v in p['variants']]
-        img = p['images'][0]['src'] if p['images'] else None
         out.append({'id': id, 'brand': 'DROP', 'cat': cat, 'name': name, 'icon': icon, 'how': how, 'variants': vs, 'checked': CHECKED,
-                    'source_url': 'https://dropconnect.com/products/' + handle, 'source_label': 'dropconnect.com', 'photo': 'prod-drop-' + id.replace('drop-', ''), 'photo_src': img, 'note': DROP_NOTE})
+                    'source_url': 'https://dropconnect.com/products/' + handle, 'source_label': 'dropconnect.com', 'photos': ['prod-drop-' + id.replace('drop-', '')] + [f'prod-drop-{id.replace("drop-", "")}-{i}' for i in range(2, len(p['images'][:4]) + 1)], 'photo_src': [i['src'] for i in p['images'][:4]], 'note': DROP_NOTE})
     return out
 
-def photo(src, dst):
-    s = re.sub(r'^https://cdn\.shopify\.com/s/files/\d+/\d+/\d+/\d+/', 'https://dropconnect.com/cdn/shop/', src).split('?')[0] + '?width=1000'
-    im = Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(s, headers={'User-Agent': 'Mozilla/5.0'}), timeout=90).read())).convert('RGBA')
-    bg = Image.new('RGBA', im.size, (255, 255, 255, 255)); bg.alpha_composite(im); im = bg.convert('RGB')
-    n = max(im.size); sq = Image.new('RGB', (n, n), (255, 255, 255)); sq.paste(im, ((n - im.width) // 2, (n - im.height) // 2))
-    sq.resize((800, 800), Image.LANCZOS).save(dst, 'WEBP', quality=80, method=6)
+CSI_MAP = {'cabinet-softener': 'csi-cabinet', 'standard-two-tank-softener': 'csi-two-tank', 'the-terminatr': 'csi-terminatr', 'city-water-softener': 'csi-city', 'tc-city-water-softener': 'csi-city',
+ 'twin-softener-w-legacy-view': 'csi-twin', 'tannin-hardness': 'csi-tannin', 'nitrate-sulfate': 'csi-nitrate', 'the-optimizr': 'csi-optimizr', 'whole-house-filter': 'csi-wf', 'upflow-filter': 'csi-upflow',
+ 'premium-side-mount': 'csi-smd', 'fresh-tap': 'csi-ftp', 'monstr-flow': 'csi-mf40', 'arsenic-heavy-metals-filter': 'csi-wfa', 'ultrafilter': 'csi-uf', 'sidekick': 'csi-aeration', 'reactr': 'csi-reactr',
+ 'ultra-violet-systems': 'csi-uv', 'tfc-reverse-osmosis': 'csi-tfc', 'pfas-pou-point-of-use-removal-system': 'csi-pfas', 'bluq-pump-controller': 'csi-bluq'}
+
+def csi_photos():
+    """Official CSI product photos from csih2o.com (handle -> family id)."""
+    P = json.load(urllib.request.urlopen(urllib.request.Request('https://csih2o.com/products.json?limit=250', headers={'User-Agent': 'Mozilla/5.0'}), timeout=60))['products']
+    got = {}
+    for p in P:
+        h = re.sub(r'[^a-z0-9-]', '', p['handle'].replace('\u2122', ''))
+        key = next((v for k, v in CSI_MAP.items() if h == k or h.startswith(k)), None)
+        if key and p['images']: got.setdefault(key, []).append(p['images'][0]['src'])
+    for f in CSI:
+        L = got.get(f['id'], [])[:3]
+        f['photos'] = ['prod-csi-' + f['id'][4:]] + [f'prod-csi-{f["id"][4:]}-{i}' for i in range(2, len(L) + 1)] if L else []
+        f['photo_src'] = L
 
 if __name__ == '__main__':
+    csi_photos()
     json.dump({'checked': CHECKED, 'families': CSI}, open(os.path.join(HERE, 'catalog/csi.json'), 'w'), indent=1, ensure_ascii=False)
     D = build_drop()
     json.dump({'checked': CHECKED, 'families': D}, open(os.path.join(HERE, 'catalog/drop.json'), 'w'), indent=1, ensure_ascii=False)
-    print(len(CSI), 'CSI', len(D), 'DROP')
+    print(len(CSI), 'CSI', sum(1 for f in CSI if f['photos']), 'with photos;', len(D), 'DROP')
     if ROOT:
-        for f in D:
-            dst = os.path.join(ROOT, 'images/opt', f['photo'] + '-800.webp')
-            if f['photo_src'] and not os.path.exists(dst): photo(f['photo_src'], dst)
-            elif not f['photo_src']: print('no photo', f['id'])
+        from shop_images import save
+        for fam_, host in ((CSI, 'csih2o.com'), (D, 'dropconnect.com')):
+            for f in fam_:
+                for name, src in zip(f['photos'], f['photo_src']): save(src, host, name, ROOT)

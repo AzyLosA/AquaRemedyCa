@@ -18,8 +18,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-hub",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-hub",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/HubUpdated-Smaller_6bfd613b-3011-4e89-972c-ff2fa10631d4.png?v=1777318115",
+   "photos": [
+    "prod-drop-hub"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/HubUpdated-Smaller_6bfd613b-3011-4e89-972c-ff2fa10631d4.png?v=1777318115"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -39,8 +43,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-home-protection-valve",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-home-protection-valve",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/HPSWeb.png?v=1777465348",
+   "photos": [
+    "prod-drop-home-protection-valve"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/HPSWeb.png?v=1777465348"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -65,8 +73,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-leak-detectors",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-leak-detectors",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/LeakDetectorWEB.png?v=1777386362",
+   "photos": [
+    "prod-drop-leak-detectors"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/LeakDetectorWEB.png?v=1777386362"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -86,8 +98,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-alert",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-alert",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SumpAlertWEB.png?v=1777387212",
+   "photos": [
+    "prod-drop-alert"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SumpAlertWEB.png?v=1777387212"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -107,8 +123,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-remote",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-remote",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/RemoveWEB.png?v=1777395612",
+   "photos": [
+    "prod-drop-remote"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/RemoveWEB.png?v=1777395612"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -128,8 +148,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-relay-box",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-relay-box",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/DROPRelayBox_42f40d42-d89f-43d8-9ed3-f895aec0b796.png?v=1779824667",
+   "photos": [
+    "prod-drop-relay-box"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/DROPRelayBox_42f40d42-d89f-43d8-9ed3-f895aec0b796.png?v=1779824667"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -164,8 +188,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-pump-controller",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-pump-controller",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/PumpControllerWEB.png?v=1777380916",
+   "photos": [
+    "prod-drop-pump-controller"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/PumpControllerWEB.png?v=1777380916"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -195,8 +223,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-smart-water-softeners",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-smart-water-softeners",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SoftenerWEB.png?v=1777054365",
+   "photos": [
+    "prod-drop-smart-water-softeners"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SoftenerWEB.png?v=1777054365"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -221,8 +253,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-city-smart-water-softener",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-city-smart-water-softener",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SoftenerWEB.png?v=1777054365",
+   "photos": [
+    "prod-drop-city-smart-water-softener"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SoftenerWEB.png?v=1777054365"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -247,8 +283,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-whole-house-backwashing-filter",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-whole-house-backwashing-filter",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/WaterFilterWEB.png?v=1777376131",
+   "photos": [
+    "prod-drop-whole-house-backwashing-filter"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/WaterFilterWEB.png?v=1777376131"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -273,8 +313,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-whole-house-cartridge-filter",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-whole-house-cartridge-filter",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/CartridgeWEB.png?v=1777317066",
+   "photos": [
+    "prod-drop-whole-house-cartridge-filter"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/CartridgeWEB.png?v=1777317066"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -294,8 +338,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/pioneer%E2%84%A2-drop-cartridge-filter",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-pioneer-cartridge-filter",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/CartridgeWEB.png?v=1777317066",
+   "photos": [
+    "prod-drop-pioneer-cartridge-filter"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/CartridgeWEB.png?v=1777317066"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   },
   {
@@ -330,8 +378,12 @@
    "checked": "2026-12-21",
    "source_url": "https://dropconnect.com/products/drop-single-tank-aeration-filter",
    "source_label": "dropconnect.com",
-   "photo": "prod-drop-single-tank-aeration-filter",
-   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/AerationFilterWEB.png?v=1777377137",
+   "photos": [
+    "prod-drop-single-tank-aeration-filter"
+   ],
+   "photo_src": [
+    "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/AerationFilterWEB.png?v=1777377137"
+   ],
    "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
   }
  ]

@@ -16,7 +16,7 @@ FAQ = [
     ("Is AquaRemedy an authorized Brio dealer?",
      "Yes. AquaRemedy is an authorized Brio dealer. We help you choose among Brio systems after a look at your water. Ask us which system fits your water."),
     ("Where do the specifications on this page come from?",
-     "From the manufacturer, Brio: its product pages on briowater.com and its PDF manuals. Each card links to its source and shows the date we checked. Check briowater.com for current data."),
+     "From the manufacturer, Brio, and its product catalog and manuals. Ask us to confirm the model that fits your water."),
     ("How do I know which system fits my water?",
      "Start with a water test. We measure your water at home and help you choose from the numbers, whether that is one of these Brio systems or another option."),
 ]
@@ -29,11 +29,7 @@ def brio_page(HEADER, FOOTER, esc, BOOK, SITE):
     url = f"{SITE}/equipment/brio-drinking-water"
 
     def src_line(c):
-        links = f'<a href="{esc(c["source_url"])}" rel="noopener">product page</a>'
-        if c.get('spec_sheet_url'):
-            links += f', <a href="{esc(c["spec_sheet_url"])}" rel="noopener">spec sheet (PDF)</a>'
-        return (f'<p class="src">Specifications from the manufacturer, Brio. Source: {links}. '
-                f'Check briowater.com for current data. Date checked: {checked}.</p>')
+        return f'<p class="src">Specifications from the Brio catalog. Specifications and performance figures are the manufacturer\'s.</p>'
 
     def card(c, first=False):
         rows = ''.join(f'<tr><th scope="row">{esc(k)}</th><td>{esc(v)}</td></tr>' for k, v in c['specs'])
@@ -58,15 +54,13 @@ def brio_page(HEADER, FOOTER, esc, BOOK, SITE):
     F = C['filters']
     nav.append((F['id'], F['h2']))
     frows = ''.join(
-        f'<tr><th scope="row">{esc(r["series"])}</th><td data-l="Cartridge models">{esc(r["cartridges"])}</td><td data-l="Interval per manufacturer">{esc(r["interval"])}</td>'
-        f'<td data-l="Source"><a href="{esc(r["source_url"])}" rel="noopener">Source<span class="sr"> for {esc(r["series"])}</span></a></td></tr>'
+        f'<tr><th scope="row">{esc(r["series"])}</th><td data-l="Cartridge models">{esc(r["cartridges"])}</td><td data-l="Interval per manufacturer">{esc(r["interval"])}</td></tr>'
         for r in F['rows'])
     secs += (f'<section aria-labelledby="h-{F["id"]}"><h2 id="h-{F["id"]}">{esc(F["h2"])}</h2><p class="sintro">{esc(F["intro"])}</p>'
              f'<div class="tw"><table class="spec flt"><caption>Replacement cartridges by series</caption>'
-             f'<thead><tr><th scope="col">Series</th><th scope="col">Cartridge models</th><th scope="col">Interval per manufacturer</th><th scope="col">Source</th></tr></thead>'
+             f'<thead><tr><th scope="col">Series</th><th scope="col">Cartridge models</th><th scope="col">Interval per manufacturer</th></tr></thead>'
              f'<tbody>{frows}</tbody></table></div>'
-             f'<p class="src">Specifications from the manufacturer, Brio. Source: the product page linked on each line. '
-             f'Check briowater.com for current data. Date checked: {checked}.</p></section>')
+             f'<p class="src">Specifications from the Brio catalog.</p></section>')
 
     jump = ''.join(f'<li><a href="#h-{i}">{esc(t)}</a></li>' for i, t in nav)
     cards_all = [c for s in C['sections'] for c in s['cards']]

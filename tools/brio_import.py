@@ -118,9 +118,17 @@ def build():
         for p in ps:
             f = facts(p)
             vs.append({'model': sku(p), 'label': clean_label(title(p), key), 'facts': f, 'url': f'{H}/products/{p["handle"]}'})
-        img = next((p['images'][0]['src'] for p in ps if p.get('images')), None)
+        imgs = []
+        for p in ps:
+            if p.get('images'): imgs.append(p['images'][0]['src'])
+        if ps and ps[0].get('images'): imgs += [i['src'] for i in ps[0]['images'][1:5]]
+        seen, uniq = set(), []
+        for u in imgs:
+            k = u.split('?')[0].rsplit('/', 1)[-1]
+            if k not in seen: seen.add(k); uniq.append(u)
+        imgs = uniq[:4]
         fid = re.sub(r'[^a-z0-9]+', '-', (cat + '-' + key).lower()).strip('-')
-        out.append({'ord': {'wh1': 1, 'wh2': 2, 'wh3': 3}.get(key, 9), 'id': fid, 'brand': 'Brio', 'cat': cat, 'name': name, 'photo': 'prod-brio-' + fid, 'photo_src': img,
+        out.append({'ord': {'wh1': 1, 'wh2': 2, 'wh3': 3}.get(key, 9), 'id': fid, 'brand': 'Brio', 'cat': cat, 'name': name, 'photos': ['prod-brio-' + fid] + [f'prod-brio-{fid}-{i}' for i in range(2, len(imgs) + 1)], 'photo_src': imgs,
                     'how': HOW[cat], 'variants': vs, 'checked': CHECKED})
     # replacement filters: compact table
     flt = []
@@ -128,6 +136,25 @@ def build():
         if p['product_type'] == 'Filters':
             flt.append({'model': sku(p), 'label': re.sub(r'quick connect', 'quick-fit', title(p), flags=re.I), 'url': f'{H}/products/{p["handle"]}'})
     flt.sort(key=lambda r: r['label'])
+    # the 8 detailed cards (formerly only on /equipment/brio-drinking-water) become normal products
+    byh = {p['handle']: p for p in A}
+    link = {'aquus': 'ro', 'simpl': 'ro', 'g10u': 'ro', 'g20u': 'ro', 'alkafuse': 'under-sink-filters', 'smart-faucet': 'faucets', 'hot-dial': 'faucets', 'hot-digital': 'faucets'}
+    for s_ in ex['sections']:
+        for c in s_['cards']:
+            imgs = []
+            for u in (c.get('model_pages') or []) + [c['source_url']]:
+                p = byh.get(u.rsplit('/', 1)[-1])
+                if p and p.get('images'): imgs.append(p['images'][0]['src'])
+            if c.get('photo_src'): imgs.insert(0, c['photo_src'])
+            seen, uniq = set(), []
+            for u in imgs:
+                k = u.split('?')[0].rsplit('/', 1)[-1]
+                if k not in seen: seen.add(k); uniq.append(u)
+            imgs = uniq[1:4]  # first photo is the existing one (c['photo'])
+            out.append({'ord': 0, 'id': 'brio-' + c['id'], 'brand': 'Brio', 'cat': link[c['id']], 'name': c['name'], 'how': c['how'],
+                        'photos': [c['photo']] + [f'prod-brio-{c["id"]}-{i}' for i in range(2, 2 + len(imgs))], 'photo_src': [None] + imgs,
+                        'photo_alt': c['photo_alt'], 'specs': c['specs'],
+                        'variants': [{'model': m.strip(), 'label': '', 'facts': {}} for m in c['variants'].split('·')], 'checked': CHECKED})
     return out, flt
 
 if __name__ == '__main__':
@@ -136,12 +163,11 @@ if __name__ == '__main__':
     print(len(out), 'families', sum(len(f['variants']) for f in out), 'variants', len(flt), 'filters')
     for f in out: print(f['cat'], '|', f['name'], '|', len(f['variants']))
     if ROOT:
+        from shop_images import save
         for f in out:
-            if not f['photo_src']: print('NO PHOTO', f['id']); continue
-            dst = os.path.join(ROOT, 'images/opt', f['photo'] + '-800.webp')
-            if os.path.exists(dst): continue
-            im = Image.open(io.BytesIO(get(re.sub(r'^https://cdn\.shopify\.com/s/files/\d+/\d+/\d+/\d+/','https://briowater.com/cdn/shop/',f['photo_src']).split('?')[0] + '?width=1000'))).convert('RGBA')
-            bg = Image.new('RGBA', im.size, (255, 255, 255, 255)); bg.alpha_composite(im); im = bg.convert('RGB')
-            s = max(im.size); sq = Image.new('RGB', (s, s), (255, 255, 255)); sq.paste(im, ((s - im.width) // 2, (s - im.height) // 2))
-            sq.resize((800, 800), Image.LANCZOS).save(dst, 'WEBP', quality=80, method=6)
+            for name, src in zip(f['photos'], f['photo_src']):
+                if src is None:
+                    if not os.path.exists(os.path.join(ROOT, 'images/opt', name + '-1600.webp')): print('  needs 1600:', name)
+                    continue
+                save(src, 'briowater.com', name, ROOT)
         print('photos done')
