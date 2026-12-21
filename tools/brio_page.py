@@ -105,7 +105,6 @@ def brio_page(HEADER, FOOTER, esc, BOOK, SITE):
   <p class="crumbs"><a href="/">Home</a> / <a href="/equipment/">Equipment</a> / Brio drinking water</p>
   <h1>Brio drinking water equipment</h1>
   <p class="lead">We are an authorized Brio dealer. Below is the Brio under-sink lineup with the manufacturer's published specifications. We help you choose: ask us which system fits your water.</p>
-  <p style="margin-top:28px"><a class="btn btn-primary" href="{BOOK}">Book a water test</a></p>
   <nav aria-label="On this page"><ul class="jump">{jump}</ul></nav>
   {secs}
   <h2>Questions</h2>

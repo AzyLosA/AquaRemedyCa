@@ -107,7 +107,6 @@ def page(p):
   <p class="crumbs"><a href="/">Home</a> / {'<a href="/guides/">Guides</a> / ' if d=='guides' else ''}{esc(p.get("crumb",p["h1"]))}</p>
   <h1>{esc(p['h1'])}</h1>
   <p class="lead">{esc(p['lead'])}</p>
-  <p style="margin-top:28px"><a class="btn btn-primary" href="{BOOK}">Book a water test</a></p>
   <img src="/images/opt/{hero_f}-1600.webp" srcset="/images/opt/{hero_f}-800.webp 800w, /images/opt/{hero_f}-1600.webp 1600w" sizes="(max-width:800px) 100vw, 760px" alt="{esc(hero_alt)}"{tall(hero_f)} fetchpriority="high">
   {''.join(body)}
   <h2>Questions</h2>
