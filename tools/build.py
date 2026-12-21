@@ -19,15 +19,16 @@ HEADER = f'''<a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <a class="brand" href="/">AquaRemedy</a>
     <nav class="nav" aria-label="Main">
-      <a href="/equipment/">Equipment</a><a href="/equipment/softener">Softeners</a>
+      <a href="/equipment/softener">Softeners</a>
       <a href="/equipment/whole-house">Whole house</a>
       <a href="/equipment/ro">Drinking water</a>
       <a href="/equipment/smart">Leak protection</a>
+      <a href="/equipment/">Equipment</a>
       <a href="/guides/">Guides</a>
     </nav>
     <a class="tel" href="tel:+18186582558">(818) 658-2558</a>
     <a class="btn btn-primary btn-sm" href="{BOOK}">Book a water test</a>
-    <details class="menu"><summary aria-label="Open menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Mobile"><a href="/equipment/">Equipment</a><a href="/equipment/softener">Softeners</a><a href="/equipment/whole-house">Whole house</a><a href="/equipment/ro">Drinking water</a><a href="/equipment/smart">Leak protection</a><a href="/guides/">Guides</a><a href="tel:+18186582558">Call (818) 658-2558</a></nav></details>
+    <details class="menu"><summary aria-label="Open menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Mobile"><a href="/equipment/softener">Softeners</a><a href="/equipment/whole-house">Whole house</a><a href="/equipment/ro">Drinking water</a><a href="/equipment/smart">Leak protection</a><a href="/equipment/">Equipment</a><a href="/guides/">Guides</a><a href="tel:+18186582558">Call (818) 658-2558</a></nav></details>
   </div>
 </header>'''
 

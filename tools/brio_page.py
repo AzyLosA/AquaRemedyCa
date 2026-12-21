@@ -81,7 +81,7 @@ def brio_page(HEADER, FOOTER, esc, BOOK, SITE):
                    for i, c in enumerate(cards_all)]}}
     crumbs_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Drinking water systems", "item": SITE + "/equipment/ro"},
+        {"@type": "ListItem", "position": 2, "name": "Equipment", "item": SITE + "/equipment/"},
         {"@type": "ListItem", "position": 3, "name": "Brio drinking water equipment", "item": url}]}
     faq_html = ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in FAQ)
 
@@ -108,7 +108,7 @@ def brio_page(HEADER, FOOTER, esc, BOOK, SITE):
 {HEADER}
 <main id="main">
 <div class="catalog">
-  <p class="crumbs"><a href="/">Home</a> / <a href="/equipment/ro">Drinking water systems</a> / Brio equipment</p>
+  <p class="crumbs"><a href="/">Home</a> / <a href="/equipment/">Equipment</a> / Brio drinking water</p>
   <h1>Brio drinking water equipment</h1>
   <p class="lead">We are an authorized Brio dealer. Below is the Brio under-sink lineup with the manufacturer's published specifications. We help you choose: ask us which system fits your water.</p>
   <p style="margin-top:28px"><a class="btn btn-primary" href="{BOOK}">Book a water test</a></p>
