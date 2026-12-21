@@ -222,6 +222,6 @@ footer .fine a{display:inline}
 .reviews::-webkit-scrollbar{display:none}
 .reviews .rcard{flex:0 0 calc((100% - 48px)/3);scroll-snap-align:start}
 .reviews .rcard[hidden]{display:none}
-.rall{margin:20px 0 0;font-size:15px;color:var(--slate);display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap}.rall p{margin:0}
+.rall{margin:20px 0 0;font-size:15px;color:var(--slate)}
 @media (max-width:900px){.reviews .rcard{flex-basis:calc((100% - 24px)/2)}}
 @media (max-width:640px){.reviews .rcard{flex-basis:88%}}
