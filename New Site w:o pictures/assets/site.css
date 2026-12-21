@@ -225,3 +225,4 @@ footer .fine a{display:inline}
 .rall{margin:20px 0 0;font-size:15px;color:var(--slate)}
 @media (max-width:900px){.reviews .rcard{flex-basis:calc((100% - 24px)/2)}}
 @media (max-width:640px){.reviews .rcard{flex-basis:88%}}
+
