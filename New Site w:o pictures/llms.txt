@@ -4,6 +4,7 @@
 
 ## Pages
 - [Home](https://aquaremedyca.com/): services, how a job goes, Los Angeles water facts, FAQ, booking
+- [All equipment](https://aquaremedyca.com/equipment/): overview of softeners, whole house filtration, drinking water (RO) and smart leak protection
 - [Water softeners](https://aquaremedyca.com/equipment/softener)
 - [Whole house filtration](https://aquaremedyca.com/equipment/whole-house)
 - [Drinking water / reverse osmosis](https://aquaremedyca.com/equipment/ro)

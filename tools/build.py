@@ -19,15 +19,15 @@ HEADER = f'''<a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <a class="brand" href="/">AquaRemedy</a>
     <nav class="nav" aria-label="Main">
-      <a href="/equipment/softener">Softeners</a>
-      <a href="/equipment/whole-house">Whole house filters</a>
+      <a href="/equipment/">Equipment</a><a href="/equipment/softener">Softeners</a>
+      <a href="/equipment/whole-house">Whole house</a>
       <a href="/equipment/ro">Drinking water</a>
       <a href="/equipment/smart">Leak protection</a>
       <a href="/guides/">Guides</a>
     </nav>
     <a class="tel" href="tel:+18186582558">(818) 658-2558</a>
     <a class="btn btn-primary btn-sm" href="{BOOK}">Book a water test</a>
-    <details class="menu"><summary aria-label="Open menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Mobile"><a href="/equipment/softener">Softeners</a><a href="/equipment/whole-house">Whole house filters</a><a href="/equipment/ro">Drinking water</a><a href="/equipment/smart">Leak protection</a><a href="/guides/">Guides</a><a href="tel:+18186582558">Call (818) 658-2558</a></nav></details>
+    <details class="menu"><summary aria-label="Open menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Mobile"><a href="/equipment/">Equipment</a><a href="/equipment/softener">Softeners</a><a href="/equipment/whole-house">Whole house</a><a href="/equipment/ro">Drinking water</a><a href="/equipment/smart">Leak protection</a><a href="/guides/">Guides</a><a href="tel:+18186582558">Call (818) 658-2558</a></nav></details>
   </div>
 </header>'''
 
@@ -40,6 +40,7 @@ FOOTER = f'''<footer>
       </div>
       <div>
         <h4>Systems</h4>
+        <a href="/equipment/">All equipment</a>
         <a href="/equipment/softener">Water softeners</a>
         <a href="/equipment/whole-house">Whole house filtration</a>
         <a href="/equipment/ro">Drinking water (RO)</a>
@@ -158,3 +159,6 @@ from brio_page import brio_page
 os.makedirs(os.path.join(ROOT,'equipment'),exist_ok=True)
 open(os.path.join(ROOT,'equipment','brio-drinking-water.html'),'w').write(brio_page(HEADER, FOOTER, esc, BOOK, SITE))
 print('wrote brio-drinking-water')
+from equipment_hub import hub_page
+open(os.path.join(ROOT,'equipment','index.html'),'w').write(hub_page(HEADER, FOOTER, esc, BOOK, SITE))
+print('wrote equipment hub')
