@@ -446,7 +446,7 @@
       {
         "series": "AQUUS",
         "cartridges": "PCB: RPFTROE600COLPC (600 GPD), RPFTROE800COLPC (800), RPFTROE1000COLP (1,000), RPFTROE1200COLP (1,200). RO membrane: RPFTROE600COLRO, RPFTROE800COLRO, RPFTROE1000COLR, RPFTROE1200COLR",
-        "interval": "PCB: every 6–12 months or 3,600 liters. RO: every 12–24 months or 7,200 liters",
+        "interval": "RO: every 12–24 months or 7,200 liters",
         "source_url": "https://briowater.com/products/brio-aquus-tankless-ro-undersink-filtration-system-1200-gpd"
       },
       {
@@ -458,13 +458,13 @@
       {
         "series": "G10-U",
         "cartridges": "PCB: RPFROSL500PCB. RO membrane: RPFROSL500RO",
-        "interval": "PCB: every 6–12 months or 3,600 liters. RO: every 12–24 months or 7,200 liters",
+        "interval": "RO: every 12–24 months or 7,200 liters",
         "source_url": "https://briowater.com/products/brio-g10-u-ro-undersink-filtration-system-color-black"
       },
       {
         "series": "G20-U",
-        "cartridges": "PCB: RPFROSL700PCB. RO membrane: RPFROSL700RO",
-        "interval": "PCB: every 6–12 months or 3,600 liters. RO: every 12–24 months or 7,200 liters",
+        "cartridges": "RO membrane: RPFROSL700RO",
+        "interval": "RO: every 12–24 months or 7,200 liters",
         "source_url": "https://briowater.com/products/brio-g20-u-ro-undersink-filtration-system-color-black"
       },
       {

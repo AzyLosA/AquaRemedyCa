@@ -155,8 +155,17 @@ def build():
                         'photos': [c['photo']] + [f'prod-brio-{c["id"]}-{i}' for i in range(2, 2 + len(imgs))], 'photo_src': [None] + imgs,
                         'photo_alt': c['photo_alt'], 'specs': c['specs'], 'source_url': c['source_url'], **({'spec_sheet_url': c['spec_sheet_url']} if c.get('spec_sheet_url') else {}),
                         'variants': [{'model': m.strip(), 'label': '', 'facts': {}} for m in c['variants'].split('·')], 'checked': CHECKED})
+    out, flt = drop_soldout(out, flt)
     link_related(out)
     return out, flt
+
+# Out of stock on briowater.com, removed from the site (Azy 12/21/2026)
+SOLD_OUT = {'CLBL530SCW', 'CLBL320WSCP', 'CLBL720SCIC', 'CLBL320SCIC', 'ACFC307MC', 'RPFROSL700PCB', 'RFCT25105PP', 'FLRM1156', 'FLRM2825',
+            'FSWH120PP', 'FSWH120CTO', 'FSWH120PHO', 'FSWH300STD', 'FSWH310STD'}
+
+def drop_soldout(out, flt):
+    for f in out: f['variants'] = [v for v in f['variants'] if v['model'].strip() not in SOLD_OUT]
+    return [f for f in out if f['variants']], [r for r in flt if r['model'] not in SOLD_OUT]
 
 def link_related(out):
     """Related products: faucet -> RO / under-sink system -> replacement filters; cooler bases <-> dispensers they fit (by model code)."""
