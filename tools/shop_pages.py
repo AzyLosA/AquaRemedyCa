@@ -16,6 +16,7 @@ CATS = [
  ('faucets', 'Faucets and instant hot water', 'Faucets for filtered water, smart faucets and instant hot water units.'),
  ('dispensers', 'Water dispensers and coolers', 'Hot, cold and room-temperature water for homes and offices: bottle and bottleless, floor and countertop.'),
  ('ice-machines', 'Ice machines and ice dispensers', 'Commercial ice machines with storage bins, a countertop nugget ice maker and water dispensers with ice.'),
+ ('pumps', 'Pumps and pressure', 'Constant-pressure pumps and water storage that keep pressure steady at every tap.'),
  ('leak-protection', 'Leak protection and smart controls', 'Leak sensors, shutoff valves, hubs and pump controllers that watch the water system and alert you.'),
 ]
 CATNOTE = {
@@ -25,7 +26,10 @@ CATNOTE = {
 CATD = {c[0]: c for c in CATS}
 BRANDS = [('Brio', 'brio', 'Authorized dealer. Drinking water, whole house, dispensers and ice.', 'Brio'),
           ('Chandler Systems', 'chandler-systems', 'CSI softeners, filters, UV and well water systems.', 'Chandler Systems (CSI)'),
-          ('DROP', 'drop', 'Smart water softeners, filters and leak protection.', 'DROP')]
+          ('DROP', 'drop', 'Smart water softeners, filters and leak protection.', 'DROP'),
+          ('DAB', 'dab', 'Constant-pressure pumps and storage tanks.', 'DAB'),
+          ('StreamLabs', 'streamlabs', 'Whole-home water monitoring and point-of-leak sensors.', 'StreamLabs'),
+          ('FLO by Moen', 'flo-by-moen', 'Smart water monitor, shut-off and leak detectors.', 'FLO by Moen')]
 BSLUG = {b[0]: b[1] for b in BRANDS}; BCAT = {b[0]: b[3] for b in BRANDS}; BORD = {b[0]: i for i, b in enumerate(BRANDS)}
 LABELS = {'flow': 'Flow', 'life': 'Filter life', 'noise': 'Noise', 'ice': 'Ice per day', 'bin': 'Storage', 'size': 'Size', 'lamp': 'Lamp life', 'ports': 'Ports', 'filters': 'Cartridges'}
 BASE_CSS = open(os.path.join(HERE, 'shop.css')).read()
@@ -35,7 +39,7 @@ def mdy(d):
 
 def load(root):
     fams = []
-    for b in ('brio', 'csi', 'drop'):
+    for b in ('brio', 'csi', 'drop', 'more'):
         d = json.load(open(os.path.join(HERE, 'catalog', b + '.json')))
         for f in d['families']:
             f['photos'] = [p for p in f.get('photos', []) if os.path.exists(os.path.join(root, 'images/opt', p + '-800.webp')) and os.path.exists(os.path.join(root, 'images/opt', p + '-1600.webp'))]
@@ -76,6 +80,13 @@ lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
 [].forEach.call(lb.querySelectorAll('.lnav'),function(b){b.hidden=th.length<2;b.addEventListener('click',function(){show(cur+parseInt(b.getAttribute('data-d'),10));big()})});
 document.addEventListener('keydown',function(e){if(!lb.open||th.length<2)return;if(e.key==='ArrowRight'){show(cur+1);big()}if(e.key==='ArrowLeft'){show(cur-1);big()}});})();"""
 
+CLOSING = '''<section class="closing tint">
+  <div class="wrap">
+    <div><h2>Start with a water test.</h2><p class="lead">We measure your water at home and help you choose what the numbers call for.</p></div>
+    <div class="ctas"><a class="btn btn-primary" href="__BOOK__">Book a water test</a><a class="btn btn-quiet" href="tel:+18186582558">Call (818) 658-2558</a></div>
+  </div>
+</section>'''
+
 def shell(HEADER, FOOTER, esc, BOOK, *, title, desc, url, crumbs, h1, lead, body, sidebar, ld, og_img=None, bare=False):
     crumb_html = ' / '.join(f'<a href="{u}">{esc(t)}</a>' if u else esc(t) for t, u in crumbs)
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -111,12 +122,7 @@ def shell(HEADER, FOOTER, esc, BOOK, *, title, desc, url, crumbs, h1, lead, body
     </div>
   </div>
 </div>
-<section class="closing tint">
-  <div class="wrap">
-    <div><h2>Start with a water test.</h2><p class="lead">We measure your water at home and help you choose what the numbers call for.</p></div>
-    <div class="ctas"><a class="btn btn-primary" href="{BOOK}">Book a water test</a><a class="btn btn-quiet" href="tel:+18186582558">Call (818) 658-2558</a></div>
-  </div>
-</section>
+{'' if bare else CLOSING.replace('__BOOK__', BOOK)}
 </main>
 {FOOTER}
 <script>{JS}</script>
@@ -179,7 +185,6 @@ def product_page(f, fams, esc, HEADER, FOOTER, BOOK):
     facts = f'<ul class="pfacts">{facts}</ul>' if facts else ''
     body = (f'<div class="pdp"><div class="pdp-g">{gal}</div><div class="pdp-i"><span class="pbrand">{esc(f["brand"])}</span><h1>{esc(f["name"])}</h1>'
             f'<p class="how">{esc(f["how"])}</p>{facts}'
-            f'<p class="pcta"><a class="btn btn-primary" href="{BOOK}">Book a water test</a> <a class="btn btn-quiet" href="tel:+18186582558">Call (818) 658-2558</a></p>'
             f'<p class="src">Ask us which model fits your water: we choose from a test of your water. Specifications and performance figures are the manufacturer\'s.</p></div></div>'
             f'{models}{specs}{note}'
             f'<p class="fromcat">From the {esc(BCAT[f["brand"]])} catalog. <a href="/equipment/catalog/brand-{BSLUG[f["brand"]]}">All {esc(f["brand"])} products &rarr;</a></p>{rel}{lb}')
