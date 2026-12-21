@@ -57,6 +57,7 @@ SOURCES = {
  'p-wholehouse-garage-front': ('Install 12-10-2026/IMG_2855.JPG', (0.04,0.10,0.985,0.86), {}),
  'p-softener-stone-carbon': ('Install 12-08-2026/IMG_2806.JPG', (0.15,0.04,0.90,0.975), dict(clahe=2.4,gam=0.8,hl=0.45)),
  'p-softener-stone-side': ('Install 12-08-2026/IMG_2805.JPG', (0.245,0.13,0.80,0.88), dict(clahe=2.0,gam=0.82,hl=0.3)),
+ # p-softener-copper-wall: Azy's phone original (Rapaport install 10-02-2026), crop (0.02,0.13,0.93,0.86), floor evened (wet/dry patches) 12/20/2026
  'p-ro-aquasure-mat': ('Install 12-18-2026/IMG_3037.JPG', (0.05,0.05,0.95,0.985), {}),
 }
 # Pipeline: img=load(f); img,_,_=straighten(img, keystone=False); img=tone(crop(img,box),**tone_kw); save long side 800 and 1600 as webp q82
