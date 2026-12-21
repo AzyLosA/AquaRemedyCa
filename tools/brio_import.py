@@ -155,8 +155,6 @@ def build():
                         'photos': [c['photo']] + [f'prod-brio-{c["id"]}-{i}' for i in range(2, 2 + len(imgs))], 'photo_src': [None] + imgs,
                         'photo_alt': c['photo_alt'], 'specs': c['specs'], 'source_url': c['source_url'], **({'spec_sheet_url': c['spec_sheet_url']} if c.get('spec_sheet_url') else {}),
                         'variants': [{'model': m.strip(), 'label': '', 'facts': {}} for m in c['variants'].split('·')], 'checked': CHECKED})
-    from brio_extra import build_extra
-    out += build_extra(A, CHECKED)
     link_related(out)
     return out, flt
 
@@ -174,19 +172,10 @@ def link_related(out):
             if see: f['see'] = [x for x in see if x != i and x in by]
             if links: f['see_links'] = links
     put(faucets, ro + us[:2], [FILT])
-    put(ro, faucets + ['ro-filter-housing-wrench'], [FILT])
+    put(ro, faucets, [FILT])
     put(us, faucets, [FILT])
     put(['brio-hot-dial'], ['brio-hot-digital'], [FILT]); put(['brio-hot-digital'], ['brio-hot-dial'], [FILT])
     put([f['id'] for f in out if f['cat'] == 'whole-house'], None, [FILT])
-    base = by.get('accessories-cooler-bases')
-    if base:
-        fits = {}
-        for v in base['variants']:
-            for m in (v['facts'].get('fits') or '').split(','):
-                if m.strip(): fits[m.strip()] = 1
-        for f in out:
-            if f['cat'] in ('dispensers', 'ice-machines') and any(v['model'] in fits for v in f['variants']):
-                f.setdefault('see', []).append('accessories-cooler-bases')
 
 if __name__ == '__main__':
     out, flt = build()

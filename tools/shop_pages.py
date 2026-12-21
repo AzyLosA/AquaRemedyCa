@@ -17,7 +17,6 @@ CATS = [
  ('faucets', 'Faucets and instant hot water', 'Faucets for filtered water, smart faucets and instant hot water units.'),
  ('dispensers', 'Water dispensers and coolers', 'Hot, cold and room-temperature water for homes and offices: bottle and bottleless, floor and countertop.'),
  ('ice-machines', 'Ice machines and ice dispensers', 'Commercial ice machines with storage bins, a countertop nugget ice maker and water dispensers with ice.'),
- ('accessories', 'Bottles, stands and accessories', 'Cooler bases, bottle stands, crocks, bottles, caps, pumps and other add-ons for bottle-fed water dispensers.'),
  ('pumps', 'Pumps and pressure', 'Constant-pressure pumps and water storage that keep pressure steady at every tap.'),
  ('leak-protection', 'Leak protection and smart controls', 'Leak sensors, shutoff valves, hubs and pump controllers that watch the water system and alert you.'),
 ]
