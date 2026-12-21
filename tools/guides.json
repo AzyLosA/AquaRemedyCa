@@ -271,6 +271,10 @@
    [
     "guides/encino-water",
     "Encino water"
+   ],
+   [
+    "guides/studio-city-water",
+    "Studio City water"
    ]
   ],
   "sources": [
@@ -460,6 +464,10 @@
    [
     "guides/encino-water",
     "Encino water"
+   ],
+   [
+    "guides/studio-city-water",
+    "Studio City water"
    ]
   ],
   "sources": [
@@ -647,6 +655,10 @@
    [
     "guides/encino-water",
     "Encino water"
+   ],
+   [
+    "guides/studio-city-water",
+    "Studio City water"
    ]
   ],
   "sources": [
@@ -840,6 +852,10 @@
    [
     "guides/service-area",
     "Where we work"
+   ],
+   [
+    "guides/studio-city-water",
+    "Studio City water"
    ]
   ],
   "sources": [
@@ -854,6 +870,199 @@
    [
     "California CEQA database: Encino Microfiltration Plant recommissioning (2021)",
     "https://ceqanet.lci.ca.gov/2021030464"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "studio-city-water",
+  "dir": "guides",
+  "title": "Studio City Water: Hardness, Chloramine and Pressure in the Hills | AquaRemedy",
+  "h1": "Spots on the shower glass in Studio City? Blame the blend, not your cleaner",
+  "crumb": "Studio City water",
+  "desc": "What LADWP's 2025 report says about Studio City tap water: three Valley sources and their hardness, chloramine, TDS and sodium, and why homes in the hills above Ventura Boulevard should check their pressure.",
+  "lead": "You wipe the shower door on Sunday and the white spots are back by Wednesday. In Studio City that is normal, and it is not your cleaning. The water reaching your house is a mix of three sources, and LADWP measured each of them last year.",
+  "hero": [
+   "p-softener-stone-side",
+   "Water softener tank and brine tank against a stone wall on a gravel bed"
+  ],
+  "service": "Studio City water guide",
+  "body": [
+   [
+    "h2",
+    "Your water company is LADWP"
+   ],
+   [
+    "p",
+    "Studio City is a neighborhood of the City of Los Angeles, not a city of its own. Its water comes from the Los Angeles Department of Water and Power. LADWP's 2025 water quality report, published in July 2026, lists Studio City with Sherman Oaks, Toluca Lake, Valley Village and North Hollywood among its San Fernando Valley communities."
+   ],
+   [
+    "h2",
+    "One tap, three sources"
+   ],
+   [
+    "p",
+    "For the Valley, LADWP reports results from three supply points: the Los Angeles Aqueduct Filtration Plant, the Northern Combined Wells that pump local groundwater, and the Metropolitan Water District's Jensen Plant, which treats imported State Water Project water. The report says the share of each can change during the year. That is why a neighbor's test from last spring may not match yours today."
+   ],
+   [
+    "p",
+    "Each source carries a different amount of calcium and magnesium. LADWP's 2025 averages:"
+   ],
+   [
+    "ul",
+    [
+     "Aqueduct water: 103 mg/L, about 6.0 grains per gallon (range 96 to 117 mg/L)",
+     "Valley groundwater: 115 mg/L, about 6.7 grains per gallon (range 78 to 151 mg/L)",
+     "Imported water from the Jensen Plant: 140 mg/L, about 8.2 grains per gallon (range 137 to 142 mg/L)"
+    ]
+   ],
+   [
+    "p",
+    "On the USGS scale, 61 to 120 mg/L counts as moderately hard and 121 to 180 mg/L as hard. Studio City water sits on that line and crosses it depending on the mix. The spots on glass are the part you see. The scale that builds inside a tankless water heater, a dishwasher or a coffee machine is the part that costs money."
+   ],
+   [
+    "h2",
+    "The pool smell is chloramine"
+   ],
+   [
+    "p",
+    "LADWP disinfects with chloramine, a mix of chlorine and ammonia that lasts longer in the pipes than chlorine alone. The 2025 report puts the city-wide average total chlorine residual at 1.7 mg/L, within a range of 1.4 to 2. The EPA limit is 4 mg/L, so the water is safe to drink. People who want it gone, for taste or for long showers, need catalytic carbon sized for the whole house. An ordinary carbon cartridge is made for chlorine and lets much of the chloramine through."
+   ],
+   [
+    "h2",
+    "Other numbers worth knowing"
+   ],
+   [
+    "ul",
+    [
+     "Total dissolved solids: 234 to 297 mg/L on average across the three Valley sources. The state's secondary limit is 1,000.",
+     "pH: 7.7 to 8.3 on average",
+     "Sodium: 39 to 48 mg/L on average"
+    ]
+   ],
+   [
+    "h2",
+    "Living above Ventura Boulevard"
+   ],
+   [
+    "p",
+    "North of Ventura Boulevard the streets are mostly flat. South of it they climb into the Santa Monica Mountains, and water pressure at the house changes with the elevation and with how the street is fed. Some hillside homes see more pressure than their fixtures were built for. The California Plumbing Code calls for a pressure reducing valve when static pressure is over 80 psi. A gauge on a hose bib answers the question in a minute, and it is worth knowing before you choose any system."
+   ],
+   [
+    "h2",
+    "What Studio City homeowners usually ask us for"
+   ],
+   [
+    "ul",
+    [
+     "A water softener for the spots and the scale, often paired with a catalytic carbon tank for chloramine",
+     "Whole house carbon on its own, when the smell bothers people more than the spots",
+     "Reverse osmosis at the kitchen sink for drinking and cooking, with or without a tank",
+     "A pressure reducing valve on hillside lots where the gauge reads high",
+     "A smart leak shutoff valve that closes the main line when it senses a leak"
+    ]
+   ],
+   [
+    "p",
+    "We also service systems from other companies, and help owners who would rather own their equipment than rent it."
+   ],
+   [
+    "h2",
+    "Before you buy anything, test four things"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total chlorine, which is how chloramine shows up on a test strip",
+     "pH and total dissolved solids",
+     "Static water pressure"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Who supplies water in Studio City?",
+    "LADWP. Studio City is part of the City of Los Angeles and is listed among the San Fernando Valley communities in LADWP's yearly water quality report."
+   ],
+   [
+    "How hard is Studio City water?",
+    "LADWP's 2025 report shows Valley source averages of 103 to 140 mg/L, about 6 to 8 grains per gallon. That is moderately hard to hard, and the number at your tap depends on the blend that week."
+   ],
+   [
+    "Is there chloramine in Studio City water?",
+    "Yes. LADWP uses chloramine. The 2025 city-wide average total chlorine residual was 1.7 mg/L. Whole house catalytic carbon removes it; a standard chlorine filter does not do it well."
+   ],
+   [
+    "Do hillside homes in Studio City need a pressure reducing valve?",
+    "Only when static pressure is above 80 psi, the California Plumbing Code limit. Homes on the slopes south of Ventura Boulevard are more likely to be over it. We measure it at the visit."
+   ],
+   [
+    "Does AquaRemedy work in Studio City?",
+    "Yes. Our office is in Sherman Oaks, a few minutes west, and we work across Los Angeles, Ventura and Orange counties."
+   ]
+  ],
+  "related": [
+   [
+    "guides/sherman-oaks-water",
+    "Sherman Oaks water"
+   ],
+   [
+    "guides/encino-water",
+    "Encino water"
+   ],
+   [
+    "guides/burbank-water",
+    "Burbank water"
+   ],
+   [
+    "guides/san-fernando-valley-water",
+    "San Fernando Valley water"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "LADWP 2025 drinking water quality report (PDF, July 2026)",
+    "https://www.ladwp.com/sites/default/files/2026-07/2026_DWQR_Print_Rev2_Digital-remediated.pdf"
+   ],
+   [
+    "LADWP 2025 report: monitoring results by area",
+    "https://dwqr.ladwp.com/2025dwqr/monitoring-results"
    ],
    [
     "USGS: hardness of water",
@@ -1369,6 +1578,10 @@
    [
     "guides/encino-water",
     "Encino water"
+   ],
+   [
+    "guides/studio-city-water",
+    "Studio City water"
    ]
   ]
  }
