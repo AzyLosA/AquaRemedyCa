@@ -1,0 +1,338 @@
+{
+ "checked": "2026-12-21",
+ "families": [
+  {
+   "id": "drop-hub",
+   "brand": "DROP",
+   "cat": "leak-protection",
+   "name": "DROP Hub",
+   "icon": "hub",
+   "how": "The brain of the DROP system. It links DROP softeners and filters, valves, leak detectors, pumps and meters, and shows them in the DROP app.",
+   "variants": [
+    {
+     "model": "D-HUB",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-hub",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-hub",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/HubUpdated-Smaller_6bfd613b-3011-4e89-972c-ff2fa10631d4.png?v=1777318115",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-home-protection-valve",
+   "brand": "DROP",
+   "cat": "leak-protection",
+   "name": "DROP Home Protection Valve",
+   "icon": "valve",
+   "how": "A shutoff valve for the main water line with a built-in flow meter and pressure sensors. It can close the water when it senses a problem, or on command from the app.",
+   "variants": [
+    {
+     "model": "D-HPS",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-home-protection-valve",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-home-protection-valve",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/HPSWeb.png?v=1777465348",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-leak-detectors",
+   "brand": "DROP",
+   "cat": "leak-protection",
+   "name": "DROP Leak Detectors",
+   "icon": "drop",
+   "how": "Low-profile sensors that sit on the floor where water could collect, such as under sinks and near appliances, and alert you through the app.",
+   "variants": [
+    {
+     "model": "D-LD2",
+     "label": "2 Pack",
+     "facts": {}
+    },
+    {
+     "model": "D-LD4",
+     "label": "4 Pack",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-leak-detectors",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-leak-detectors",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/LeakDetectorWEB.png?v=1777386362",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-alert",
+   "brand": "DROP",
+   "cat": "leak-protection",
+   "name": "DROP Sump Alert",
+   "icon": "drop",
+   "how": "Watches a sump pump and tells you when it senses a problem.",
+   "variants": [
+    {
+     "model": "D-ALERT",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-alert",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-alert",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SumpAlertWEB.png?v=1777387212",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-remote",
+   "brand": "DROP",
+   "cat": "leak-protection",
+   "name": "DROP Remote",
+   "icon": "hub",
+   "how": "A button to turn the water on or off, which also reports system status and extends the wireless DROP-Link network.",
+   "variants": [
+    {
+     "model": "D-RMT",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-remote",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-remote",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/RemoveWEB.png?v=1777395612",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-relay-box",
+   "brand": "DROP",
+   "cat": "leak-protection",
+   "name": "DROP Relay Box",
+   "icon": "hub",
+   "how": "Gives the DROP system a programmable input and a relay output, so it can receive signals from and send signals to other equipment.",
+   "variants": [
+    {
+     "model": "D-RB01",
+     "label": "",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-relay-box",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-relay-box",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/DROPRelayBox_42f40d42-d89f-43d8-9ed3-f895aec0b796.png?v=1779824667",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-pump-controller",
+   "brand": "DROP",
+   "cat": "leak-protection",
+   "name": "DROP Pump Controller",
+   "icon": "pump",
+   "how": "Monitors water use and pump diagnostics. It can be added to a DROP system or used on its own with a DROP Hub.",
+   "variants": [
+    {
+     "model": "D-PC115-25",
+     "label": "115V 25 Amp",
+     "facts": {}
+    },
+    {
+     "model": "D-PC115-30",
+     "label": "115V 30 Amp",
+     "facts": {}
+    },
+    {
+     "model": "D-PC230-25",
+     "label": "230V 25 Amp",
+     "facts": {}
+    },
+    {
+     "model": "D-PC230-30",
+     "label": "230V 30 Amp",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-pump-controller",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-pump-controller",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/PumpControllerWEB.png?v=1777380916",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-smart-water-softeners",
+   "brand": "DROP",
+   "cat": "softeners",
+   "name": "DROP Smart Water Softeners",
+   "icon": "softener",
+   "how": "A softener with a smart valve that reports salt level, water use and status to the DROP app. Two-piece construction.",
+   "variants": [
+    {
+     "model": "S-32",
+     "label": "32000",
+     "facts": {}
+    },
+    {
+     "model": "S-48",
+     "label": "48000",
+     "facts": {}
+    },
+    {
+     "model": "S-64",
+     "label": "64000",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-smart-water-softeners",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-smart-water-softeners",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SoftenerWEB.png?v=1777054365",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-city-smart-water-softener",
+   "brand": "DROP",
+   "cat": "softeners",
+   "name": "DROP City Smart Water Softener",
+   "icon": "softener",
+   "how": "A smart softener for city water that also reduces chlorine and chloramine.",
+   "variants": [
+    {
+     "model": "SC-32",
+     "label": "32000",
+     "facts": {}
+    },
+    {
+     "model": "SC-48",
+     "label": "48000",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-city-smart-water-softener",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-city-smart-water-softener",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/SoftenerWEB.png?v=1777054365",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-whole-house-backwashing-filter",
+   "brand": "DROP",
+   "cat": "whole-house",
+   "name": "DROP Whole House Backwashing Filter",
+   "icon": "filter",
+   "how": "A backwashing filter with the DROP smart valve for taste, odor, color and sediment on larger homes.",
+   "variants": [
+    {
+     "model": "F-15",
+     "label": "1.5 cf w/ 10 x 54 Vortech Tank",
+     "facts": {}
+    },
+    {
+     "model": "F-25CC",
+     "label": "2.5 cf w/ 13 x 54 Vortech Tank",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-whole-house-backwashing-filter",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-whole-house-backwashing-filter",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/WaterFilterWEB.png?v=1777376131",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-whole-house-cartridge-filter",
+   "brand": "DROP",
+   "cat": "whole-house",
+   "name": "DROP Whole House Cartridge Filter",
+   "icon": "filter",
+   "how": "A cartridge filter with the DROP smart bypass that treats sediment, chlorine and chloramine from city water before it reaches your taps.",
+   "variants": [
+    {
+     "model": "FC-40-AMINE",
+     "label": "CT-03-AMINE",
+     "facts": {}
+    },
+    {
+     "model": "FC-40-CC",
+     "label": "CT-20-CB",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-whole-house-cartridge-filter",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-whole-house-cartridge-filter",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/CartridgeWEB.png?v=1777317066",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "pioneer-drop-cartridge-filter",
+   "brand": "DROP",
+   "cat": "whole-house",
+   "name": "PIONEER DROP Whole House Cartridge Filter (lead and PFAS)",
+   "icon": "filter",
+   "how": "A whole house cartridge filter with the DROP smart bypass, made to reduce lead, PFOA and PFOS. A DROP Hub is included with the FC-40P.",
+   "variants": [
+    {
+     "model": "FC-40P",
+     "label": "CT-05-CB-AMYCL",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/pioneer%E2%84%A2-drop-cartridge-filter",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-pioneer-cartridge-filter",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/CartridgeWEB.png?v=1777317066",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  },
+  {
+   "id": "drop-single-tank-aeration-filter",
+   "brand": "DROP",
+   "cat": "specialty",
+   "name": "DROP Single Tank Aeration Filter",
+   "icon": "filter",
+   "how": "For well water with iron or sulfur. Air is drawn into the tank and the media holds the iron. Smart Blend media for iron, or a sulfur reduction option.",
+   "variants": [
+    {
+     "model": "I-15S",
+     "label": "1.5 cf for Sulfur Reduction",
+     "facts": {}
+    },
+    {
+     "model": "I-15",
+     "label": "1.5 cf for Smart Blend Media",
+     "facts": {}
+    },
+    {
+     "model": "I-25S",
+     "label": "2.5 cf for Sulfur Reduction",
+     "facts": {}
+    },
+    {
+     "model": "I-25",
+     "label": "2.5 cf for Smart Blend Media",
+     "facts": {}
+    }
+   ],
+   "checked": "2026-12-21",
+   "source_url": "https://dropconnect.com/products/drop-single-tank-aeration-filter",
+   "source_label": "dropconnect.com",
+   "photo": "prod-drop-single-tank-aeration-filter",
+   "photo_src": "https://cdn.shopify.com/s/files/1/1006/7443/7396/files/AerationFilterWEB.png?v=1777377137",
+   "note": "All DROP devices work together through the DROP Hub, per the manufacturer."
+  }
+ ]
+}

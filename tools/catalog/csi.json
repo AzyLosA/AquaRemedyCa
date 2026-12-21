@@ -1,0 +1,1029 @@
+{
+ "checked": "2026-12-21",
+ "families": [
+  {
+   "id": "csi-cabinet",
+   "brand": "Chandler Systems",
+   "cat": "softeners",
+   "name": "Cabinet water softener (CM series)",
+   "icon": "softener",
+   "how": "Tank and brine compartment share one compact cabinet.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 4",
+   "variants": [
+    {
+     "model": "CM24-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "20,000 grains",
+      "Salt per regeneration": "7.5 lb",
+      "Max hardness": "50 gpg",
+      "Resin": "0.75 cu ft",
+      "Service flow": "8 gpm",
+      "Footprint and height": "23 x 14 x 45 in"
+     }
+    },
+    {
+     "model": "CM32-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "27,000 grains",
+      "Salt per regeneration": "9 lb",
+      "Max hardness": "75 gpg",
+      "Resin": "1.0 cu ft",
+      "Service flow": "10 gpm",
+      "Footprint and height": "23 x 14 x 45 in"
+     }
+    },
+    {
+     "model": "CM48-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "40,000 grains",
+      "Salt per regeneration": "15 lb",
+      "Max hardness": "100 gpg",
+      "Resin": "1.5 cu ft",
+      "Service flow": "11 gpm",
+      "Footprint and height": "23 x 14 x 45 in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-two-tank",
+   "brand": "Chandler Systems",
+   "cat": "softeners",
+   "name": "Two-tank softener (MS series)",
+   "icon": "softener",
+   "how": "A separate brine tank holds the salt. A Vortech option (V) improves capacity and efficiency.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 5",
+   "variants": [
+    {
+     "model": "MS24-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "20,000 grains",
+      "Salt per regeneration": "7.5 lb",
+      "Max hardness": "50 gpg",
+      "Resin": "0.75 cu ft",
+      "Mineral tank": "8 x 44 in"
+     }
+    },
+    {
+     "model": "MS32-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "27,000 grains",
+      "Salt per regeneration": "9 lb",
+      "Max hardness": "75 gpg",
+      "Resin": "1.0 cu ft",
+      "Mineral tank": "9 x 48 in"
+     }
+    },
+    {
+     "model": "MS48-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "40,000 grains",
+      "Salt per regeneration": "15 lb",
+      "Max hardness": "100 gpg",
+      "Resin": "1.5 cu ft",
+      "Mineral tank": "10 x 54 in"
+     }
+    },
+    {
+     "model": "MS64-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "54,000 grains",
+      "Salt per regeneration": "18 lb",
+      "Max hardness": "100 gpg",
+      "Resin": "2.0 cu ft",
+      "Mineral tank": "12 x 52 in"
+     }
+    },
+    {
+     "model": "MS96V-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "81,000 grains",
+      "Salt per regeneration": "27 lb",
+      "Max hardness": "100 gpg",
+      "Resin": "3.0 cu ft",
+      "Mineral tank": "13 x 65 in"
+     }
+    }
+   ],
+   "note": "Vortech versions carry a V in the model code (for example MS32V-S4). The 96 size is made only as a Vortech unit."
+  },
+  {
+   "id": "csi-terminatr",
+   "brand": "Chandler Systems",
+   "cat": "softeners",
+   "name": "TerminatR softener (MSI series)",
+   "icon": "softener",
+   "how": "Fine-mesh resin is chosen for homes where the water also carries iron or manganese.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 6",
+   "variants": [
+    {
+     "model": "MSI32-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "35,000 grains",
+      "Salt per regeneration": "15 lb",
+      "Max hardness": "75 gpg",
+      "Max iron manganese": "5 ppm",
+      "Resin": "1.0 cu ft",
+      "Mineral tank": "9 x 48 in"
+     }
+    },
+    {
+     "model": "MSI48-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "52,000 grains",
+      "Salt per regeneration": "24 lb",
+      "Max hardness": "100 gpg",
+      "Max iron manganese": "10 ppm",
+      "Resin": "1.5 cu ft",
+      "Mineral tank": "10 x 54 in"
+     }
+    },
+    {
+     "model": "MSI64-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "70,000 grains",
+      "Salt per regeneration": "30 lb",
+      "Max hardness": "100 gpg",
+      "Max iron manganese": "10 ppm",
+      "Resin": "2.0 cu ft",
+      "Mineral tank": "12 x 52 in"
+     }
+    },
+    {
+     "model": "MSI96-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "105,000 grains",
+      "Salt per regeneration": "45 lb",
+      "Max hardness": "100 gpg",
+      "Max iron manganese": "10 ppm",
+      "Resin": "3.0 cu ft",
+      "Mineral tank": "13 x 65 in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-city",
+   "brand": "Chandler Systems",
+   "cat": "softeners",
+   "name": "City water softener with chlorine and chloramine reduction (MSC series)",
+   "icon": "softener",
+   "how": "One system softens the water and holds catalytic carbon for chlorine and chloramine taste and odor, which is common in municipal water. The carbon media can be replaced.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 7",
+   "variants": [
+    {
+     "model": "MSC32-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "27,000 grains",
+      "Salt per regeneration": "9 lb",
+      "Resin": "1.0 cu ft",
+      "Catalytic carbon": "0.5 cu ft",
+      "Max hardness": "75 gpg",
+      "Service flow": "5 gpm",
+      "Mineral tank": "10 x 54 in",
+      "Brine tank": "16 x 33 in",
+      "Shipping weight": "130 lb"
+     }
+    },
+    {
+     "model": "MSC48-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "40,000 grains",
+      "Salt per regeneration": "15 lb",
+      "Resin": "1.5 cu ft",
+      "Catalytic carbon": "1 cu ft",
+      "Max hardness": "100 gpg",
+      "Service flow": "8 gpm",
+      "Mineral tank": "13 x 54 in",
+      "Brine tank": "16 x 33 in",
+      "Shipping weight": "240 lb"
+     }
+    }
+   ],
+   "note": "A TC series (MSC32TC-S4, MSC48TC-S4) keeps resin and carbon in two separate tanks for easy media change."
+  },
+  {
+   "id": "csi-twin",
+   "brand": "Chandler Systems",
+   "cat": "softeners",
+   "name": "Twin softener, soft water 24 hours a day (SD-TW series)",
+   "icon": "softener",
+   "how": "Two resin tanks work in turns, so one is always ready while the other is cleaning. Soft water never stops, which suits large homes and heavy use.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 9",
+   "variants": [
+    {
+     "model": "SD48-TW",
+     "label": "",
+     "facts": {
+      "Capacity": "20,000 grains",
+      "Salt per regeneration": "7.5 lb",
+      "Max hardness": "50 gpg",
+      "Resin per tank": "0.75 cu ft",
+      "Service flow per tank": "8 gpm",
+      "Mineral tanks": "(2) 8 x 44 in"
+     }
+    },
+    {
+     "model": "SD64-TW",
+     "label": "",
+     "facts": {
+      "Capacity": "27,000 grains",
+      "Salt per regeneration": "9 lb",
+      "Max hardness": "75 gpg",
+      "Resin per tank": "1.0 cu ft",
+      "Service flow per tank": "10 gpm",
+      "Mineral tanks": "(2) 9 x 48 in"
+     }
+    },
+    {
+     "model": "SD96-TW",
+     "label": "",
+     "facts": {
+      "Capacity": "40,000 grains",
+      "Salt per regeneration": "15 lb",
+      "Max hardness": "100 gpg",
+      "Resin per tank": "1.5 cu ft",
+      "Service flow per tank": "11 gpm",
+      "Mineral tanks": "(2) 10 x 54 in"
+     }
+    },
+    {
+     "model": "SD128-TW",
+     "label": "",
+     "facts": {
+      "Capacity": "54,000 grains",
+      "Salt per regeneration": "18 lb",
+      "Max hardness": "100 gpg",
+      "Resin per tank": "2.0 cu ft",
+      "Service flow per tank": "12 gpm",
+      "Mineral tanks": "(2) 12 x 52 in"
+     }
+    }
+   ],
+   "note": "V models (for example SD48V-TW) use the Vortech option."
+  },
+  {
+   "id": "csi-tannin",
+   "brand": "Chandler Systems",
+   "cat": "softeners",
+   "name": "Softener for tannin (MST series)",
+   "icon": "softener",
+   "how": "An added tannin resin reduces the color, taste and odor that tannins give water.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 10",
+   "variants": [
+    {
+     "model": "MST32-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "24,000 grains",
+      "Salt per regeneration": "12 lb",
+      "Max hardness": "50 gpg",
+      "Exchange resin": "0.75 cu ft",
+      "Tannin resin": "0.25 cu ft",
+      "Service flow": "10 gpm",
+      "Mineral tank": "9 x 48 in"
+     }
+    },
+    {
+     "model": "MST48-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "32,000 grains",
+      "Salt per regeneration": "15 lb",
+      "Max hardness": "75 gpg",
+      "Exchange resin": "1.0 cu ft",
+      "Tannin resin": "0.5 cu ft",
+      "Service flow": "11 gpm",
+      "Mineral tank": "10 x 54 in"
+     }
+    },
+    {
+     "model": "MST64-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "48,000 grains",
+      "Salt per regeneration": "24 lb",
+      "Max hardness": "100 gpg",
+      "Exchange resin": "1.5 cu ft",
+      "Tannin resin": "0.5 cu ft",
+      "Service flow": "12 gpm",
+      "Mineral tank": "12 x 52 in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-nitrate",
+   "brand": "Chandler Systems",
+   "cat": "specialty",
+   "name": "Nitrate and sulfate reduction (MN series)",
+   "icon": "softener",
+   "how": "A resin that is chosen to hold nitrate and sulfate, cleaned with salt brine like a softener. Used on wells and supplies where tests show these in the water.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 11",
+   "variants": [
+    {
+     "model": "MN15-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "15,000 grains",
+      "Salt per regeneration": "18 lb",
+      "Max nitrate sulfate": "100 mg/L",
+      "Resin": "1.5 cu ft",
+      "Service flow": "5 gpm",
+      "Mineral tank": "10 x 54 in"
+     }
+    },
+    {
+     "model": "MN25-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "25,000 grains",
+      "Salt per regeneration": "30 lb",
+      "Max nitrate sulfate": "100 mg/L",
+      "Resin": "2.5 cu ft",
+      "Service flow": "8 gpm",
+      "Mineral tank": "13 x 54 in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-optimizr",
+   "brand": "Chandler Systems",
+   "cat": "softeners",
+   "name": "Optimizr combination softener and filter (MSF series)",
+   "icon": "softener",
+   "how": "Softening resin and filter media share one tank, so one footprint handles hardness and filtering.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 12",
+   "variants": [
+    {
+     "model": "MSF32-10D-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "27,000 grains",
+      "Salt per regeneration": "9 lb",
+      "Resin": "1.0 cu ft",
+      "Filter media": "1 cu ft",
+      "Service flow": "5 gpm",
+      "Mineral tank": "10 x 65 in"
+     }
+    },
+    {
+     "model": "MSF48-15D-S4",
+     "label": "",
+     "facts": {
+      "Capacity": "40,000 grains",
+      "Salt per regeneration": "15 lb",
+      "Resin": "1.5 cu ft",
+      "Filter media": "1.5 cu ft",
+      "Service flow": "8 gpm",
+      "Mineral tank": "13 x 65 in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-wf",
+   "brand": "Chandler Systems",
+   "cat": "whole-house",
+   "name": "Whole house backwashing filter (WF series)",
+   "icon": "filter",
+   "how": "Choose the media for your water: carbon, sediment, iron, pH and more (see the media guide in the manufacturer catalog).",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 13",
+   "variants": [
+    {
+     "model": "WF10-S4",
+     "label": "",
+     "facts": {
+      "Media": "1.0 cu ft",
+      "Mineral tank": "9 x 48 in",
+      "Continuous flow": "4 gpm",
+      "Intermittent flow": "6 gpm",
+      "Backwash flow": "5 gpm"
+     }
+    },
+    {
+     "model": "WF15-S4",
+     "label": "",
+     "facts": {
+      "Media": "1.5 cu ft",
+      "Mineral tank": "10 x 54 in",
+      "Continuous flow": "5 gpm",
+      "Intermittent flow": "7 gpm",
+      "Backwash flow": "5 gpm"
+     }
+    },
+    {
+     "model": "WF20-S4",
+     "label": "",
+     "facts": {
+      "Media": "2.0 cu ft",
+      "Mineral tank": "12 x 52 in",
+      "Continuous flow": "6 gpm",
+      "Intermittent flow": "8 gpm",
+      "Backwash flow": "6 gpm"
+     }
+    },
+    {
+     "model": "WF25-S4",
+     "label": "",
+     "facts": {
+      "Media": "2.5 cu ft",
+      "Mineral tank": "13 x 54 in",
+      "Continuous flow": "8 gpm",
+      "Intermittent flow": "10 gpm",
+      "Backwash flow": "7 gpm"
+     }
+    },
+    {
+     "model": "WF30-S4",
+     "label": "",
+     "facts": {
+      "Media": "3.0 cu ft",
+      "Mineral tank": "13 x 65 in",
+      "Continuous flow": "9 gpm",
+      "Intermittent flow": "11 gpm",
+      "Backwash flow": "7 gpm"
+     }
+    }
+   ],
+   "note": "Sold without media; the media is chosen for the water."
+  },
+  {
+   "id": "csi-upflow",
+   "brand": "Chandler Systems",
+   "cat": "whole-house",
+   "name": "Upflow filter (U series)",
+   "icon": "filter",
+   "how": "Water flows up through the media, which keeps it loose and clean without a backwash valve. A simple, low-cost choice where it fits.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 18",
+   "variants": [
+    {
+     "model": "U10",
+     "label": "",
+     "facts": {
+      "Media": "1.0 cu ft",
+      "Mineral tank": "9 x 48 in",
+      "Continuous flow": "4 gpm",
+      "Intermittent flow": "6 gpm"
+     }
+    },
+    {
+     "model": "U15",
+     "label": "",
+     "facts": {
+      "Media": "1.5 cu ft",
+      "Mineral tank": "10 x 54 in",
+      "Continuous flow": "5 gpm",
+      "Intermittent flow": "7 gpm"
+     }
+    },
+    {
+     "model": "U20",
+     "label": "",
+     "facts": {
+      "Media": "2.0 cu ft",
+      "Mineral tank": "12 x 52 in",
+      "Continuous flow": "6 gpm",
+      "Intermittent flow": "8 gpm"
+     }
+    },
+    {
+     "model": "U25",
+     "label": "",
+     "facts": {
+      "Media": "2.5 cu ft",
+      "Mineral tank": "13 x 54 in",
+      "Continuous flow": "8 gpm",
+      "Intermittent flow": "10 gpm"
+     }
+    }
+   ],
+   "note": "Sold without media. Chemical regenerants are not used."
+  },
+  {
+   "id": "csi-smd",
+   "brand": "Chandler Systems",
+   "cat": "whole-house",
+   "name": "Premium side-mount backwashing filter (SMD series)",
+   "icon": "filter",
+   "how": "The valve sits on the side of the tank, and the tank has a top fill opening for media changes.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 20",
+   "variants": [
+    {
+     "model": "SMD15-S4",
+     "label": "",
+     "facts": {
+      "Media": "1.5 cu ft",
+      "Mineral tank": "10 x 54 in",
+      "Continuous flow": "5 gpm",
+      "Intermittent flow": "7 gpm",
+      "Backwash flow": "5 gpm"
+     }
+    },
+    {
+     "model": "SMD25-S4",
+     "label": "",
+     "facts": {
+      "Media": "2.5 cu ft",
+      "Mineral tank": "13 x 54 in",
+      "Continuous flow": "8 gpm",
+      "Intermittent flow": "10 gpm",
+      "Backwash flow": "7 gpm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-ftp",
+   "brand": "Chandler Systems",
+   "cat": "whole-house",
+   "name": "Fresh Tap scale-control filter (FTP series)",
+   "icon": "filter",
+   "how": "De-scale media changes how calcium and magnesium behave, so scale is less likely to form. It does not remove hardness. No salt, no power and no drain line are used. Catalytic carbon in the same system reduces chlorine and chloramine.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 17",
+   "variants": [
+    {
+     "model": "FTP6",
+     "label": "",
+     "facts": {
+      "De scale media": "4 liters",
+      "Catalytic carbon": "1 cu ft",
+      "Service flow": "6 gpm",
+      "Max iron": "0.3 ppm",
+      "Footprint and height": "10 x 10 x 64 in"
+     }
+    },
+    {
+     "model": "FTP8",
+     "label": "",
+     "facts": {
+      "De scale media": "5 liters",
+      "Catalytic carbon": "1 cu ft",
+      "Service flow": "8 gpm",
+      "Max iron": "0.3 ppm",
+      "Footprint and height": "10 x 10 x 64 in"
+     }
+    },
+    {
+     "model": "FTP10",
+     "label": "",
+     "facts": {
+      "De scale media": "7 liters",
+      "Catalytic carbon": "1 cu ft",
+      "Service flow": "10 gpm",
+      "Max iron": "0.3 ppm",
+      "Footprint and height": "10 x 10 x 64 in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-mf40",
+   "brand": "Chandler Systems",
+   "cat": "whole-house",
+   "name": "Monstr Flow cartridge filter housing (MF-40)",
+   "icon": "filter",
+   "how": "A large cartridge filter with full-flow 1 inch lines for the whole house. A bypass and a pressure release valve let you change the cartridge without tools.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 15",
+   "variants": [
+    {
+     "model": "MF-40",
+     "label": "",
+     "facts": {
+      "Tank": "8 x 40 in",
+      "Flow": "Up to 25 gpm",
+      "Working pressure": "Up to 150 psi",
+      "Footprint and height": "10 x 10 x 80 in"
+     }
+    }
+   ],
+   "note": "Cartridges (carbon block 20 and 5 micron, chloramine, sediment) are listed in the manufacturer catalog, page 15."
+  },
+  {
+   "id": "csi-wfa",
+   "brand": "Chandler Systems",
+   "cat": "specialty",
+   "name": "Arsenic and heavy metals filter (WFA series)",
+   "icon": "filter",
+   "how": "A tank of titanium-oxide media that holds arsenic and several heavy metals. Pretreatment needs depend on the water, so a lab test comes first.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 14",
+   "variants": [
+    {
+     "model": "WFA10-S4",
+     "label": "",
+     "facts": {
+      "Media": "1.0 cu ft",
+      "Max service flow": "5 gpm",
+      "Backwash flow": "2 gpm",
+      "Mineral tank": "9 x 48 in",
+      "Max iron": "< 0.30 ppm",
+      "Max manganese": "< 0.04 ppm"
+     }
+    },
+    {
+     "model": "WFA20-S4",
+     "label": "",
+     "facts": {
+      "Media": "2.0 cu ft",
+      "Max service flow": "8 gpm",
+      "Backwash flow": "4 gpm",
+      "Mineral tank": "12 x 52 in",
+      "Max iron": "< 0.30 ppm",
+      "Max manganese": "< 0.04 ppm"
+     }
+    },
+    {
+     "model": "WFA30-S4",
+     "label": "",
+     "facts": {
+      "Media": "3.0 cu ft",
+      "Max service flow": "11 gpm",
+      "Backwash flow": "5 gpm",
+      "Mineral tank": "13 x 65 in",
+      "Max iron": "< 0.30 ppm",
+      "Max manganese": "< 0.04 ppm"
+     }
+    }
+   ],
+   "note": "The manufacturer asks to contact the factory for pretreatment needs and media capacity for each project."
+  },
+  {
+   "id": "csi-uf",
+   "brand": "Chandler Systems",
+   "cat": "specialty",
+   "name": "Ultrafilter (UF8C)",
+   "icon": "filter",
+   "how": "Membranes with a 0.02 micron rating, backwashed automatically with clean water. Used where color, tannins, clay, bacteria or cysts are a concern. Needs a pressure tank with 15 gallons of draw-down.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 19",
+   "variants": [
+    {
+     "model": "UF8C",
+     "label": "",
+     "facts": {
+      "Rating": "0.02 micron",
+      "Service flow": "10 gpm",
+      "Backwash flow": "5 gpm",
+      "Water per backwash": "15 gal",
+      "Pre-filtration": "< 5 micron",
+      "Footprint and height": "8 x 14 x 56 in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-aeration",
+   "brand": "Chandler Systems",
+   "cat": "specialty",
+   "name": "Sidekick single-tank aeration filter (SK series)",
+   "icon": "filter",
+   "how": "For well water with iron or sulfur. Air is drawn into the top of one tank and turns dissolved iron into particles the media then holds. The tank is backwashed on a schedule. The S version uses catalytic carbon and KDF for sulfur.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 23",
+   "variants": [
+    {
+     "model": "SK15-S4",
+     "label": "",
+     "facts": {
+      "Media": "Smart Blend 1.5 cu ft",
+      "Mineral tank": "10 x 54 in",
+      "Continuous flow": "5 gpm",
+      "Intermittent flow": "7 gpm"
+     }
+    },
+    {
+     "model": "SK25-S4",
+     "label": "",
+     "facts": {
+      "Media": "Smart Blend 2.5 cu ft",
+      "Mineral tank": "13 x 54 in",
+      "Continuous flow": "8 gpm",
+      "Intermittent flow": "10 gpm"
+     }
+    },
+    {
+     "model": "SK15S-S4",
+     "label": "",
+     "facts": {
+      "Media": "Catalytic carbon 1.5 cu ft",
+      "Mineral tank": "10 x 54 in",
+      "Continuous flow": "5 gpm",
+      "Intermittent flow": "7 gpm"
+     }
+    },
+    {
+     "model": "SK25S-S4",
+     "label": "",
+     "facts": {
+      "Media": "Catalytic carbon 2.5 cu ft",
+      "Mineral tank": "13 x 54 in",
+      "Continuous flow": "8 gpm",
+      "Intermittent flow": "10 gpm"
+     }
+    }
+   ],
+   "note": "Nitro (NTF15, NTF25 and the S versions) is the same idea on the Signature 3 valve, catalog pages 26-27."
+  },
+  {
+   "id": "csi-reactr",
+   "brand": "Chandler Systems",
+   "cat": "specialty",
+   "name": "ReactR aeration system (RF series)",
+   "icon": "filter",
+   "how": "A separate aeration tank gives the water more contact time with air before the filter tank. Suited to higher iron and sulfur. An Oxyclean option cleans the system with every backwash.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 28",
+   "variants": [
+    {
+     "model": "RF15-S4",
+     "label": "",
+     "facts": {
+      "Media": "1.5 cu ft",
+      "ReactR tank": "10 x 54 in",
+      "Mineral tank": "10 x 54 in",
+      "Continuous flow": "5 gpm",
+      "Backwash flow": "5 gpm"
+     }
+    },
+    {
+     "model": "RF20-S4",
+     "label": "",
+     "facts": {
+      "Media": "2.0 cu ft",
+      "ReactR tank": "10 x 54 in",
+      "Mineral tank": "12 x 52 in",
+      "Continuous flow": "6 gpm",
+      "Backwash flow": "6 gpm"
+     }
+    },
+    {
+     "model": "RF25-S4",
+     "label": "",
+     "facts": {
+      "Media": "2.5 cu ft",
+      "ReactR tank": "10 x 54 in",
+      "Mineral tank": "13 x 54 in",
+      "Continuous flow": "8 gpm",
+      "Backwash flow": "7 gpm"
+     }
+    },
+    {
+     "model": "RF30-S4",
+     "label": "",
+     "facts": {
+      "Media": "3.0 cu ft",
+      "ReactR tank": "13 x 54 in",
+      "Mineral tank": "13 x 65 in",
+      "Continuous flow": "9 gpm",
+      "Backwash flow": "7 gpm"
+     }
+    }
+   ],
+   "note": "The ReactR VS version (RF-VS-S3) is made for constant-pressure and jet pump systems."
+  },
+  {
+   "id": "csi-zappr",
+   "brand": "Chandler Systems",
+   "cat": "specialty",
+   "name": "ZappR radon aeration filter (ZPR13)",
+   "icon": "filter",
+   "how": "An aeration system that releases radon from well water and vents the gas outside with a blower.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 25",
+   "variants": [
+    {
+     "model": "ZPR13",
+     "label": "",
+     "facts": {
+      "Treatment rate": "2.5 to 10 gpm (can be configured to the well)",
+      "Radon removal": "99% per manufacturer",
+      "Space required": "28 x 72 x 80 in"
+     }
+    }
+   ],
+   "note": "Needs a pressure tank with 12 gallons of draw-down downstream (not included)."
+  },
+  {
+   "id": "csi-uv",
+   "brand": "Chandler Systems",
+   "cat": "specialty",
+   "name": "UV series ultraviolet systems",
+   "icon": "uv",
+   "how": "Ultraviolet light inactivates microorganisms in water without chemicals. It works only if the light can pass through the water, so hardness, iron and turbidity must be low first.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 33",
+   "variants": [
+    {
+     "model": "UV6",
+     "label": "",
+     "facts": {
+      "Max flow": "6 gpm",
+      "Ports": "3/4 in MNPT",
+      "Chamber": "20.5 x 2.5 in",
+      "Digital display": "No",
+      "Lamp out indicator": "Yes"
+     }
+    },
+    {
+     "model": "UV11",
+     "label": "",
+     "facts": {
+      "Max flow": "11 gpm",
+      "Ports": "3/4 in MNPT",
+      "Chamber": "35.2 x 2.5 in",
+      "Digital display": "No",
+      "Lamp out indicator": "Yes"
+     }
+    },
+    {
+     "model": "UV11D",
+     "label": "",
+     "facts": {
+      "Max flow": "11 gpm",
+      "Ports": "3/4 in MNPT",
+      "Chamber": "35.2 x 2.5 in",
+      "Digital display": "Yes",
+      "Lamp out indicator": "Yes"
+     }
+    },
+    {
+     "model": "UV15D",
+     "label": "",
+     "facts": {
+      "Max flow": "15 gpm",
+      "Ports": "1 in MNPT",
+      "Chamber": "40 x 2.5 in",
+      "Digital display": "Yes",
+      "Lamp out indicator": "Yes"
+     }
+    }
+   ],
+   "note": "Flow rates are at 30 mJ/cm2. Water should have hardness below 7 gpg, iron below 0.3 ppm, manganese below 0.05 ppm and turbidity below 1 NTU."
+  },
+  {
+   "id": "csi-tfc",
+   "brand": "Chandler Systems",
+   "cat": "ro",
+   "name": "TFC reverse osmosis systems",
+   "icon": "ro",
+   "how": "A compact under-sink reverse osmosis system with a sediment and carbon prefilter, a membrane and a carbon postfilter.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 34",
+   "variants": [
+    {
+     "model": "TFC3",
+     "label": "",
+     "facts": {
+      "System production": "12 gal per day",
+      "TDS reduction": "95%",
+      "Water pressure": "40-100 psi",
+      "Max TDS": "2,000 ppm"
+     }
+    },
+    {
+     "model": "TFC4",
+     "label": "",
+     "facts": {
+      "System production": "12 gal per day",
+      "TDS reduction": "95%",
+      "Water pressure": "40-100 psi",
+      "Max TDS": "2,000 ppm"
+     }
+    },
+    {
+     "model": "TFC300",
+     "label": "",
+     "facts": {
+      "System production": "12 gal per day",
+      "TDS reduction": "95%",
+      "Water pressure": "40-100 psi",
+      "Max TDS": "2,000 ppm"
+     }
+    }
+   ],
+   "note": "TFC3 and TFC4 are NSF certified. TFC4 adds a carbon polishing filter. Production ratings are at 50 psi, 77 F and 750 mg/L TDS."
+  },
+  {
+   "id": "csi-pfas",
+   "brand": "Chandler Systems",
+   "cat": "ro",
+   "name": "PFAS point-of-use filter (PF10J)",
+   "icon": "filter",
+   "how": "A small filter for the cold line to one faucet, designed to reduce PFAS in drinking and cooking water.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 32",
+   "variants": [
+    {
+     "model": "PF10J",
+     "label": "",
+     "facts": {
+      "Size": "4.5 x 10 in",
+      "Flow": "1.51 gpm",
+      "Capacity": "8,575 gallons",
+      "Replacement filter": "200000X003"
+     }
+    }
+   ]
+  },
+  {
+   "id": "csi-bluq",
+   "brand": "Chandler Systems",
+   "cat": "leak-protection",
+   "name": "BluQ pump controller",
+   "icon": "pump",
+   "how": "Controls a well pump, with pressure, voltage and current monitoring and a phone app over Bluetooth. It can shut the pump off when it detects a leak.",
+   "checked": "2026-12-21",
+   "source_url": "https://cdn.shopify.com/s/files/1/0765/7596/5253/files/CSI_Residential_Product_Catalog_2026_2.pdf?v=1793287522",
+   "source_label": "CSI Residential Product Catalog 2026, page 31",
+   "variants": [
+    {
+     "model": "B-PC115-25",
+     "label": "",
+     "facts": {
+      "Voltage": "115 V",
+      "Current": "25 A",
+      "Max working pressure": "120 psi"
+     }
+    },
+    {
+     "model": "B-PC115-30",
+     "label": "",
+     "facts": {
+      "Voltage": "115 V",
+      "Current": "30 A",
+      "Max working pressure": "120 psi"
+     }
+    },
+    {
+     "model": "B-PC230-25",
+     "label": "",
+     "facts": {
+      "Voltage": "230 V",
+      "Current": "25 A",
+      "Max working pressure": "120 psi"
+     }
+    },
+    {
+     "model": "B-PC230-30",
+     "label": "",
+     "facts": {
+      "Voltage": "230 V",
+      "Current": "30 A",
+      "Max working pressure": "120 psi"
+     }
+    }
+   ],
+   "note": "Each model also comes as a K1 kit with a flow meter (for example B-PC115-25-K1)."
+  }
+ ]
+}
