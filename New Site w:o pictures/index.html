@@ -83,12 +83,6 @@
     </div>
   </div>
 
-  <div class="proof">
-    <div class="wrap">
-      <div class="rvs"><span class="rv-t">Reviews on</span><a class="rv" href="https://maps.app.goo.gl/63tp7vv8SpdgB3py7"><span class="rv-i" style="background:#4285F4" aria-hidden="true">G</span>Google</a><a class="rv" href="https://www.yelp.com/biz/aqua-remedy-los-angeles-3"><span class="rv-i" style="background:#D32323" aria-hidden="true">y</span>Yelp</a><a class="rv" href="https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748"><span class="rv-i" style="background:#009FD9" aria-hidden="true">T</span>Thumbtack</a></div>
-    </div>
-  </div>
-
   <section id="systems">
     <div class="wrap">
       <div class="head">
@@ -132,13 +126,26 @@
     <div class="wrap">
       <div class="head">
         <h2>What clients say</h2>
-        <p class="lead">Short excerpts from public reviews. Each one links to the full review on Thumbtack, so you can read it yourself.</p>
+        <p class="lead">Short excerpts from public reviews. Each one links to the full review, so you can read it yourself.</p>
       </div>
-      <ul class="reviews">
-        <li><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Alex and Azy were awesome. Showed up on time, explained each step of the way…”</blockquote><p class="who"><b>Brandon L.</b> · January 2026 · <a href="https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748">Thumbtack</a></p></li>
-        <li><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“I was looking to replace my water softener. Alex responded to me immediately and was very helpful and patient…”</blockquote><p class="who"><b>Kh L.</b> · September 2026 · <a href="https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748">Thumbtack</a></p></li>
-        <li><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Alex was very responsive. Gave me all of the repair and replacement options quickly…”</blockquote><p class="who"><b>Erin H.</b> · December 2025 · <a href="https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748">Thumbtack</a></p></li>
+      <div class="rbar">
+        <div class="rtabs" role="group" aria-label="Filter reviews by source">
+          <button type="button" class="on" data-f="all">All</button>
+          <button type="button" data-f="google">Google</button>
+          <button type="button" data-f="yelp">Yelp</button>
+          <button type="button" data-f="thumbtack">Thumbtack</button>
+        </div>
+        <div class="rnav">
+          <button type="button" class="rprev" aria-label="Previous reviews">&#8592;</button>
+          <button type="button" class="rnext" aria-label="Next reviews">&#8594;</button>
+        </div>
+      </div>
+      <ul class="reviews" id="rtrack" tabindex="0" aria-label="Client reviews">
+          <li class="rcard" data-src="thumbtack"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Alex and Azy were awesome. Showed up on time, explained each step of the way…”</blockquote><p class="who"><b>Brandon L.</b> · January 2026 · <a href="https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748">Thumbtack</a></p></li>
+          <li class="rcard" data-src="thumbtack"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“I was looking to replace my water softener. Alex responded to me immediately and was very helpful and patient…”</blockquote><p class="who"><b>Kh L.</b> · September 2026 · <a href="https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748">Thumbtack</a></p></li>
+          <li class="rcard" data-src="thumbtack"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Alex was very responsive. Gave me all of the repair and replacement options quickly…”</blockquote><p class="who"><b>Erin H.</b> · December 2025 · <a href="https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748">Thumbtack</a></p></li>
       </ul>
+      <p class="rall">Read all reviews on <a href="https://maps.app.goo.gl/63tp7vv8SpdgB3py7">Google</a> · <a href="https://www.yelp.com/biz/aqua-remedy-los-angeles-3">Yelp</a> · <a href="https://www.thumbtack.com/ca/sherman-oaks/water-softening/aquaremedy-smart-water-filters/service/545327910515572748">Thumbtack</a></p>
     </div>
   </section>
 
@@ -252,6 +259,17 @@ document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('clic
 d.querySelector('.close').onclick=()=>d.close();d.querySelector('.prev').onclick=()=>show(i-1);d.querySelector('.next').onclick=()=>show(i+1);
 d.addEventListener('click',e=>{if(e.target===d||e.target.tagName==='FIGURE')d.close()});
 d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});})();
+</script>
+<script>
+(function(){var t=document.getElementById('rtrack');if(!t)return;
+var cards=[].slice.call(t.querySelectorAll('.rcard')),tabs=document.querySelectorAll('.rtabs button');
+function step(){var c=cards.find(function(x){return !x.hidden});return c?c.getBoundingClientRect().width+24:300}
+document.querySelector('.rprev').onclick=function(){t.scrollBy({left:-step(),behavior:'smooth'})};
+document.querySelector('.rnext').onclick=function(){t.scrollBy({left:step(),behavior:'smooth'})};
+tabs.forEach(function(b){b.onclick=function(){tabs.forEach(function(x){x.classList.toggle('on',x===b)});var f=b.dataset.f;
+cards.forEach(function(c){c.hidden=!(f==='all'||c.dataset.src===f)});t.scrollTo({left:0})}});
+tabs.forEach(function(b){var f=b.dataset.f;if(f!=='all'&&!cards.some(function(c){return c.dataset.src===f}))b.hidden=true});
+})();
 </script>
 </body>
 </html>

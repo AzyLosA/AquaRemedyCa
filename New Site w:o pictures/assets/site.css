@@ -209,3 +209,19 @@ footer .fine a{display:inline}
 .brands p{margin:0;font:600 17px/1.6 var(--display)}
 .pitch{font:600 21px/1.4 var(--display);margin:0;max-width:none}
 @media (max-width:760px){.result{padding:24px}.result-nums{grid-template-columns:1fr;gap:20px}.result-nums b{font-size:52px}.compare{grid-template-columns:1fr;gap:24px}.brands{grid-template-columns:1fr;gap:20px}.pitch{font-size:19px}}
+
+/* reviews carousel (Azy 12/21) */
+.rbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.rtabs{display:flex;gap:8px;flex-wrap:wrap}
+.rtabs button{font:500 15px/1 var(--display);padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.rtabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.rnav{display:flex;gap:8px}
+.rnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:20px;cursor:pointer}
+.rnav button:hover,.rtabs button:not(.on):hover{border-color:var(--water)}
+.reviews{display:flex!important;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.reviews::-webkit-scrollbar{display:none}
+.reviews .rcard{flex:0 0 calc((100% - 48px)/3);scroll-snap-align:start}
+.reviews .rcard[hidden]{display:none}
+.rall{margin:20px 0 0;font-size:15px;color:var(--slate)}
+@media (max-width:900px){.reviews .rcard{flex-basis:calc((100% - 24px)/2)}}
+@media (max-width:640px){.reviews .rcard{flex-basis:88%}}
