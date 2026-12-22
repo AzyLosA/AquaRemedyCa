@@ -94,7 +94,7 @@ def page(p):
 <meta property="og:title" content="{esc(p['title'])}">
 <meta property="og:description" content="{esc(p['desc'])}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/images/opt/{hero_f}-1600.webp">
+<meta property="og:image" content="{SITE}/images/opt/{p.get('og',hero_f)}-1600.webp">
 <link rel="stylesheet" href="/assets/site.css?v=8">
 <script type="application/ld+json">{json.dumps(svc_ld)}</script>
 <script type="application/ld+json">{json.dumps(crumbs_ld)}</script>
