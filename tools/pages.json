@@ -1,14 +1,14 @@
 [
  {
   "slug": "softener",
-  "service": "Water softener installation",
-  "title": "Water Softener Installation in Los Angeles | AquaRemedy",
-  "desc": "Water softener installation and service in Los Angeles, Ventura and Orange County. In-home hardness test, smart control valves, clean installs. Call (818) 658-2558.",
+  "service": "Water softeners",
+  "title": "Water Softeners in Los Angeles | AquaRemedy",
+  "desc": "Water softeners and service in Los Angeles, Ventura and Orange County. In-home hardness test, smart control valves. Call (818) 658-2558.",
   "h1": "Water softeners",
   "lead": "A softener removes the calcium and magnesium behind spots, scale and dry skin. It is sized to your measured hardness and your household, and a well-sized softener can run for years with little attention.",
   "hero": [
    "softener3",
-   "Water softener and brine tank on a concrete pad with new copper lines, installed by AquaRemedy"
+   "Water softener and brine tank on a concrete pad with new copper lines"
   ],
   "body": [
    [
@@ -35,7 +35,7 @@
    ],
    [
     "h2",
-    "How we choose and install"
+    "How we choose"
    ],
    [
     "p",
@@ -71,12 +71,12 @@
     "Most households add a bag or two a month. A correctly sized softener with a smart valve uses salt only as needed."
    ],
    [
-    "Can you install a softener outside?",
-    "Yes. Many softeners are installed on a side yard wall next to the main line, and a cover for the control valve is available."
+    "Can a softener go outside?",
+    "Yes. Many softeners sit on a side yard wall next to the main line, and a cover for the control valve is available."
    ],
    [
-    "Do you service softeners you did not install?",
-    "Yes. We work on most brands: control valve problems, resin replacement, leaks and upgrades."
+    "Do you service softeners from other companies?",
+    "Yes. We work with most brands: control valve settings, salt and resin questions, filter and media changes."
    ]
   ],
   "related": [
@@ -92,13 +92,14 @@
     "skin-hair-issues",
     "Dry skin and hair"
    ]
-  ]
+  ],
+  "og": "p-softener-garage-side"
  },
  {
   "slug": "whole-house",
-  "service": "Whole house water filtration installation",
-  "title": "Whole House Water Filter Installation in Los Angeles | AquaRemedy",
-  "desc": "Whole house carbon filtration for chlorine and chloramine in Los Angeles homes. Sized to your flow rate, installed with bypass and drain. Book a water test.",
+  "service": "Whole house water filtration",
+  "title": "Whole House Water Filters in Los Angeles | AquaRemedy",
+  "desc": "Whole house carbon filtration for chlorine and chloramine in Los Angeles homes. Sized to your flow rate, with bypass. Book a water test.",
   "h1": "Whole house filtration",
   "lead": "A whole house filter treats water where it enters the home, so every shower, sink and appliance gets filtered water. In Los Angeles the main job is removing chloramine.",
   "hero": [
@@ -129,7 +130,7 @@
    ],
    [
     "h2",
-    "Sizing and installation"
+    "Sizing"
    ],
    [
     "p",
@@ -175,9 +176,9 @@
  },
  {
   "slug": "ro",
-  "service": "Reverse osmosis drinking water system installation",
+  "service": "Reverse osmosis drinking water systems",
   "title": "Reverse Osmosis Drinking Water Systems in Los Angeles | AquaRemedy",
-  "desc": "Tank and tankless reverse osmosis systems installed under the sink in Los Angeles homes, with options such as remineralization, a leak mat and a leak sensor. Book a water test.",
+  "desc": "Tank and tankless reverse osmosis systems for under the sink in Los Angeles homes, with options such as remineralization, a leak mat and a leak sensor. Book a water test.",
   "h1": "Drinking water systems",
   "lead": "Reverse osmosis at the kitchen sink gives you water for drinking and cooking that is cleaner than bottled, with a dedicated faucet and filters you can change yourself.",
   "hero": [
@@ -211,7 +212,7 @@
    ],
    [
     "p",
-    "Every kitchen is different, so the setup is up to you. Popular options include a leak mat under the system, a remineralization stage for taste, and a leak sensor with automatic shutoff. We go over the options at the visit and install what you choose."
+    "Every kitchen is different, so the setup is up to you. Popular options include a leak mat under the system, a remineralization stage for taste, and a leak sensor with automatic shutoff. We go over the options at the visit, and you choose what you want."
    ],
    [
     "img",
@@ -246,7 +247,7 @@
     "Most systems need pre-filters about once a year and the membrane every few years, depending on your water. Tankless systems show filter life on the faucet or the unit."
    ],
    [
-    "Can I install RO if I rent?",
+    "Can I have RO if I rent?",
     "Often yes. Many systems fit with minimal changes to the cabinet; ask your landlord first."
    ]
   ],
@@ -271,9 +272,9 @@
  },
  {
   "slug": "smart",
-  "service": "Smart leak protection and automatic water shutoff installation",
+  "service": "Smart leak protection and automatic water shutoff",
   "title": "Smart Leak Protection and Water Shutoff Valves in Los Angeles | AquaRemedy",
-  "desc": "DROP smart water systems: leak sensors, automatic shutoff valve, usage tracking and alerts on your phone. Installed in Los Angeles, Ventura and Orange County.",
+  "desc": "DROP smart water systems: leak sensors, automatic shutoff valve, usage tracking and alerts on your phone. Los Angeles, Ventura and Orange County.",
   "h1": "Smart leak protection",
   "lead": "Leak sensors and an automatic shutoff valve close the water when something leaks, and tell you on your phone. It works with your softener and filters as one connected system.",
   "hero": [
@@ -311,11 +312,11 @@
    ],
    [
     "h2",
-    "How we install it"
+    "How it works"
    ],
    [
     "p",
-    "The shutoff valve goes on the main line, and sensors go where leaks are most likely: under sinks, by the water heater, behind the washer. The layout and the number of sensors are up to you."
+    "The shutoff valve sits on the main line, and sensors sit where leaks are most likely: under sinks, by the water heater, behind the washer. The layout and the number of sensors are up to you."
    ]
   ],
   "faq": [
@@ -356,7 +357,7 @@
   "lead": "White spots on glass, crust on shower heads and a water heater that loses efficiency all come from the same thing: calcium and magnesium in the water.",
   "hero": [
    "p-softener-garage",
-   "Water softener and carbon tank installed in a garage corner"
+   "Water softener and carbon tank in a garage corner"
   ],
   "body": [
    [
@@ -394,7 +395,7 @@
    ],
    [
     "p",
-    "A salt-based water softener removes the hardness minerals for the whole house. A test after the install shows the difference in numbers."
+    "A salt-based water softener removes the hardness minerals for the whole house. A test before and after shows the difference in numbers."
    ]
   ],
   "faq": [
@@ -431,7 +432,7 @@
   "lead": "If your tap water smells like a pool or tastes chemical, the cause is usually the disinfectant the utility adds. In much of Los Angeles that is chloramine.",
   "hero": [
    "wholehouse2",
-   "Whole house carbon filter and softener installed together"
+   "Whole house carbon filter and softener side by side"
   ],
   "body": [
    [
@@ -544,7 +545,7 @@
    ],
    [
     "How soon will I notice a difference?",
-    "Usually from the first shower after the install."
+    "Usually from the first shower with treated water."
    ]
   ],
   "related": [

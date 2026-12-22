@@ -120,6 +120,10 @@
    [
     "guides/san-fernando-valley-water",
     "San Fernando Valley water"
+   ],
+   [
+    "guides/santa-monica-water",
+    "Santa Monica water"
    ]
   ]
  },
@@ -134,7 +138,7 @@
   "lead": "Ask ten neighbors in the Valley about their water and you'll hear the same complaints: spots on the glasses, crust on the shower head, a hint of pool. We work out of Sherman Oaks, in the middle of it all, and the reasons are mostly the same from street to street. The supplier is not.",
   "hero": [
    "softener2",
-   "Water softener and filter tanks installed in a garage by AquaRemedy"
+   "Water softener and filter tanks in a garage"
   ],
   "body": [
    [
@@ -322,7 +326,7 @@
   "lead": "Our office is on Ventura Boulevard, so Sherman Oaks is home turf. The calls we get from neighbors here sound alike: spots that won't wipe off, a shower head that clogs, a water heater that gave up early. Here's what's behind them, and how to check your own house.",
   "hero": [
    "p-faucet-brass",
-   "Bronze RO faucet installed next to the kitchen faucet"
+   "Bronze RO faucet next to the kitchen faucet"
   ],
   "service": "Sherman Oaks water guide",
   "body": [
@@ -390,7 +394,7 @@
    ],
    [
     "p",
-    "We also service and repair systems other companies installed, and swap out rental units for owners who would rather own their equipment."
+    "We also service systems from other companies, and help owners who would rather own their equipment than rent it."
    ],
    [
     "h2",
@@ -585,7 +589,7 @@
    ],
    [
     "p",
-    "We also service and repair systems other companies installed, and replace rental units for owners who would rather own their equipment."
+    "We also service systems from other companies, and help owners who would rather own their equipment than rent it."
    ],
    [
     "h2",
@@ -659,6 +663,10 @@
    [
     "guides/studio-city-water",
     "Studio City water"
+   ],
+   [
+    "guides/santa-monica-water",
+    "Santa Monica water"
    ]
   ],
   "sources": [
@@ -694,7 +702,7 @@
   "lead": "Encino sits right next to our Sherman Oaks office, and we work in homes here often. The water in your glass is not the same all year. LADWP blends three sources, and each one arrives with its own hardness.",
   "hero": [
    "p-softener-stone-carbon",
-   "Water softener and carbon filter tank installed side by side against a stone wall"
+   "Water softener and carbon filter tank side by side against a stone wall"
   ],
   "service": "Encino water guide",
   "body": [
@@ -768,7 +776,7 @@
    ],
    [
     "h2",
-    "What we usually install in Encino"
+    "What Encino homes usually choose"
    ],
    [
     "ul",
@@ -782,7 +790,7 @@
    ],
    [
     "p",
-    "We also service and repair systems other companies installed, and replace rental units for owners who would rather own their equipment."
+    "We also service systems from other companies, and help owners who would rather own their equipment than rent it."
    ],
    [
     "h2",
@@ -1079,6 +1087,189 @@
   ]
  },
  {
+  "slug": "santa-monica-water",
+  "dir": "guides",
+  "title": "Santa Monica Water: Two Supplies, Hardness and Chloramine | AquaRemedy",
+  "h1": "Santa Monica softens its own well water. The other half arrives hard",
+  "crumb": "Santa Monica water",
+  "desc": "Santa Monica runs its own water system, not LADWP. City wells are softened to about 6 grains per gallon, while imported water can reach 16. What the reports say about hardness and chloramine, and what to test at home.",
+  "lead": "One neighbor in Santa Monica never sees a spot on the glasses. Another, a mile away, scrubs the kettle every month. Both may be right about their water. The city blends two very different supplies, and the one it pumps itself has already been softened before it reaches the street.",
+  "hero": [
+   "p-softener-garage-front",
+   "Two dark filter and softener tanks with a brine tank and copper lines on a garage wall"
+  ],
+  "service": "Santa Monica water guide",
+  "body": [
+   [
+    "h2",
+    "This is not LADWP water"
+   ],
+   [
+    "p",
+    "Santa Monica is its own city with its own water department. It pumps groundwater from wells in the Santa Monica basin and buys the rest from the Metropolitan Water District, which brings water in from Northern California and the Colorado River. If you moved here from Brentwood or Venice, your old LADWP numbers no longer apply."
+   ],
+   [
+    "p",
+    "How much comes from each side changes. The city's 2025 water quality report says local wells can cover up to 75 percent of the supply. The city's draft 2026 supply assessment shows a different picture for calendar 2025: 4,639 acre-feet from local wells and 6,085 bought from Metropolitan. By that count, a little over half of last year's water was imported."
+   ],
+   [
+    "h2",
+    "Why the wells come out softer"
+   ],
+   [
+    "p",
+    "Most of the city's well water goes through the Arcadia Water Treatment Plant. It takes out iron and manganese, then runs the water through reverse osmosis to remove calcium and magnesium. That is the same process many people have under the kitchen sink, built for a city."
+   ],
+   [
+    "p",
+    "The imported water is treated at Metropolitan's own plants, and hardness there depends on the source. Averages measured in 2024:"
+   ],
+   [
+    "ul",
+    [
+     "City wells after the Arcadia plant: 106 mg/L, about 6.2 grains per gallon (range 92.6 to 134 mg/L)",
+     "Metropolitan's Jensen plant, State Water Project water: 148 mg/L, about 8.7 grains per gallon (range 143 to 153 mg/L)",
+     "Metropolitan's Weymouth plant, which can carry Colorado River water: 272 mg/L, about 15.9 grains per gallon (range 241 to 303 mg/L)"
+    ]
+   ],
+   [
+    "p",
+    "The U.S. Geological Survey calls anything over 180 mg/L very hard, and 61 to 120 moderately hard. Santa Monica can get both. The city's report gives no hardness figure by neighborhood, so the only number that counts is the one at your tap."
+   ],
+   [
+    "h2",
+    "The pool smell"
+   ],
+   [
+    "p",
+    "Santa Monica disinfects with chloramine, a mix of chlorine and ammonia. The city's report puts the 2024 average at 2.0 ppm across the system, with readings from none detected up to 3.5. The federal limit is 4. The water meets the standard, but some people taste it or smell it in a hot shower. A basic carbon cartridge is made for chlorine and lets much of the chloramine through. Catalytic carbon, sized to the flow of the house, is the usual answer."
+   ],
+   [
+    "h2",
+    "A softener here is a question, not a given"
+   ],
+   [
+    "p",
+    "In Burbank the water is hard enough that the choice is easy. In Santa Monica we would test first. If your tap reads around 6 grains and the spots don't bother you, carbon for the chloramine may be all you want. If it reads 12 or more, a softener starts to earn its space, especially with a tankless water heater. Because the blend can shift, a second test in another season is worth the few minutes."
+   ],
+   [
+    "p",
+    "California cities set their own rules on salt-based softeners. Ask the city what applies at your address before you buy one."
+   ],
+   [
+    "h2",
+    "Condos and small kitchens"
+   ],
+   [
+    "p",
+    "Plenty of Santa Monica homes are apartments and condos where nobody can touch the main line. A reverse osmosis system under the kitchen sink still works there. It handles drinking and cooking water, and it reduces chloramine and dissolved minerals at that one faucet. Check the lease or the HOA rules first."
+   ],
+   [
+    "h2",
+    "What to test before you spend money"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total chlorine, which is how chloramine shows up on a test",
+     "Total dissolved solids and pH",
+     "Static water pressure. The California Plumbing Code calls for a pressure regulator above 80 psi"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Who supplies water in Santa Monica?",
+    "The City of Santa Monica, through its own water division. It combines local groundwater with water bought from the Metropolitan Water District. LADWP does not serve the city."
+   ],
+   [
+    "Is Santa Monica water hard?",
+    "It depends on the blend. In 2024 the city's treated well water averaged 106 mg/L, about 6 grains per gallon. Imported water averaged 148 mg/L from the Jensen plant and 272 mg/L, about 16 grains, from the Weymouth plant."
+   ],
+   [
+    "Does Santa Monica use chloramine?",
+    "Yes. The city's 2025 report lists a 2024 average of 2.0 ppm, with a federal limit of 4. Catalytic carbon or reverse osmosis reduces it."
+   ],
+   [
+    "Do I need a water softener in Santa Monica?",
+    "Test first. Some homes get water the city has already softened, and others get a harder imported blend. The reading at your tap decides it."
+   ],
+   [
+    "Does AquaRemedy work in Santa Monica?",
+    "Yes. We test water at homes in Santa Monica and across Los Angeles, Ventura and Orange counties. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water"
+   ],
+   [
+    "guides/burbank-water",
+    "Burbank water"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/tank-vs-tankless-ro",
+    "Tank or tankless RO"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "City of Santa Monica 2025 water quality report (PDF, 2024 data)",
+    "https://www.santamonica.gov/media/Document%20Library/Topic%20Explainers/Water%20Quality%20Report%202025.pdf"
+   ],
+   [
+    "City of Santa Monica draft 2026 annual water shortage assessment (PDF)",
+    "https://www.santamonica.gov/media/Public%20Works/Water%20Resources/Draft%202026%20Annual%20Water%20Shortage%20Assessment%20Report%20%282%29.pdf"
+   ],
+   [
+    "Metropolitan Water District 2025 water quality report (PDF, 2024 data)",
+    "https://www-admin.mwdh2o.com/media/lkmlwtfh/mwd_awqr_2025_screen.pdf"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
   "slug": "chloramine-los-angeles",
   "dir": "guides",
   "title": "Chloramine in Los Angeles Tap Water: Why Filters Miss It and How to Remove It | AquaRemedy",
@@ -1088,7 +1279,7 @@
   "lead": "Most Los Angeles homes get water treated with chloramine, not plain chlorine. It is safe to drink. It is also the usual reason a glass of tap water smells faintly like a swimming pool, and the reason so many filters don't seem to help.",
   "hero": [
    "wholehouse3",
-   "Whole house catalytic carbon filter and softener installed by AquaRemedy in Los Angeles"
+   "Whole house catalytic carbon filter and softener in a Los Angeles home"
   ],
   "service": "Chloramine guide",
   "body": [
@@ -1130,7 +1321,7 @@
      "A sediment pre-filter first, so the carbon bed stays clean",
      "A tank of catalytic coconut carbon: 1 cubic foot for most homes, 1.5 cubic feet for large homes or large systems",
      "An upflow design with no backwash, so no drain line, no electricity and no wasted water",
-     "Installed ahead of the softener, so the softener resin gets water without chloramine too",
+     "Placed ahead of the softener, so the softener resin gets water without chloramine too",
      "A bypass valve, so the tank can be serviced without shutting off the house"
     ]
    ],
@@ -1217,6 +1408,10 @@
    [
     "guides/softener-vs-salt-free",
     "Softener or salt-free?"
+   ],
+   [
+    "guides/santa-monica-water",
+    "Santa Monica water"
    ]
   ],
   "sources": [
@@ -1333,7 +1528,7 @@
   "slug": "tank-vs-tankless-ro",
   "service": "Tank vs tankless reverse osmosis guide",
   "title": "Tank vs Tankless Reverse Osmosis: What Changes Under Your Sink | AquaRemedy",
-  "desc": "How tank and tankless reverse osmosis drinking water systems compare on space, flow, waste water, power, upkeep and price, from an installer in Los Angeles.",
+  "desc": "How tank and tankless reverse osmosis drinking water systems compare on space, flow, waste water, power, upkeep and price, from a water treatment team in Los Angeles.",
   "h1": "Tank or tankless RO: what changes under your sink",
   "crumb": "Tank or tankless RO",
   "lead": "Open the cabinet under a kitchen sink with an older RO system and the first thing you see is the tank. The water a tankless system makes is the same kind. What changes is how it is stored and delivered, how much room it takes and how much water goes down the drain.",
@@ -1498,13 +1693,13 @@
   "slug": "service-area",
   "service": "AquaRemedy service area",
   "title": "Service Area: Los Angeles, Ventura and Orange County | AquaRemedy",
-  "desc": "AquaRemedy installs and services water softeners, filtration and RO systems across Los Angeles County, the San Fernando Valley, Ventura County and Orange County.",
+  "desc": "AquaRemedy tests water and helps homeowners choose water softeners, filtration and RO systems across Los Angeles County, the San Fernando Valley, Ventura County and Orange County.",
   "h1": "From Sherman Oaks to Orange County: where we work",
   "crumb": "Where we work",
   "lead": "We're based on Ventura Boulevard in Sherman Oaks, and our vans cover Los Angeles, Ventura and Orange counties, for homes and for businesses.",
   "hero": [
    "p-ro-chiller-hot",
-   "Tankless RO, water chiller and instant hot tank installed by AquaRemedy"
+   "Tankless RO, water chiller and instant hot tank under a kitchen sink"
   ],
   "body": [
    [
@@ -1546,7 +1741,7 @@
     "Yes: offices, restaurants, coffee shops, car washes and laundries."
    ],
    [
-    "Do you install in apartments and condos?",
+    "Do you work with apartments and condos?",
     "Yes. Drinking water systems and leak protection work well in apartments. Whole house systems depend on where the main line is."
    ]
   ],
@@ -1582,6 +1777,10 @@
    [
     "guides/studio-city-water",
     "Studio City water"
+   ],
+   [
+    "guides/santa-monica-water",
+    "Santa Monica water"
    ]
   ]
  }
