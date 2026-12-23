@@ -23,6 +23,7 @@
 - [Encino's water changes with the blend. Here's what LADWP measured](https://aquaremedyca.com/guides/encino-water): LADWP supply, 2025 report hardness by Valley supply point (103-140 mg/L avg, about 6-8 gpg), chloramine 1.7 mg/L city-wide, TDS/pH/sodium, Encino Reservoir and microfiltration plant, hillside pressure, what homes usually choose, what to test (sourced)
 - [Spots on the shower glass in Studio City? Blame the blend, not your cleaner](https://aquaremedyca.com/guides/studio-city-water): LADWP supply (Studio City is in LADWP's San Fernando Valley communities), 2025 report hardness by Valley supply point (103-140 mg/L avg, about 6-8 gpg), chloramine 1.7 mg/L city-wide, TDS/pH/sodium, hillside pressure south of Ventura Boulevard and the 80 psi PRV rule, what homes usually choose, what to test (sourced)
 - [Santa Monica softens its own well water. The other half arrives hard](https://aquaremedyca.com/guides/santa-monica-water): City of Santa Monica supply (not LADWP), local wells softened by reverse osmosis at the Arcadia plant (106 mg/L avg, about 6 gpg) and imported Metropolitan water (148-272 mg/L avg, about 9-16 gpg, 2024 data), local vs imported share, chloramine 2.0 ppm average, when a softener makes sense, condos, what to test (sourced)
+- [Orange County water is hard. In Irvine, the usual fix is off the table](https://aquaremedyca.com/guides/orange-county-water): who supplies north and south Orange County, 2025 hardness averages for Huntington Beach (about 10 gpg), Irvine Ranch (12.5-17.1), Moulton Niguel (15.45) and the City of Orange (18), Irvine Ranch Water District prohibition of self-regenerating salt softeners and the alternatives, chloramine by source, what to test (sourced)
 - [That pool smell in your tap water is chloramine. Here's how to get it out](https://aquaremedyca.com/guides/chloramine-los-angeles): who uses chloramine (LADWP, Burbank), why chlorine carbon filters miss it, whole house catalytic carbon (sizing, upflow no backwash, before the softener, media life), RO for drinking, aquariums and dialysis (EPA sources)
 - [Softener or salt-free? They don't do the same job](https://aquaremedyca.com/guides/softener-vs-salt-free)
 - [Tank or tankless RO: what changes under your sink](https://aquaremedyca.com/guides/tank-vs-tankless-ro)
@@ -31,7 +32,7 @@
 
 ## Facts
 - Every recommendation starts with an in-home water test: hardness, chlorine/chloramine, pH, TDS, pressure.
-- Authorized dealer: Chandler Systems, DROP, Brio. Works with most brands. Services most brands of softeners, filters and RO systems. Budget models to smart systems.
+- Authorized dealer: Chandler Systems, DROP, Brio. Works with most brands. Budget models to smart systems.
 - Not tied to one brand: equipment is chosen for the home and the budget. A correctly sized system can test at zero (or near zero) hardness, chlorine and chloramine whatever the brand; a test before and after shows it.
 - Residential and commercial (offices, restaurants, coffee shops, car washes, laundries).
 - Booking: https://online-booking.workiz.com/?ac=44762d12f9fe8ab3c8d2fd078a03f3ecd911e3251755bb690c6f842ab5299fee

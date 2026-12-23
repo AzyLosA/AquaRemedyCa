@@ -1240,6 +1240,10 @@
    [
     "guides/service-area",
     "Where we work"
+   ],
+   [
+    "guides/orange-county-water",
+    "Orange County water"
    ]
   ],
   "sources": [
@@ -1262,6 +1266,204 @@
    [
     "US EPA: chloramines in drinking water",
     "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "orange-county-water",
+  "dir": "guides",
+  "title": "Orange County Water: Hardness by City and the Irvine Softener Rule | AquaRemedy",
+  "h1": "Orange County water is hard. In Irvine, the usual fix is off the table",
+  "crumb": "Orange County water",
+  "desc": "Hardness in Irvine, Huntington Beach, Orange and south Orange County from the utilities' own 2025 test results, why the Irvine Ranch Water District prohibits salt softeners, and what to test at home.",
+  "lead": "A family moves from Huntington Beach to Irvine, a short drive up the freeway, and wants the same water softener in the new garage. The water is harder than it was at the old house. But the new water district doesn't allow that kind of softener. In Orange County, the name on the water bill matters as much as the test strip.",
+  "hero": [
+   "problem-hard-water-1",
+   "Hand holding a kitchen sprayer with white hard water scale around the nozzles"
+  ],
+  "service": "Orange County water guide",
+  "body": [
+   [
+    "h2",
+    "North pumps, south imports"
+   ],
+   [
+    "p",
+    "Much of north and central Orange County sits on top of a large groundwater basin. The Orange County Water District manages it and says it supports a reliable supply for 2.5 million people. Cities there pump from the basin and buy the rest from the Metropolitan Water District, which brings water from Northern California and the Colorado River."
+   ],
+   [
+    "p",
+    "Drive south and the wells mostly drop out of the picture. The Municipal Water District of Orange County's 2025-26 table lists Westminster at 100 percent local water and the Laguna Beach County Water District at 100 percent imported. Moulton Niguel, which serves Laguna Niguel, Aliso Viejo and parts of the cities around them, says all of its drinking water is imported."
+   ],
+   [
+    "h2",
+    "How hard, city by city"
+   ],
+   [
+    "p",
+    "These are 2025 averages from each utility's own report, in milligrams per liter and in grains per gallon, the unit softeners are sized in:"
+   ],
+   [
+    "ul",
+    [
+     "Huntington Beach, city wells: 162 mg/L, about 10 grains. Wells supplied 85 percent of the city's water in 2025",
+     "Irvine Ranch Water District, treated groundwater: 214 mg/L, 12.5 grains",
+     "Metropolitan imported water, as listed by Huntington Beach, Irvine Ranch and Moulton Niguel: 236 mg/L, 13.8 grains",
+     "Moulton Niguel, across the district: 15.45 grains",
+     "Irvine Ranch, treated surface water: 293 mg/L, 17.1 grains",
+     "City of Orange: 300 mg/L, 18 grains, with readings from 130 to 380 mg/L"
+    ]
+   ],
+   [
+    "p",
+    "The U.S. Geological Survey calls 121 to 180 mg/L hard and anything above that very hard. Everything on this list except the Huntington Beach wells lands in the top group. Irvine Ranch blends its sources, and the blend changes, so two Irvine homes can test differently."
+   ],
+   [
+    "h2",
+    "The Irvine rule"
+   ],
+   [
+    "p",
+    "The Irvine Ranch Water District covers all of Irvine, most of Lake Forest and parts of Newport Beach, Tustin, Costa Mesa and Orange. Its home water treatment handout is direct: self-regenerating water softeners are prohibited in its service area. Those are the common kind, with a salt tank that rinses itself and sends brine down the drain."
+   ],
+   [
+    "p",
+    "The reason is recycled water. The district cleans wastewater and uses it again, and the handout says salty brine can damage its recycling plants and pipes."
+   ],
+   [
+    "p",
+    "So check who sends your water bill before you shop. If it is Irvine Ranch, call the district and ask what it accepts at your address. If it is another utility, ask the same question there. We have not found one list that covers every Orange County city, and rules change."
+   ],
+   [
+    "h2",
+    "What is left if you can't have a salt tank"
+   ],
+   [
+    "p",
+    "A salt-free conditioner uses no salt and makes no brine. It cuts down on new scale in a water heater, but the water stays hard, so the spots on the glass stay too. For drinking and cooking, reverse osmosis at the kitchen sink takes out most of the dissolved minerals at that one faucet. Neither one feels like soft water in the shower. It is better to know that before you pay for it."
+   ],
+   [
+    "h2",
+    "The pool smell depends on the source"
+   ],
+   [
+    "p",
+    "Metropolitan treats its imported water with chloramine, a mix of chlorine and ammonia. Moulton Niguel measured an average of 2.24 mg/L in its pipes in 2025, against a federal limit of 4. Irvine Ranch uses chloramine as well. In the City of Orange, chloraminated water makes up only about 15 to 25 percent of the supply."
+   ],
+   [
+    "p",
+    "That changes which carbon you want. Carbon made for chlorine lets much of the chloramine through, and catalytic carbon is built for it. Your utility can tell you which disinfectant reaches your street."
+   ],
+   [
+    "h2",
+    "What to test before you spend money"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total chlorine and free chlorine. The gap between them points to chloramine",
+     "Total dissolved solids and pH",
+     "Static water pressure. The California Plumbing Code calls for a pressure regulator above 80 psi"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Is Orange County water hard?",
+    "Yes, in every report we checked. The 2025 averages run from about 10 grains per gallon in Huntington Beach's wells to about 18 in the City of Orange."
+   ],
+   [
+    "Are water softeners banned in Irvine?",
+    "The Irvine Ranch Water District, which serves Irvine, says self-regenerating softeners are prohibited in its service area. Those are the ones that rinse themselves with salt brine. Ask the district what it accepts before you buy anything."
+   ],
+   [
+    "Is the rule the same in the rest of Orange County?",
+    "Not necessarily. Each water or sewer agency sets its own rules. Look at the name on your water bill and ask that agency."
+   ],
+   [
+    "Does Orange County water have chloramine?",
+    "Imported Metropolitan water does, and so does water from Irvine Ranch and Moulton Niguel. Cities that rely mostly on wells can have less of it. The City of Orange puts it at about 15 to 25 percent of its supply."
+   ],
+   [
+    "Does AquaRemedy work in Orange County?",
+    "Yes. We test water at homes and businesses across Orange County, and in Los Angeles and Ventura counties. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/tank-vs-tankless-ro",
+    "Tank or tankless RO"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "guides/santa-monica-water",
+    "Santa Monica water"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Irvine Ranch Water District 2026 water quality report (PDF, 2025 data)",
+    "https://www.irwd.com/images/pdf/water-quality/2026-Water-Quality-Report.pdf"
+   ],
+   [
+    "Irvine Ranch Water District: home water treatment handout (PDF)",
+    "https://www.irwd.com/images/pdf/save-water/2023/home_water_treatment_trifold_011223.pdf"
+   ],
+   [
+    "City of Huntington Beach 2026 water quality report (PDF, 2025 data)",
+    "https://cms3.revize.com/revize/huntingtonbeachca/Documents/Departments/Utilities/Drinking%20Water%20Quality/Huntington%20Beach%20CCR%202026%20(1).pdf"
+   ],
+   [
+    "City of Orange water quality report (PDF, 2025 data)",
+    "https://www.cityoforange.org/home/showpublisheddocument/6723/639149478169830000"
+   ],
+   [
+    "Moulton Niguel Water District 2025 water quality report (PDF)",
+    "https://www.mnwd.com/wp-content/uploads/2025WQR.pdf"
+   ],
+   [
+    "Municipal Water District of Orange County: water supply sources",
+    "https://www.mwdoc.com/your-water/orange-county-water-supply-sources/"
+   ],
+   [
+    "Orange County Water District",
+    "https://ocwd.com/"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
    ],
    [
     "California Plumbing Code §608.2, excessive water pressure",
@@ -1412,6 +1614,10 @@
    [
     "guides/santa-monica-water",
     "Santa Monica water"
+   ],
+   [
+    "guides/orange-county-water",
+    "Orange County water"
    ]
   ],
   "sources": [
@@ -1520,6 +1726,10 @@
    [
     "guides/los-angeles-water",
     "Los Angeles tap water"
+   ],
+   [
+    "guides/orange-county-water",
+    "Orange County water"
    ]
   ]
  },
@@ -1781,6 +1991,10 @@
    [
     "guides/santa-monica-water",
     "Santa Monica water"
+   ],
+   [
+    "guides/orange-county-water",
+    "Orange County water"
    ]
   ]
  }

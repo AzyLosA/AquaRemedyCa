@@ -27,13 +27,13 @@ p-softener-copper-wall,portrait,561x800,/equipment/softener
 p-softener-corner,portrait,548x800,/guides/softener-vs-salt-free
 p-softener-drop-blue,portrait,516x770,/
 p-softener-garage,portrait,391x800,/equipment/hard-water-scale
-p-softener-garage-front,landscape,800x702,/
+p-softener-garage-front,landscape,800x702,/guides/santa-monica-water /
 p-softener-garage-side,portrait,391x800,/equipment/softener
 p-softener-stone-carbon,portrait,361x800,/guides/encino-water /
 p-softener-stone-side,portrait,333x800,/guides/studio-city-water
 p-stainless-garage,portrait,357x660,/
 p-wholehouse-garage-front,portrait,560x800,/equipment/whole-house
-problem-hard-water-1,landscape,800x500,
+problem-hard-water-1,landscape,800x500,/guides/orange-county-water
 problem-hard-water-2,landscape,800x500,
 prod-brio-aquus-2,landscape,800x800,/equipment/p/brio-aquus
 prod-brio-aquus-3,landscape,800x800,/equipment/p/brio-aquus
