@@ -1430,6 +1430,10 @@
    [
     "guides/service-area",
     "Where we work"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
    ]
   ],
   "sources": [
@@ -1730,6 +1734,200 @@
    [
     "guides/orange-county-water",
     "Orange County water"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ]
+  ]
+ },
+ {
+  "slug": "water-softener-rules",
+  "dir": "guides",
+  "title": "Where Salt Water Softeners Are Banned Near Los Angeles | AquaRemedy",
+  "h1": "Your neighbor's water softener may be illegal at your address",
+  "crumb": "Where softeners are banned",
+  "desc": "Santa Clarita, Newhall Ranch, Irvine, Santa Paula, Fillmore and Piru restrict salt water softeners. What each agency says, which systems it still accepts, and who to call before you buy.",
+  "lead": "The shower head is crusted white, and the hardware store has a softener on sale. In Santa Clarita, buying it is the start of a problem. The sanitation district there has prohibited new automatic softeners since 2003.",
+  "hero": [
+   "problem-hard-water-2",
+   "Shower head with thick white hard water scale around the nozzles"
+  ],
+  "service": "Water softener rules guide",
+  "body": [
+   [
+    "h2",
+    "It's about the drain, not the tap"
+   ],
+   [
+    "p",
+    "Nobody is against soft water. The trouble is what happens at night, when the softener rinses itself. A standard softener cleans its resin with salt brine and sends that brine down the drain. The sewer carries it to a treatment plant, and ordinary treatment doesn't take the salt out."
+   ],
+   [
+    "p",
+    "In the Santa Clara River valley, the treated water goes back to the river, and farms downstream use it. In Irvine, the water district cleans wastewater and uses it again. In both places the salt is easier to keep out than to take out later. California law allows that: a local agency can limit or prohibit softeners that drain to the sewer, once it has made the required findings and passed an ordinance."
+   ],
+   [
+    "p",
+    "The rules use a clumsy name for these machines: automatic, or self-regenerating, water softeners. If yours plugs into the wall and has a tank you fill with salt, that's the one they mean."
+   ],
+   [
+    "h2",
+    "Where we found a rule"
+   ],
+   [
+    "ul",
+    [
+     "Santa Clarita Valley: installing an automatic softener has been prohibited since March 27, 2003. Voters went further with Measure S in November 2008, and existing home units had to be out by June 30, 2009. The district says more than 8,000 have been removed",
+     "Newhall Ranch: the newest one. In August 2026 its sanitation district proposed a ban on new and existing home units, and the Los Angeles County Sanitation Districts have since announced that the ordinance passed. Ask them for the effective date",
+     "Irvine Ranch Water District: self-regenerating softeners are prohibited in its service area, which is all of Irvine, most of Lake Forest and parts of Newport Beach, Tustin, Costa Mesa and Orange",
+     "Santa Paula: the city code makes it unlawful to install or replace a self-regenerating softener in a home. The ordinance dates from 2006, and the city reminded residents of it in its May 2025 newsletter",
+     "Fillmore: new self-regenerating softeners have been prohibited since 2004, according to the regional water board",
+     "Piru: a 2015 regional salt plan lists a Ventura County Waterworks District 16 ordinance that prohibits these softeners from draining to the sewer"
+    ]
+   ],
+   [
+    "p",
+    "This is what we could confirm in public documents in December 2026. It is not a complete list. We didn't find a similar rule for homes in the City of Los Angeles, but not finding one isn't the same as a yes in writing from the city."
+   ],
+   [
+    "h2",
+    "Who to call"
+   ],
+   [
+    "p",
+    "Look for the agency that takes your wastewater. Sometimes that is the city, sometimes a sanitation district, and it may not be the name on your water bill. Ask one question: can a home at this address have a self-regenerating softener that drains to the sewer? Get the answer by email if you can."
+   ],
+   [
+    "p",
+    "If you just bought a house in the Santa Clarita Valley and found a softener in the garage, the Sanitation District runs a free removal program for homes it serves. The softener has to be yours, not a rental. Its line is 877-CUT-SALT."
+   ],
+   [
+    "h2",
+    "What you can have instead"
+   ],
+   [
+    "ul",
+    [
+     "A portable exchange tank. A service company swaps the tank and rinses it at its own plant, so no brine goes down your drain. The Santa Clarita district says these are legal there. This is the option that still gives you soft water in the shower",
+     "A salt-free conditioner. No salt and no drain. It cuts down on new scale, but the water stays hard and the spots stay on the glass",
+     "Reverse osmosis at the kitchen sink. It takes out most of the dissolved minerals at one faucet",
+     "Whole house carbon. It handles chlorine or chloramine and the smell, and does nothing for hardness"
+    ]
+   ],
+   [
+    "p",
+    "Watch out for the potassium answer. Some sellers suggest pouring potassium chloride into a regular softener instead of salt. The Santa Clarita district says that doesn't solve the problem, because the chloride is still there. Santa Paula's newsletter, a short drive down Highway 126, lists potassium softeners among the alternatives. Same bag, two answers. That's why the phone call comes first."
+   ],
+   [
+    "h2",
+    "Test before you decide"
+   ],
+   [
+    "p",
+    "A hardness test tells you how much there is to fix. If your water is only moderately hard, a conditioner or a filter at the sink may be all you want. If it's very hard, you'll know what you are giving up without a softener, and whether an exchange tank is worth the regular visits."
+   ]
+  ],
+  "faq": [
+   [
+    "Are water softeners banned in California?",
+    "Not statewide. California lets local agencies limit or prohibit softeners that drain salt brine to the sewer, so the answer changes from one town to the next."
+   ],
+   [
+    "Can I have a water softener in Santa Clarita?",
+    "Not an automatic one that rinses itself with salt. The Santa Clarita Valley Sanitation District accepts portable exchange tanks and non-salt systems."
+   ],
+   [
+    "Are water softeners allowed in the City of Los Angeles?",
+    "We didn't find a citywide ban on home softeners in the documents we checked in December 2026. Rules change, so ask the city before you buy."
+   ],
+   [
+    "Does a salt-free conditioner break these rules?",
+    "The bans we read are aimed at softeners that send brine to the sewer. A salt-free conditioner makes no brine. The Santa Clarita Valley district lists non-salt units among the systems it accepts."
+   ],
+   [
+    "Does AquaRemedy work in these areas?",
+    "We work across Los Angeles, Ventura and Orange counties. We test the water first, then talk about systems your local agency accepts."
+   ]
+  ],
+  "related": [
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/orange-county-water",
+    "Orange County water"
+   ],
+   [
+    "guides/tank-vs-tankless-ro",
+    "Tank or tankless RO"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "hard-water-scale",
+    "Hard water and scale"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Los Angeles County Sanitation Districts: automatic water softeners in the Santa Clarita Valley",
+    "https://www.lacsd.org/services/wastewater-programs-permits/automatic-water-softeners-in-the-scv"
+   ],
+   [
+    "Los Angeles County Sanitation Districts: softener questions from residents",
+    "https://www.lacsd.org/services/wastewater-programs-permits/faqs-for-residents"
+   ],
+   [
+    "Los Angeles County Sanitation Districts: free removal program",
+    "https://www.lacsd.org/services/wastewater-programs-permits/free-removal-program"
+   ],
+   [
+    "Los Angeles County Sanitation Districts news: ordinance passes for Newhall Ranch",
+    "https://www.lacsd.org/Home/Components/News/News/181"
+   ],
+   [
+    "The Signal: Newhall Ranch Sanitation District proposes water softener ban (August 2026)",
+    "https://signalscv.com/2026/08/newhall-ranch-sanitation-district-proposes-water-softener-ban/"
+   ],
+   [
+    "Irvine Ranch Water District: home water treatment handout (PDF)",
+    "https://www.irwd.com/images/pdf/save-water/2023/home_water_treatment_trifold_011223.pdf"
+   ],
+   [
+    "City of Santa Paula: brine discharging water softener program (PDF)",
+    "https://spcity.org/DocumentCenter/View/719/Brine-Discharging-Water-Softener-and-Incentive-Program-Application-PDF"
+   ],
+   [
+    "City of Santa Paula newsletter, May 2025",
+    "https://myemail.constantcontact.com/Your-Santa-Paula-Connection---City-Newsletter.html?soid=1141336328634&aid=yHi_qPrJh0g"
+   ],
+   [
+    "Los Angeles Regional Water Quality Control Board: Santa Paula order, 2017 (PDF)",
+    "https://www.waterboards.ca.gov/losangeles/board_decisions/tentative_orders/individual/non-npdes/Santa%20Paula%20WRF/5_Tentative%20CDO%20SPWRF%202017-09-01.pdf"
+   ],
+   [
+    "Los Angeles Regional Water Quality Control Board: Fillmore order (PDF)",
+    "https://waterboards.ca.gov/rwqcb4/board_decisions/tentative_orders/individual/non-npdes/Fillmore_Water_Recycling_Plant/3_fillmore_revised_tentative_order.pdf"
+   ],
+   [
+    "Lower Santa Clara River Salt and Nutrient Management Plan, 2015 (PDF)",
+    "https://www.waterboards.ca.gov/losangeles/water_issues/programs/salt_and_nutrient_management/docs/lscr/4_FinalLSCRSNMPSED-July2015_pg377-504.pdf"
+   ],
+   [
+    "California Health and Safety Code, sections 116775 to 116795",
+    "https://law.justia.com/codes/california/2010/hsc/116775-116795.html"
    ]
   ]
  },
@@ -1995,6 +2193,10 @@
    [
     "guides/orange-county-water",
     "Orange County water"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
    ]
   ]
  }
