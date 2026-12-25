@@ -124,6 +124,10 @@
    [
     "guides/santa-monica-water",
     "Santa Monica water"
+   ],
+   [
+    "guides/glendale-water",
+    "Glendale water"
    ]
   ]
  },
@@ -279,6 +283,10 @@
    [
     "guides/studio-city-water",
     "Studio City water"
+   ],
+   [
+    "guides/glendale-water",
+    "Glendale water"
    ]
   ],
   "sources": [
@@ -667,6 +675,10 @@
    [
     "guides/santa-monica-water",
     "Santa Monica water"
+   ],
+   [
+    "guides/glendale-water",
+    "Glendale water"
    ]
   ],
   "sources": [
@@ -685,6 +697,218 @@
    [
     "US EPA: chloramines in drinking water",
     "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "glendale-water",
+  "dir": "guides",
+  "title": "Glendale, CA Water: Hardness by Source, Chlorine and What to Test | AquaRemedy",
+  "h1": "Glendale drinks from two taps, and the local one is the harder of the two",
+  "crumb": "Glendale water",
+  "desc": "Glendale Water & Power blends imported water with local wells. Its report puts hardness anywhere from 8.7 to 20.5 grains per gallon, depending on the source. What that means at home and what to test.",
+  "lead": "Wipe down a glass shower door in Glendale on Sunday and the spots are back by Wednesday. The city's own numbers explain it. Every source feeding Glendale's pipes is hard to some degree, and the water pumped from under the city is harder than anything it buys.",
+  "hero": [
+   "p-sediment-gauge",
+   "Pressure gauge on a stainless steel sediment filter next to copper water lines"
+  ],
+  "service": "Glendale water guide",
+  "body": [
+   [
+    "h2",
+    "Who sends you the water bill"
+   ],
+   [
+    "p",
+    "Glendale Water & Power, the city's own utility. LADWP numbers don't apply here, even if the house across the street has a Los Angeles address."
+   ],
+   [
+    "p",
+    "In 2024 the city bought 14,021 acre-feet from the Metropolitan Water District, which brings water in from the Colorado River and Northern California. It pumped another 7,338 from the San Fernando and Verdugo basins below the city. Leave out the recycled water, which is never used for drinking, and about 66 percent of the supply was imported."
+   ],
+   [
+    "h2",
+    "Four sources, four kinds of hard"
+   ],
+   [
+    "p",
+    "The utility's 2024 report lists hardness separately for each source. We converted the averages to grains per gallon, the unit used to size a softener:"
+   ],
+   [
+    "ul",
+    [
+     "Metropolitan's Jensen plant: 148 mg/L, about 8.7 grains",
+     "Metropolitan's Weymouth plant: 272 mg/L, about 15.9 grains",
+     "Glendale's own treatment plant, fed by local groundwater: 350 mg/L, about 20.5 grains",
+     "Two Glorietta wells in the Verdugo basin: 488 and 535 mg/L, about 28.5 and 31.3 grains. Both were shut off on April 12, 2024"
+    ]
+   ],
+   [
+    "p",
+    "On the U.S. Geological Survey scale, very hard starts just above 180 mg/L. Only the Jensen water falls below that line, and it still counts as hard."
+   ],
+   [
+    "p",
+    "The report doesn't say which neighborhood gets which water, and local groundwater is blended with the imported supply. So nobody can read your number off a map. An older page on the city's site mentions an average of over 12 grains, but that figure is from 2008."
+   ],
+   [
+    "h2",
+    "Careful with the other Glendale"
+   ],
+   [
+    "p",
+    "Search for Glendale water hardness and some of what comes up is about Glendale, Arizona, a different city on a different supply. Check that the page says California before you size anything by it."
+   ],
+   [
+    "h2",
+    "Chlorine, chloramine and the smell in the shower"
+   ],
+   [
+    "p",
+    "Glendale says it uses both chlorine and chloramines to protect the water on its way to you. Total chlorine averaged 1.25 ppm across the system in 2024, with readings from zero to 3.1. If the smell bothers you, ask for a test of total and free chlorine. The gap between the two is mostly chloramine, and it takes catalytic carbon, not a basic cartridge, to deal with it."
+   ],
+   [
+    "h2",
+    "The wells that were shut off"
+   ],
+   [
+    "p",
+    "Glendale tested its Verdugo basin wells for PFAS with a more sensitive method in April 2024, and the two Glorietta wells went out of service that month. They had shown PFOA at 11 and 13 parts per trillion. In water from the Glendale treatment plant, PFOA averaged 0.2 and PFOS was not detected."
+   ],
+   [
+    "p",
+    "Chromium-6 is the other name longtime residents know. The treatment plant averaged 5.1 parts per billion in 2024, measured before the water is mixed with the imported supply. California's limit is 10."
+   ],
+   [
+    "p",
+    "The city says its water meets state and federal standards and that nobody needs a home system for safety. Some people still want an extra step for the water they drink. The EPA lists reverse osmosis among the filter types that can reduce PFAS. Look for a unit certified for it."
+   ],
+   [
+    "h2",
+    "What makes sense in a Glendale house"
+   ],
+   [
+    "p",
+    "Start with the number at your tap. At 15 grains or more, a softener has real work to do, and a tankless water heater will feel the difference first. Closer to 8 or 9, it comes down to how much the spots bother you."
+   ],
+   [
+    "p",
+    "Carbon for the chlorine smell is a separate decision, and so is reverse osmosis at the kitchen sink. The city's hardness page is fair about the downsides of a softener too: it adds some sodium, it needs salt, and the brine goes to the sewer. Ask the city about current rules before buying a salt-based one."
+   ],
+   [
+    "h2",
+    "What to test"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total and free chlorine",
+     "Total dissolved solids and pH",
+     "Static water pressure. The California Plumbing Code calls for a regulator above 80 psi"
+    ]
+   ],
+   [
+    "p",
+    "The figures here cover 2024. Glendale published a newer report, with 2025 data, in July 2026. Compare it before you make a decision based on a tenth of a grain."
+   ]
+  ],
+  "faq": [
+   [
+    "Is Glendale, California water hard?",
+    "Yes. Glendale Water & Power's 2024 report lists average hardness of 148 mg/L (8.7 grains per gallon) and 272 mg/L (15.9 grains) for imported water, and 350 mg/L (20.5 grains) for the city's own treatment plant. The blend at your tap needs a test."
+   ],
+   [
+    "Does LADWP serve Glendale?",
+    "No. Glendale Water & Power is the city's own utility. It buys most of its water from the Metropolitan Water District and pumps the rest from local wells."
+   ],
+   [
+    "Does Glendale water have chloramine?",
+    "The city says it uses both chlorine and chloramines. Total chlorine averaged 1.25 ppm in 2024."
+   ],
+   [
+    "Is Glendale tap water safe to drink?",
+    "The city says it meets state and federal standards and that a home treatment system isn't necessary for safety. Softeners and filters are about scale, taste and smell."
+   ],
+   [
+    "Does AquaRemedy work in Glendale?",
+    "Yes. We test water at homes in Glendale and across Los Angeles, Ventura and Orange counties. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/burbank-water",
+    "Burbank water"
+   ],
+   [
+    "guides/san-fernando-valley-water",
+    "San Fernando Valley water"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Glendale Water & Power: 2024 water quality report (PDF)",
+    "https://www.glendaleca.gov/home/showpublisheddocument/79182/638865444792570000"
+   ],
+   [
+    "Glendale Water & Power: water hardness",
+    "https://glendaleca.gov/government/departments/glendale-water-and-power/about-your-water/water-hardness"
+   ],
+   [
+    "City of Glendale: new water quality report available (July 2026)",
+    "https://www.glendaleca.gov/Home/Components/News/News/9629/16"
+   ],
+   [
+    "California State Water Board: chromium-6 limit (2024)",
+    "https://www.waterboards.ca.gov/press_room/press_releases/2024/pr-cr6-mcl-adoption.html"
+   ],
+   [
+    "US EPA: water filters that reduce PFAS (PDF)",
+    "https://www.epa.gov/system/files/documents/2024-04/water-filter-fact-sheet.pdf"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
    ],
    [
     "California Plumbing Code §608.2, excessive water pressure",
@@ -2197,6 +2421,10 @@
    [
     "guides/water-softener-rules",
     "Where softeners are banned"
+   ],
+   [
+    "guides/glendale-water",
+    "Glendale water"
    ]
   ]
  }
