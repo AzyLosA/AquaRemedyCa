@@ -128,6 +128,10 @@
    [
     "guides/glendale-water",
     "Glendale water"
+   ],
+   [
+    "guides/pasadena-water",
+    "Pasadena water"
    ]
   ]
  },
@@ -679,6 +683,10 @@
    [
     "guides/glendale-water",
     "Glendale water"
+   ],
+   [
+    "guides/pasadena-water",
+    "Pasadena water"
    ]
   ],
   "sources": [
@@ -883,6 +891,10 @@
    [
     "guides/service-area",
     "Where we work"
+   ],
+   [
+    "guides/pasadena-water",
+    "Pasadena water"
    ]
   ],
   "sources": [
@@ -905,6 +917,224 @@
    [
     "US EPA: water filters that reduce PFAS (PDF)",
     "https://www.epa.gov/system/files/documents/2024-04/water-filter-fact-sheet.pdf"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "pasadena-water",
+  "dir": "guides",
+  "title": "Pasadena, CA Water: How Hard It Is, Where It Comes From and What to Test | AquaRemedy",
+  "h1": "Pasadena's water is about 13 grains hard, and it hardly matters which source it came from",
+  "crumb": "Pasadena water",
+  "desc": "Pasadena Water and Power's 2025 numbers put its own water and the imported supply within a grain of each other, both very hard. What that means at home, who serves Altadena and South Pasadena, and what to test.",
+  "lead": "In a lot of cities around here, hardness depends on which pipe feeds your street. Pasadena is simpler. Half its water comes out of the ground under the San Gabriel foothills, the other half travels hundreds of miles to get here, and both leave the same white crust on the kettle.",
+  "hero": [
+   "p-copper-loop",
+   "Copper loop with red shutoff handles on top of a carbon filter tank next to a water softener"
+  ],
+  "service": "Pasadena water guide",
+  "body": [
+   [
+    "h2",
+    "Half from the foothills, half from far away"
+   ],
+   [
+    "p",
+    "Pasadena Water and Power, the city's own utility, supplied about 24,600 acre-feet in 2025 to roughly 165,500 customers. About half was pumped from the Raymond Basin, an aquifer that sits under Pasadena and its neighbors. The wells reach from 300 to 1,000 feet down."
+   ],
+   [
+    "p",
+    "The rest was bought from the Metropolitan Water District, which brings it in from the Colorado River and Northern California. The split moves around. The utility leans on its wells more in summer, and its website still describes a mix closer to 40 percent local and 60 percent imported."
+   ],
+   [
+    "h2",
+    "The hardness numbers"
+   ],
+   [
+    "p",
+    "These are the 2025 averages from the utility's latest report. We converted the imported figure to grains per gallon, the unit used to size a softener:"
+   ],
+   [
+    "ul",
+    [
+     "Pasadena's own system: 222 ppm, about 13 grains. Readings ran from 202 to 256 ppm, or 12 to 15 grains",
+     "Imported water from Metropolitan's Weymouth plant: 234 ppm, about 13.7 grains. Readings ran from 189 to 280"
+    ]
+   ],
+   [
+    "p",
+    "The U.S. Geological Survey calls anything above 180 very hard. Even the lowest reading on that list clears the line."
+   ],
+   [
+    "p",
+    "For a homeowner that's useful. You can't tell from the report exactly what reaches your kitchen, but a test that comes back at 4 grains, or at 25, deserves a second look. Maybe there's already a softener in the garage that nobody mentioned when you bought the house."
+   ],
+   [
+    "h2",
+    "Altadena and South Pasadena are a different story"
+   ],
+   [
+    "p",
+    "Look at the name on the water bill before you use any of these numbers. Pasadena Water and Power also serves small areas outside the city, including parts of Altadena and San Gabriel. Most of Altadena, though, gets its water from three small private companies: Lincoln Avenue, Las Flores and Rubio Cañon."
+   ],
+   [
+    "p",
+    "South Pasadena runs its own system. Its report lists the city's San Gabriel Basin wells at 150 mg/L, close to 9 grains, which is noticeably softer than Pasadena's. One part of town, called the Pasadena Zone, receives water from Pasadena instead, at about 220."
+   ],
+   [
+    "h2",
+    "That pool smell in the shower"
+   ],
+   [
+    "p",
+    "The utility says it uses chlorine and chloramine where they're needed to keep bacteria from growing in the pipes. Total chlorine in the system peaked at a yearly average of 1.4 ppm in 2025, with single readings from zero to 3.5. The federal limit is 4."
+   ],
+   [
+    "p",
+    "For drinking water, the utility suggests leaving a glass pitcher in the refrigerator overnight, and it says charcoal filters work well on both chemicals. A pitcher won't help the shower. Treating the whole house takes a carbon tank, and chloramine is slower to remove than plain chlorine, so the type of carbon matters. Catalytic carbon is made for that job."
+   ],
+   [
+    "h2",
+    "PFAS, perchlorate and the fire"
+   ],
+   [
+    "p",
+    "The 2025 report says annual PFAS testing found nothing above the reporting limit in Pasadena's treated drinking water. Perchlorate, an old problem in the basin, is taken out with ion exchange when needed. What remained averaged 1.7 parts per billion, and California's limit is 6."
+   ],
+   [
+    "p",
+    "After the Eaton Fire in January 2025, some neighborhoods were told not to drink the water. Those notices were lifted later that month, and the utility now posts extra test results for the affected areas. If your house was in or near the burn area and you're worried about the pipes on your own property, ask for a certified laboratory test. The kit used for hardness and chlorine doesn't look for smoke or fuel chemicals."
+   ],
+   [
+    "h2",
+    "What makes sense in a Pasadena house"
+   ],
+   [
+    "p",
+    "At 13 grains, scale builds up wherever water gets hot. The tankless heater, the dishwasher and the shower glass tend to show it first. A softener deals with that. It won't take out the chlorine smell, which is carbon's job, and neither one replaces reverse osmosis if what you want is better drinking water at the sink."
+   ],
+   [
+    "p",
+    "A softener also adds some sodium and sends salty water to the sewer. Pasadena's own page notes that some cities have banned them for that reason. It doesn't say Pasadena is one of them, and we didn't find a ban there. A quick call to the utility before you buy settles it."
+   ],
+   [
+    "h2",
+    "What to test"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon",
+     "Total and free chlorine. The gap between them is mostly chloramine",
+     "Total dissolved solids and pH",
+     "Static water pressure. The California Plumbing Code calls for a regulator above 80 psi"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Is Pasadena, California water hard?",
+    "Yes, very. Pasadena Water and Power's report for 2025 gives an average of 222 ppm, about 13 grains per gallon, with readings from 12 to 15 grains."
+   ],
+   [
+    "Where does Pasadena get its water?",
+    "In 2025 about half came from wells in the Raymond Basin and the rest was imported by the Metropolitan Water District from the Colorado River and Northern California."
+   ],
+   [
+    "Does Pasadena water have chloramine?",
+    "The utility says it uses chlorine and chloramine where needed. A test of total and free chlorine shows which one is at your tap."
+   ],
+   [
+    "Are water softeners banned in Pasadena?",
+    "We didn't find a ban. The utility's website says some cities have banned them, without naming Pasadena. Rules change, so ask the utility before buying a salt-based softener."
+   ],
+   [
+    "Does AquaRemedy work in Pasadena?",
+    "Yes. We test water at homes in Pasadena and across Los Angeles, Ventura and Orange counties. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/glendale-water",
+    "Glendale water"
+   ],
+   [
+    "guides/burbank-water",
+    "Burbank water"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Pasadena Water and Power: 2026 water quality report, 2025 data (PDF)",
+    "https://pwp.cityofpasadena.net/wp-content/uploads/2026/06/WQR-Pasadena-CA-2026.pdf"
+   ],
+   [
+    "Pasadena Water and Power: water quality FAQs",
+    "https://pwp.cityofpasadena.net/waterqualityfaqs/"
+   ],
+   [
+    "Pasadena Water and Power: where our water comes from",
+    "https://pwp.cityofpasadena.net/water/"
+   ],
+   [
+    "City of South Pasadena: 2025 water quality report (PDF)",
+    "https://www.southpasadenaca.gov/files/assets/public/v/1/public-works/documents/2025-water-quality-report.pdf"
+   ],
+   [
+    "LAist: Altadena's small water companies after the Eaton Fire",
+    "https://laist.com/news/climate-environment/small-altadena-water-companies-eaton-fire"
+   ],
+   [
+    "Pasadena Now: water testing after the Eaton Fire (September 2025)",
+    "https://pasadenanow.com/main/?p=567283"
+   ],
+   [
+    "California State Water Board: perchlorate",
+    "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/Perchlorate.html"
    ],
    [
     "USGS: hardness of water",
@@ -2425,6 +2655,10 @@
    [
     "guides/glendale-water",
     "Glendale water"
+   ],
+   [
+    "guides/pasadena-water",
+    "Pasadena water"
    ]
   ]
  }
