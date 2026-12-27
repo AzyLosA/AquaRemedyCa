@@ -132,6 +132,10 @@
    [
     "guides/pasadena-water",
     "Pasadena water"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
    ]
   ]
  },
@@ -291,6 +295,10 @@
    [
     "guides/glendale-water",
     "Glendale water"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
    ]
   ],
   "sources": [
@@ -1930,6 +1938,225 @@
   ]
  },
  {
+  "slug": "home-water-test-los-angeles",
+  "dir": "guides",
+  "title": "Home Water Test in Los Angeles: What It Shows and What It Misses | AquaRemedy",
+  "h1": "A home water test takes minutes. Knowing what it can't tell you matters more",
+  "crumb": "Home water test",
+  "desc": "What a water test at your kitchen sink can measure, which problems need a certified laboratory instead, how to read the numbers, and how to spot a test that is really a sales trick.",
+  "lead": "You run the kitchen tap, someone fills a small vial, and a minute later there's a row of numbers on a screen. They're useful numbers. They can also be used to scare you, so it helps to know what each one means before anybody opens a case on your counter.",
+  "hero": [
+   "p-faucet-bronze",
+   "Bronze kitchen faucet and a small matching drinking water faucet on a stone counter under a window"
+  ],
+  "service": "Home water test guide",
+  "body": [
+   [
+    "h2",
+    "What a test at the sink can measure"
+   ],
+   [
+    "p",
+    "The portable meters used for house calls are good at everyday chemistry. The maker of one common model, LaMotte's SpinTouch, lists hardness, free and total chlorine, pH, alkalinity, iron and copper for treated city water, with results in about a minute. A pocket meter adds total dissolved solids, and a gauge on an outdoor faucet gives you the water pressure."
+   ],
+   [
+    "p",
+    "That covers most of what people in Los Angeles call about: spots on the glasses, a pool smell in the shower, orange stains, a pressure regulator that may have given up."
+   ],
+   [
+    "h2",
+    "How to read the numbers"
+   ],
+   [
+    "ul",
+    [
+     "Hardness. Above 180 mg/L, or about 10.5 grains per gallon, the U.S. Geological Survey calls water very hard. This is the number that sizes a softener",
+     "Free and total chlorine. If total is well above free, most of the difference is usually chloramine, and that changes which carbon you need. The federal limit is 4 mg/L",
+     "Total dissolved solids. It's a count of everything dissolved in the water, mostly ordinary minerals. It says nothing about which ones, and a high reading by itself doesn't make water unsafe",
+     "pH. City water in the area usually sits on the alkaline side, around 8",
+     "Pressure. Above 80 psi the California Plumbing Code calls for a regulator"
+    ]
+   ],
+   [
+    "h2",
+    "Your utility already did half the work"
+   ],
+   [
+    "p",
+    "Look up the yearly water quality report before anyone visits. LADWP's report for 2025 lists average hardness from 103 mg/L at the Los Angeles Aqueduct plant to 236 in water imported through Metropolitan's Diemer plant. That's 6 grains in one place and nearly 14 in another, inside one utility. Total chlorine across the city averaged 1.7."
+   ],
+   [
+    "p",
+    "So the report gives you a range, and the test shows where your house falls in it. If the two are far apart, there's a reason. A softener left behind by the last owner is a common one."
+   ],
+   [
+    "h2",
+    "What the kit on your counter won't find"
+   ],
+   [
+    "p",
+    "Lead is the big one. You can't see it, taste it or smell it, and the EPA says testing is the only sure way to know. It usually gets into water from service lines and the plumbing inside the building, so a good citywide report doesn't settle the question for an old house. A countertop meter like the one above doesn't measure it."
+   ],
+   [
+    "p",
+    "The same goes for bacteria, PFAS, pesticides and fuel chemicals. Those samples belong in an accredited laboratory. The State Water Board keeps a map of them, linked at the bottom of this page. Ask the lab for its own bottles and instructions, because a sample taken the wrong way can spoil the result."
+   ],
+   [
+    "p",
+    "LADWP customers can also call the utility's Water Quality Hotline, (213) 367-3182. In its last round of lead and copper sampling, LADWP tested taps at no cost in homes that met the program's rules. Ask whether yours could be included in the next one."
+   ],
+   [
+    "h2",
+    "When a test turns into a sales trick"
+   ],
+   [
+    "p",
+    "Minnesota's health department warns residents about sellers who run a series of \"tests\" and announce contamination, when the results may only show minerals that occur naturally in water. It's an old routine, and it works in any state."
+   ],
+   [
+    "p",
+    "We sell water equipment too, so hold us to the same standard. Some fair questions for anyone who tests your water:"
+   ],
+   [
+    "ul",
+    [
+     "What exactly did you measure, and in what units?",
+     "How does it compare with my utility's report?",
+     "Is this a health limit, or a matter of taste and scale?",
+     "Can I keep a copy of the numbers?"
+    ]
+   ],
+   [
+    "p",
+    "Nobody needs a decision that afternoon. If the numbers are real, they'll still be real next week, and you can show them to another company."
+   ],
+   [
+    "h2",
+    "Getting a reading you can trust"
+   ],
+   [
+    "ul",
+    [
+     "Use the cold tap, and let it run a couple of minutes first. Lead sampling is different, so follow the lab's directions for that",
+     "If the house has a softener or filter, test before it and after it. An outdoor faucet often, though not always, has untreated water",
+     "Don't use the refrigerator dispenser or a pitcher. Both have filters of their own",
+     "Test chlorine right at the sink. It fades while a sample sits around",
+     "Write down the date. Utilities change their blend during the year"
+    ]
+   ],
+   [
+    "h2",
+    "When it's worth testing again"
+   ],
+   [
+    "p",
+    "Test when you move in, before you buy equipment, and after it's running, which is the only way to know it works. If spots or the pool smell come back a few years later, a quick test usually shows whether the softener or the carbon has quit. A private well is another matter: the EPA recommends checking it every year for bacteria, nitrates, dissolved solids and pH."
+   ]
+  ],
+  "faq": [
+   [
+    "What does a home water test check for?",
+    "Usually hardness, free and total chlorine, pH, total dissolved solids and water pressure, and often iron and copper. It doesn't check for lead, bacteria or PFAS. Those need a laboratory."
+   ],
+   [
+    "How do I test my water for lead in Los Angeles?",
+    "Use a laboratory accredited by the state. The State Water Board has a map of them. LADWP customers can also call the Water Quality Hotline at (213) 367-3182 and ask about lead sampling."
+   ],
+   [
+    "Is high TDS bad?",
+    "Not by itself. TDS adds up everything dissolved in the water, mostly minerals such as calcium, and doesn't say what they are. It's handy for checking whether a reverse osmosis system is working."
+   ],
+   [
+    "Do I need a test if my city publishes a report?",
+    "For general safety, the report is the place to start. For sizing a softener or choosing a filter, you want the numbers at your own tap, because hardness can vary a lot within one utility."
+   ],
+   [
+    "Does AquaRemedy test water at home?",
+    "Yes, in Los Angeles, Ventura and Orange counties. We check hardness, chlorine and chloramine, pH, dissolved solids and pressure. For lead or bacteria, use an accredited lab."
+   ]
+  ],
+  "related": [
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ],
+   [
+    "hard-water-scale",
+    "Hard water and scale"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "LADWP: drinking water quality report, 2025 data (PDF)",
+    "https://www.ladwp.com/sites/default/files/2026-07/2026_DWQR_Print_Rev2_Digital-remediated.pdf"
+   ],
+   [
+    "US EPA: how can I tell if my water contains lead?",
+    "https://www.epa.gov/lead/how-can-i-tell-if-my-water-contains-lead"
+   ],
+   [
+    "US EPA: home water testing (PDF)",
+    "https://www.epa.gov/sites/production/files/2015-11/documents/2005_09_14_faq_fs_homewatertesting.pdf"
+   ],
+   [
+    "California State Water Board: find an accredited laboratory",
+    "https://www.waterboards.ca.gov/drinking_water/certlic/labs/index.shtml"
+   ],
+   [
+    "Minnesota Department of Health: misleading water treatment sales",
+    "https://health.state.mn.us/communities/environment/water/factsheet/beware.html"
+   ],
+   [
+    "LaMotte: what the SpinTouch DW measures",
+    "https://lamotte.com/waterlink-spin-touch-dw-3585"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "US EPA: chloramines in drinking water",
+    "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
   "slug": "chloramine-los-angeles",
   "dir": "guides",
   "title": "Chloramine in Los Angeles Tap Water: Why Filters Miss It and How to Remove It | AquaRemedy",
@@ -2076,6 +2303,10 @@
    [
     "guides/orange-county-water",
     "Orange County water"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
    ]
   ],
   "sources": [
@@ -2192,6 +2423,10 @@
    [
     "guides/water-softener-rules",
     "Where softeners are banned"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
    ]
   ]
  },
@@ -2659,6 +2894,10 @@
    [
     "guides/pasadena-water",
     "Pasadena water"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
    ]
   ]
  }
