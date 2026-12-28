@@ -16,6 +16,7 @@
 - [Dry skin and hair](https://aquaremedyca.com/equipment/skin-hair-issues)
 
 ## Guides
+- [Look up your water by ZIP code](https://aquaremedyca.com/guides/water-by-zip): water company, hardness in grains per gallon and disinfection for ZIP codes in Los Angeles, Ventura and Orange counties, with a hardness table by water company and links to each official report (sourced, checked December 2026)
 - [What's really coming out of your Los Angeles tap](https://aquaremedyca.com/guides/los-angeles-water): suppliers, chloramine, hardness, pressure, what to test (with LADWP, EPA and California Plumbing Code sources)
 - [Valley water leaves spots for a reason. Here's where it comes from](https://aquaremedyca.com/guides/san-fernando-valley-water): which utility serves each Valley area (LADWP, Burbank, Glendale, San Fernando, Las Virgenes), San Fernando Basin groundwater and the 2026 North Hollywood treatment facilities, hard water, chloramine, pressure (sourced)
 - [Sherman Oaks water: hard, chloraminated, and sometimes under too much pressure](https://aquaremedyca.com/guides/sherman-oaks-water): LADWP supply and San Fernando Valley sources, hard water, chloramine, hillside water pressure and PRVs, what to test; our office is in Sherman Oaks (sourced)
