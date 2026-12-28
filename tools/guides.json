@@ -136,6 +136,10 @@
    [
     "guides/home-water-test-los-angeles",
     "Home water test: what it shows"
+   ],
+   [
+    "guides/long-beach-water",
+    "Long Beach water"
    ]
   ]
  },
@@ -1736,6 +1740,216 @@
   ]
  },
  {
+  "slug": "long-beach-water",
+  "dir": "guides",
+  "title": "Long Beach Water: Two Zones, Two Very Different Hardness Numbers | AquaRemedy",
+  "h1": "Long Beach has two kinds of tap water. One may not need a softener at all",
+  "crumb": "Long Beach water",
+  "desc": "Long Beach Utilities' 2025 report lists two zones: about 4 grains of hardness in one, nearly 13 in the other. How to find out which one feeds your house, what the report says about chloramine and PFAS, and what to test.",
+  "lead": "Two friends in Long Beach compare shower doors. One wipes hers down every couple of weeks. The other scrubs with vinegar every Saturday and still sees white dots. Same city, same water bill, and quite possibly nobody is doing anything wrong.",
+  "hero": [
+   "p-softener-carbon-garage",
+   "Carbon filter tank and water softener with a black brine tank, joined by a copper loop in a garage"
+  ],
+  "service": "Long Beach water guide",
+  "body": [
+   [
+    "h2",
+    "The city runs on two supplies"
+   ],
+   [
+    "p",
+    "Long Beach Utilities pumped 71 percent of its drinking water from local wells in 2025, up from 60 percent the year before. The other 29 percent was bought from the Metropolitan Water District, which imports it from the Colorado River and Northern California."
+   ],
+   [
+    "p",
+    "Most of the city gets the two mixed together at the Long Beach Groundwater Treatment Plant. The utility calls that the Blended Zone. The rest of town, the MWD Zone, mainly gets imported water. The well water is much softer, so the zone you live in matters more than almost anything else on this page."
+   ],
+   [
+    "h2",
+    "Four grains or thirteen"
+   ],
+   [
+    "p",
+    "These are the 2025 hardness figures from the utility's report, published in July 2026:"
+   ],
+   [
+    "ul",
+    [
+     "Blended Zone: 76 ppm on average, 4.4 grains per gallon. Readings ran from 66 to 100 ppm",
+     "MWD Zone: 220 ppm on average, 12.8 grains. Readings ran from 100 to 300"
+    ]
+   ],
+   [
+    "p",
+    "On the U.S. Geological Survey's scale, 76 is moderately hard and anything over 180 is very hard. Nearly three times the mineral, depending on the address."
+   ],
+   [
+    "p",
+    "The numbers also move from year to year. In the 2024 report, when the city used less well water, the Blended Zone averaged 110 ppm and its highest reading was 300, the same as the imported side. So a neighbor's test from two summers ago may not describe your water today."
+   ],
+   [
+    "h2",
+    "Which zone is yours?"
+   ],
+   [
+    "p",
+    "The utility's report has a map of both zones, but it doesn't list neighborhoods or ZIP codes. A local guide, LB908, describes the eastern half of the city as blended and the western half as mostly imported. It carries no date, so treat that as a hint."
+   ],
+   [
+    "p",
+    "Two better ways to find out: call the utility's water quality laboratory at (562) 570-2479 with your address, or test the water at your own tap. A reading near 4 or near 13 pretty much answers the question."
+   ],
+   [
+    "h2",
+    "Do you need a softener here?"
+   ],
+   [
+    "p",
+    "At 13 grains, there's a good case for one. Scale collects in the water heater and on the shower glass, and soap has a harder time rinsing off."
+   ],
+   [
+    "p",
+    "At 4 grains, think twice. Some people still like the feel of softened water, and that's a fair reason to buy one. But if a salesperson quotes you a big softener for a Blended Zone house without testing first, ask to see the number."
+   ],
+   [
+    "p",
+    "A softener also adds some sodium to the water. Long Beach's supply already carries an average of 68 ppm in the Blended Zone and 86 in the MWD Zone. If you're on a low-sodium diet, ask your doctor, and consider reverse osmosis for the water you drink. We didn't find a Long Beach ban on salt-based softeners, but rules in this region do change, so check with the utility before you buy."
+   ],
+   [
+    "h2",
+    "The chlorine smell is the same on both sides"
+   ],
+   [
+    "p",
+    "Long Beach disinfects with chlorine, then uses chloramine to protect the water on its way through the pipes. The highest yearly average in 2025 was 2.15 ppm, with single readings from 0.33 to 2.84. The federal limit is 4."
+   ],
+   [
+    "p",
+    "If the smell in the shower bothers you, a softener won't help. That's a job for carbon, and chloramine takes longer to remove than plain chlorine does. Catalytic carbon, sized for the house, is the usual answer. In a Blended Zone home, it can be the only whole house equipment worth considering."
+   ],
+   [
+    "h2",
+    "PFAS and lead"
+   ],
+   [
+    "p",
+    "The 2025 report shows every PFAS compound it lists as not detected in both zones. For lead, the utility sampled 63 homes, and none came in over the federal action level. It also says there are no lead service lines in its system."
+   ],
+   [
+    "p",
+    "That covers the city's side of the meter. Old solder or an old brass faucet inside a house can still add lead, and only a certified laboratory can check for it."
+   ],
+   [
+    "h2",
+    "What to test"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon. It tells you the zone, and whether a softener makes sense",
+     "Total and free chlorine. The gap between them is mostly chloramine",
+     "Total dissolved solids. The report averages 280 ppm in the Blended Zone and 530 in the MWD Zone",
+     "Static water pressure. The California Plumbing Code calls for a regulator above 80 psi"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Is Long Beach water hard?",
+    "It depends on the zone. The utility's 2025 report averages 4.4 grains per gallon in the Blended Zone and 12.8 grains in the MWD Zone, which is very hard."
+   ],
+   [
+    "How do I find out which water zone I'm in?",
+    "Look at the map in the Long Beach Utilities water quality report, or call its laboratory at (562) 570-2479. A hardness test at your tap will usually make it obvious."
+   ],
+   [
+    "Do I need a water softener in Long Beach?",
+    "In the MWD Zone it often makes sense. In the Blended Zone, at about 4 grains, many homes can do without one. Test before you decide."
+   ],
+   [
+    "Does Long Beach water have chloramine?",
+    "Yes. The utility uses it to keep water disinfected in the pipes. The highest yearly average in 2025 was 2.15 ppm, and the federal limit is 4."
+   ],
+   [
+    "Does AquaRemedy work in Long Beach?",
+    "Yes. We test water at homes in Long Beach and across Los Angeles, Ventura and Orange counties. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/orange-county-water",
+    "Orange County water"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/water-pressure",
+    "High water pressure and PRVs"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Long Beach Utilities: water quality report, 2025 data (PDF)",
+    "https://www.lbutilities.org/files/sharedassets/utilities/v/1/water-quality/documents/wq-reports/2025ccr_fullreport.pdf"
+   ],
+   [
+    "Long Beach Utilities: Consumer Confidence Report page",
+    "https://www.lbutilities.org/water/water-quality/Consumer-Confidence-Report"
+   ],
+   [
+    "Long Beach Utilities: water quality report, 2024 data (PDF)",
+    "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
+   ],
+   [
+    "LB908: where Long Beach gets its water (undated)",
+    "https://www.lb908.com/post/where-does-long-beach-get-its-water"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
   "slug": "orange-county-water",
   "dir": "guides",
   "title": "Orange County Water: Hardness by City and the Irvine Softener Rule | AquaRemedy",
@@ -1896,6 +2110,10 @@
    [
     "guides/water-softener-rules",
     "Where softeners are banned"
+   ],
+   [
+    "guides/long-beach-water",
+    "Long Beach water"
    ]
   ],
   "sources": [
@@ -2115,6 +2333,10 @@
    [
     "guides/service-area",
     "Where we work"
+   ],
+   [
+    "guides/long-beach-water",
+    "Long Beach water"
    ]
   ],
   "sources": [
@@ -2427,6 +2649,10 @@
    [
     "guides/home-water-test-los-angeles",
     "Home water test: what it shows"
+   ],
+   [
+    "guides/long-beach-water",
+    "Long Beach water"
    ]
   ]
  },
@@ -2898,6 +3124,10 @@
    [
     "guides/home-water-test-los-angeles",
     "Home water test: what it shows"
+   ],
+   [
+    "guides/long-beach-water",
+    "Long Beach water"
    ]
   ]
  }
