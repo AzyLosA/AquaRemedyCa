@@ -14,7 +14,7 @@ p-faucet-black,landscape,800x542,/equipment/ro
 p-faucet-brass,landscape,800x476,/guides/sherman-oaks-water
 p-faucet-brio-screen,landscape,780x663,/equipment/ro
 p-faucet-bronze,landscape,800x456,/guides/home-water-test-los-angeles
-p-faucet-marble,landscape,774x576,/guides/los-angeles-water
+p-faucet-marble,landscape,774x576,/guides/los-angeles-water /guides/water-by-zip
 p-faucet-tile,landscape,760x560,/
 p-ro-aquasure-mat,landscape,800x467,/
 p-ro-chiller-hot,landscape,800x490,/guides/service-area
@@ -34,6 +34,7 @@ p-softener-garage-front,landscape,800x702,/guides/santa-monica-water /
 p-softener-garage-side,portrait,391x800,/equipment/softener
 p-softener-stone-carbon,portrait,361x800,/guides/encino-water /
 p-softener-stone-side,portrait,333x800,/guides/studio-city-water
+p-softener-stone-wall,portrait,800x1176,/guides/beverly-hills-water
 p-stainless-garage,portrait,357x660,/
 p-wholehouse-garage-front,portrait,560x800,/equipment/whole-house
 problem-hard-water-1,landscape,800x500,/guides/orange-county-water
