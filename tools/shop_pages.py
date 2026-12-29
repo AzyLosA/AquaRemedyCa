@@ -92,6 +92,11 @@ CLOSING = '''<section class="closing tint">
   </div>
 </section>'''
 
+def pdesc(f):
+    first = f['how'].split('. ')[0].rstrip('.')
+    d = f"{f['name']}: models, photos and manufacturer specifications. {first}."
+    return d if len(d) <= 165 else f"{f['name']}: models, photos and manufacturer specifications, with help choosing for Los Angeles homes."
+
 def shell(HEADER, FOOTER, esc, BOOK, *, title, desc, url, crumbs, h1, lead, body, sidebar, ld, og_img=None, bare=False):
     crumb_html = ' / '.join(f'<a href="{u}">{esc(t)}</a>' if u else esc(t) for t, u in crumbs)
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -214,7 +219,7 @@ def product_page(f, fams, esc, HEADER, FOOTER, BOOK):
            **({"sku": f['variants'][0]['model']} if f['variants'] and f['variants'][0]['model'] else {})}]
     counts = {}
     for g in fams: counts[g['cat']] = counts.get(g['cat'], 0) + 1
-    return shell(HEADER, FOOTER, esc, BOOK, title=f'{f["name"]} | AquaRemedy', desc=(f['how'][:150].rsplit(' ', 1)[0] + '. Models and specifications.')[:300], url=url,
+    return shell(HEADER, FOOTER, esc, BOOK, title=f'{f["name"]} | AquaRemedy', desc=pdesc(f), url=url,
                  crumbs=[('Home', '/'), ('Equipment', '/equipment/'), (cn, f'/equipment/catalog/{f["cat"]}'), (f['name'], None)], h1=f['name'], lead='', body=body,
                  sidebar=side(esc, counts, active=f['cat']), ld=ld, og_img=f['photos'][0], bare=True)
 
