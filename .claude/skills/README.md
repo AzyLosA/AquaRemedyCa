@@ -17,3 +17,7 @@ These folders are read by Claude Code only. They are outside the published site 
 - Photos: our own, straight and clean, whole equipment in frame, no electrical boxes, no client details. One photo is used on one page only.
 - Every page works on a phone and passes WCAG AA contrast.
 - New design goes to the owners as a preview first.
+
+## After any page build
+Run `python3 tools/seo_finish.py` (favicon, social cards, image sizes, long titles). It is safe to repeat.
+IndexNow key: `tools/indexnow_key.txt` (public by design, same file in the site root). After publishing, submit changed URLs to api.indexnow.org.

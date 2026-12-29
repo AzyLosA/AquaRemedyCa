@@ -169,3 +169,6 @@ open(os.path.join(ROOT,'equipment','brio-drinking-water.html'),'w').write(brio_p
 print('wrote brio-drinking-water')
 import shop_pages
 for k in shop_pages.build_all(HEADER, FOOTER, esc, BOOK, ROOT): pass
+
+import seo_finish
+seo_finish.main()
