@@ -9,18 +9,23 @@ brio-simpl,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/b
 brio-smart-faucet,landscape,800x800,/equipment/brio-drinking-water /equipment/catalog/brand-brio /equipment/catalog/faucets /equipment/p/brio-alkafuse /equipment/p/brio-aquus /equipment/p/brio-g10u /equipment/p/brio-g20u /equipment/p/brio-simpl /equipment/p/brio-smart-faucet /equipment/p/under-sink-filters-allinone /equipment/p/under-sink-filters-pfas
 p-copper-loop,portrait,800x896,/guides/pasadena-water
 p-copper-main,portrait,450x640,/guides/water-pressure
+p-copper-valves,landscape,800x533,/
 p-faucet-arches,portrait,540x576,/
 p-faucet-black,landscape,800x542,/equipment/ro
 p-faucet-brass,landscape,800x476,/guides/sherman-oaks-water
 p-faucet-brio-screen,landscape,780x663,/equipment/ro
 p-faucet-bronze,landscape,800x456,/guides/home-water-test-los-angeles
 p-faucet-marble,landscape,774x576,/guides/los-angeles-water /guides/water-by-zip
+p-faucet-quartz,landscape,800x595,/
 p-faucet-tile,landscape,760x560,/
-p-ro-aquasure-mat,landscape,800x467,/
+p-ro-aquasure-mat,landscape,800x467,
 p-ro-chiller-hot,landscape,800x490,/guides/service-area
+p-ro-hot-card,portrait,420x560,/
+p-ro-hot-level,landscape,800x493,/
 p-ro-hot-white,landscape,800x493,
-p-ro-hot-wood,landscape,800x527,/
+p-ro-hot-wood,landscape,800x527,
 p-ro-mat,landscape,800x500,
+p-ro-tank-level,landscape,800x468,/
 p-ro-tank-mat,landscape,800x441,/guides/burbank-water
 p-ro-undersink-maple,landscape,800x527,/guides/tank-vs-tankless-ro
 p-sediment-gauge,portrait,600x800,/guides/glendale-water
@@ -28,15 +33,19 @@ p-sideyard-grey,portrait,412x800,/equipment/skin-hair-issues
 p-softener-carbon-garage,portrait,479x805,/guides/long-beach-water
 p-softener-copper-wall,portrait,561x800,/equipment/softener
 p-softener-corner,portrait,548x800,/guides/softener-vs-salt-free
-p-softener-drop-blue,portrait,516x770,/
+p-softener-drop-blue,portrait,516x770,
 p-softener-garage,portrait,391x800,/equipment/hard-water-scale
-p-softener-garage-front,landscape,800x702,/guides/santa-monica-water /
+p-softener-garage-front,landscape,800x702,/guides/santa-monica-water
 p-softener-garage-side,portrait,391x800,/equipment/softener
-p-softener-stone-carbon,portrait,361x800,/guides/encino-water /
+p-softener-pad,portrait,600x800,/
+p-softener-stone-carbon,portrait,361x800,/guides/encino-water
 p-softener-stone-side,portrait,333x800,/guides/studio-city-water
 p-softener-stone-wall,portrait,800x1176,/guides/beverly-hills-water
-p-stainless-garage,portrait,357x660,/
+p-stainless-front,portrait,600x800,/
+p-stainless-garage,portrait,357x660,
+p-valve-heads,landscape,800x646,/
 p-wholehouse-garage-front,portrait,560x800,/equipment/whole-house
+p-wholehouse-wall,portrait,476x634,/
 problem-hard-water-1,landscape,800x500,/guides/orange-county-water
 problem-hard-water-2,landscape,800x500,/guides/water-softener-rules
 prod-brio-aquus-2,landscape,800x800,/equipment/p/brio-aquus
@@ -272,14 +281,14 @@ prod-streamlabs-scout,landscape,800x800,/equipment/catalog/brand-streamlabs /equ
 prod-streamlabs-scout-2,landscape,800x800,/equipment/p/streamlabs-scout
 prod-streamlabs-scout-3,landscape,800x800,/equipment/p/streamlabs-scout
 ro1,landscape,800x500,
-ro8,landscape,800x602,/
+ro8,landscape,800x602,
 ro9,landscape,800x500,/equipment/ro
 smart3,landscape,800x500,/equipment/smart /
 smart4,landscape,800x500,/equipment/smart
-softener1,landscape,800x500,/
+softener1,landscape,800x500,
 softener2,landscape,800x500,/guides/san-fernando-valley-water
-softener3,landscape,800x602,/equipment/softener /
+softener3,landscape,800x602,/equipment/softener
 whole-house,landscape,800x600,
-wholehouse1,landscape,800x500,/
+wholehouse1,landscape,800x500,
 wholehouse2,landscape,800x500,/equipment/chlorine-smell-bad-taste
 wholehouse3,landscape,800x500,/guides/chloramine-los-angeles
