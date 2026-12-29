@@ -21,10 +21,11 @@ p-faucet-tile,landscape,760x560,/
 p-ro-aquasure-mat,landscape,800x467,
 p-ro-chiller-hot,landscape,800x490,/guides/service-area
 p-ro-hot-card,portrait,420x560,/
-p-ro-hot-level,landscape,800x493,/
+p-ro-hot-level,landscape,800x493,
 p-ro-hot-white,landscape,800x493,
 p-ro-hot-wood,landscape,800x527,
 p-ro-mat,landscape,800x500,
+p-ro-tank-hot-mat,landscape,800x553,/
 p-ro-tank-level,landscape,800x468,/
 p-ro-tank-mat,landscape,800x441,/guides/burbank-water
 p-ro-undersink-maple,landscape,800x527,/guides/tank-vs-tankless-ro
@@ -43,9 +44,10 @@ p-softener-stone-side,portrait,333x800,/guides/studio-city-water
 p-softener-stone-wall,portrait,800x1176,/guides/beverly-hills-water
 p-stainless-front,portrait,600x800,/
 p-stainless-garage,portrait,357x660,
+p-stainless-siding,portrait,507x676,/
 p-valve-heads,landscape,800x646,/
 p-wholehouse-garage-front,portrait,560x800,/equipment/whole-house
-p-wholehouse-wall,portrait,476x634,/
+p-wholehouse-wall,portrait,476x634,
 problem-hard-water-1,landscape,800x500,/guides/orange-county-water
 problem-hard-water-2,landscape,800x500,/guides/water-softener-rules
 prod-brio-aquus-2,landscape,800x800,/equipment/p/brio-aquus
