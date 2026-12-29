@@ -61,3 +61,11 @@ SOURCES = {
  'p-ro-aquasure-mat': ('Install 12-18-2026/IMG_3037.JPG', (0.05,0.05,0.95,0.985), {}),
 }
 # Pipeline: img=load(f); img,_,_=straighten(img, keystone=False); img=tone(crop(img,box),**tone_kw); save long side 800 and 1600 as webp q82
+
+# Level rule (Azy 12/29/2026): every site photo must look level.
+# - Front view: fit the wall plane, pipes and base line horizontal, corners and tanks vertical (4-line homography).
+# - Angled view: verticals (corner, pipes, tanks) exactly vertical; receding lines stay in perspective.
+# - Whole equipment in frame: 3:4 crop for tanks. Loose items may be painted out, equipment never.
+# Sources 12/29/2026: p-stainless-front = Install 12-22-2026/IMG_3113 (loose cleaner bottle painted out),
+#   p-copper-valves = Install 12-22-2026/IMG_3115, p-valve-heads = Install 12-28-2026/IMG_3178, p-softener-pad = IMG_1188 (older job),
+#   p-ro-tank-level, p-ro-hot-level, p-faucet-quartz, p-wholehouse-wall, p-ro-hot-card = levelled or recropped site photos.

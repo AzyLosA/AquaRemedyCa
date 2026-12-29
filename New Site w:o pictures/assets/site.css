@@ -1,14 +1,15 @@
 /* AquaRemedy — site styles v2 (12/15/2026)
    Grid: 8px rhythm. Type scale (px): 13 · 15 · 17 · 21 · 28 · 40 · 52.
    One axis: everything left-aligned to the same 1120px column. */
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}
 :root{
   --paper:#fff; --mist:#f3f5f7; --ink:#16202a; --slate:#5a6570; --line:#e2e7eb;
   --water:#1f6fb2; --water-dark:#175893;
   --max:1120px; --gutter:clamp(20px,4vw,32px);
   --sec:clamp(32px,4.5vw,56px);
   --r-lg:20px; --r-md:14px;
-  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --display:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -226,3 +227,14 @@ footer .fine a{display:inline}
 @media (max-width:900px){.reviews .rcard{flex-basis:calc((100% - 24px)/2)}}
 @media (max-width:640px){.reviews .rcard{flex-basis:88%}}
 
+
+/* home polish 12/29/2026: whole equipment in frame, level photos */
+.hero-tall .wrap{grid-template-columns:minmax(0,1fr) minmax(0,460px)}
+.hero-tall img{aspect-ratio:3/4}
+.systems-tall img{aspect-ratio:3/4}
+.systems-tall .contain{padding:24px}
+.result-words b{font-size:28px;line-height:1.2}
+.gallery-7 button:nth-child(n+6){grid-column:span 6;grid-row:span 2}
+@media (max-width:860px){.hero-tall .wrap{grid-template-columns:1fr}}
+@media (max-width:520px){.systems-tall .contain{aspect-ratio:4/3;padding:0}}
+@media (max-width:760px){.result-words b{font-size:24px}.gallery-7 button:nth-child(n+6){grid-column:span 2;grid-row:span 2}}
