@@ -46,6 +46,8 @@ FOOTER = f'''<footer>
         <a href="/equipment/whole-house">Whole house filtration</a>
         <a href="/equipment/ro">Drinking water (RO)</a>
         <a href="/equipment/smart">Smart leak protection</a>
+        <a href="/equipment/ro-repair">RO repair and filters</a>
+        <a href="/equipment/softener-repair">Softener repair</a>
       </div>
       <div>
         <h4>Problems</h4>
@@ -70,7 +72,7 @@ def page(p):
     d = p.get('dir','equipment')
     url = f"{SITE}/{d}/{p['slug']}"
     faq_ld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faq']]}
-    svc_ld = {"@context":"https://schema.org","@type":"Article","headline":p['h1'],"description":p['desc'],"author":{"@type":"Organization","name":"AquaRemedy","url":SITE+"/"},"publisher":{"@id":f"{SITE}/#business"},"dateModified":"2026-12-15","url":url} if d=='guides' else {"@context":"https://schema.org","@type":"Service","name":p['service'],"serviceType":p['service'],"areaServed":["Los Angeles County, CA","Ventura County, CA","Orange County, CA"],"provider":{"@id":f"{SITE}/#business","@type":"LocalBusiness","name":"AquaRemedy","telephone":"+1-818-658-2558","url":SITE+"/"},"url":url}
+    svc_ld = {"@context":"https://schema.org","@type":"Article","headline":p['h1'],"description":p['desc'],"author":{"@type":"Organization","name":"AquaRemedy","url":SITE+"/"},"publisher":{"@id":f"{SITE}/#business"},"dateModified":p.get("modified","2026-12-15"),"url":url} if d=='guides' else {"@context":"https://schema.org","@type":"Service","name":p['service'],"serviceType":p['service'],"areaServed":["Los Angeles County, CA","Ventura County, CA","Orange County, CA"],"provider":{"@id":f"{SITE}/#business","@type":"LocalBusiness","name":"AquaRemedy","telephone":"+1-818-658-2558","url":SITE+"/"},"url":url}
     crumbs_ld = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":p.get("crumb",p["h1"]),"item":url}]}
     body = []
     for kind, val in p['body']:
