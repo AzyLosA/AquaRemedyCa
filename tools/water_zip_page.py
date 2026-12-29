@@ -8,7 +8,7 @@ import json, os
 
 SLUG = 'water-by-zip'
 CSS = '<link rel="stylesheet" href="/assets/zip.css?v=1">'
-PLACE_GUIDES = {'Sherman Oaks': 'sherman-oaks-water', 'Encino': 'encino-water', 'Studio City': 'studio-city-water'}
+PLACE_GUIDES = {'Sherman Oaks': 'sherman-oaks-water', 'Encino': 'encino-water', 'Studio City': 'studio-city-water', 'Beverly Hills': 'beverly-hills-water'}
 VALLEY = ('913', '914', '916', '91040', '91042')
 
 def form(form_id=''):

@@ -34,7 +34,7 @@
 "CA3010001": {"name": "City of Anaheim", "report": "https://www.anaheim.net/672/Water-Hardness", "hardness": [["Citywide, as listed on the city website", 300]], "guide": "orange-county-water"},
 "CA3010038": {"name": "City of Santa Ana", "report": "https://www.santa-ana.org/question/is-my-tap-water-hard-what-is-the-hardness-level-in-santa-anas-tap-water", "hardness": [["Citywide, as listed on the city website", 250]], "guide": "orange-county-water"},
 "CA1910213": {"name": "City of Torrance", "year": 2025, "report": "https://www.torranceca.gov/files/assets/city/v/1/city-services/utilities-and-sanitation/water-quality-reports/water-quality-report-2025.pdf", "chlorine": 1.74},
-"CA1910156": {"name": "City of Beverly Hills", "report": "https://www.beverlyhills.org/1019/Consumer-Confidence-Reports", "kind": "chloramine"},
+"CA1910156": {"name": "City of Beverly Hills", "year": 2025, "report": "https://www.beverlyhills.org/DocumentCenter/View/16275/2025-Consumer-Confidence-Report-PDF", "hardness": [["Imported water, Metropolitan's Jensen plant", 140], ["Imported water, Metropolitan's Weymouth plant", 234]], "guide": "beverly-hills-water", "kind": "chloramine"},
 "SCV": {"name": "SCV Water (Santa Clarita Valley)", "ewg": "CA1910017", "rule": "scv"},
 "CA5610002": {"name": "City of Fillmore", "rule": "sewer"},
 "CA5610011": {"name": "City of Santa Paula", "rule": "sewer"},

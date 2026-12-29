@@ -140,6 +140,10 @@
    [
     "guides/long-beach-water",
     "Long Beach water"
+   ],
+   [
+    "guides/beverly-hills-water",
+    "Beverly Hills water"
    ]
   ]
  },
@@ -496,6 +500,10 @@
    [
     "guides/studio-city-water",
     "Studio City water"
+   ],
+   [
+    "guides/beverly-hills-water",
+    "Beverly Hills water"
    ]
   ],
   "sources": [
@@ -1710,6 +1718,10 @@
    [
     "guides/orange-county-water",
     "Orange County water"
+   ],
+   [
+    "guides/beverly-hills-water",
+    "Beverly Hills water"
    ]
   ],
   "sources": [
@@ -1732,6 +1744,216 @@
    [
     "US EPA: chloramines in drinking water",
     "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "beverly-hills-water",
+  "dir": "guides",
+  "title": "Beverly Hills Water: Is It 5 Grains Hard, or 17? | AquaRemedy",
+  "h1": "Beverly Hills gives two answers on how hard its water is. Neither one settles it for your house",
+  "crumb": "Beverly Hills water",
+  "desc": "The city's website says 17 grains per gallon. Its 2025 water report says 4.7 to 8.9. Why the numbers disagree, what the imported water measures, and how to find out what comes out of your own tap.",
+  "lead": "Say you're shopping for a water softener in Beverly Hills and you do the sensible thing: you look up the hardness on the city's own website. It says 17 grains per gallon, which is very hard. Then you open the city's latest water quality report. It says 4.7 to 8.9.",
+  "hero": [
+   "p-softener-stone-wall",
+   "Black water softener, carbon filter tank and brine tank joined by copper pipe beside a stone wall"
+  ],
+  "service": "Beverly Hills water guide",
+  "body": [
+   [
+    "h2",
+    "Two pages, two numbers"
+   ],
+   [
+    "p",
+    "The higher figure sits on the city's Water Services page: an average of about 290 milligrams per liter, or 17 grains. The page has no date. It mentions drought conditions, so it may describe an older, drier stretch, but the city doesn't say."
+   ],
+   [
+    "p",
+    "The lower one comes from the 2025 Water Quality Report, in an answer about white film on glassware: 81 to 153 mg/L, or 4.7 to 8.9 grains. The 2024 report gives the very same range. So it isn't clear when that was last measured either."
+   ],
+   [
+    "h2",
+    "What the plants measured"
+   ],
+   [
+    "p",
+    "The same 2025 report also lists readings from the two Metropolitan Water District plants that treat the city's imported water. They're a better guide, because they come from testing done at the source:"
+   ],
+   [
+    "ul",
+    [
+     "Jensen plant in Granada Hills, water from Northern California: 140 mg/L on average, about 8.2 grains per gallon (range 137 to 142)",
+     "Weymouth plant in La Verne, Colorado River water: 234 mg/L on average, about 13.7 grains (range 189 to 280)"
+    ]
+   ],
+   [
+    "p",
+    "That is moderately hard to very hard water, and the difference is easy to see on a shower door. The report doesn't say which plant feeds which street, or how the mix shifts through the year. We couldn't read a clear hardness figure for the city's own wells in the report's table, so we left it out."
+   ],
+   [
+    "h2",
+    "The city has wells, too"
+   ],
+   [
+    "p",
+    "Beverly Hills runs seven wells in the Hollywood and Central basins. That water goes through the city's Foothill Water Treatment Plant, where the treatment includes reverse osmosis, a process that takes out much of the calcium and magnesium."
+   ],
+   [
+    "p",
+    "How much of your water comes from there depends on when you ask. A city web page, also undated, says the treatment plant is offline for improvements and that Metropolitan is supplying the water in the meantime. If you want today's answer, call the city at (310) 285-1000 and ask for the water quality specialist."
+   ],
+   [
+    "h2",
+    "Your address may not mean Beverly Hills water"
+   ],
+   [
+    "p",
+    "The city's system also covers part of West Hollywood, on its west side. The rest of West Hollywood is served by LADWP. It works the other way as well: some homes in the 90210 ZIP code, up in the hills, are outside the city and on LADWP water. The name on the water bill is the quickest way to tell."
+   ],
+   [
+    "h2",
+    "So, do you need a softener?"
+   ],
+   [
+    "p",
+    "Test first. This is one of the few places where we'd say the published numbers can't make the decision for you. At 14 grains a softener is easy to justify, especially with a tankless water heater or a lot of glass and dark stone in the bathrooms. At 5, you may decide to live with it."
+   ],
+   [
+    "p",
+    "Size matters here as well. A softener sized for 17 grains in a house that gets 8 is more machine than you need. The hardness at your tap, the number of people in the house and the number of bathrooms should set the size."
+   ],
+   [
+    "p",
+    "We didn't find a Beverly Hills ban on salt-based softeners, but we only searched, and that isn't proof. Ask the city before you buy."
+   ],
+   [
+    "h2",
+    "Chloramine, fish and the shower"
+   ],
+   [
+    "p",
+    "Beverly Hills disinfects with chloramine, a mix of chlorine and ammonia. The report warns that it is harmful to fish and has to be neutralized before water goes in a tank or pond."
+   ],
+   [
+    "p",
+    "A softener won't remove it. If the smell in the shower bothers you, that's a job for catalytic carbon sized to the flow of the house, and big homes with several showers running need more of it than a small cartridge can hold. For drinking water, reverse osmosis at the kitchen sink reduces chloramine and dissolved minerals at that one faucet."
+   ],
+   [
+    "h2",
+    "What to test"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon. Test again in another season, since the supply can change",
+     "Total and free chlorine. The gap between them is mostly chloramine",
+     "Total dissolved solids and pH",
+     "Static water pressure. The California Plumbing Code calls for a regulator above 80 psi"
+    ]
+   ],
+   [
+    "p",
+    "Lead is a separate question. The city says it has no lead service lines, but older solder or brass inside a house can still add some, and only a certified laboratory can check."
+   ]
+  ],
+  "faq": [
+   [
+    "Is Beverly Hills water hard?",
+    "Often, yes, but it varies. The city's 2025 report puts its imported water at 140 mg/L (about 8 grains per gallon) from one plant and 234 mg/L (about 14 grains) from the other. A test at your tap tells you which is closer."
+   ],
+   [
+    "Why does the city's website say 17 grains?",
+    "The Water Services page lists about 290 mg/L, or 17 grains, with no date. The 2025 report says 4.7 to 8.9 grains. The city doesn't explain the difference."
+   ],
+   [
+    "Who supplies water in Beverly Hills?",
+    "The city runs its own system. It uses treated groundwater from its wells and water bought from the Metropolitan Water District. Some hillside homes with a 90210 ZIP code are on LADWP instead."
+   ],
+   [
+    "Does Beverly Hills use chloramine?",
+    "Yes. The city says it disinfects with chloramine. Catalytic carbon or reverse osmosis reduces it, and a softener does not."
+   ],
+   [
+    "Does AquaRemedy work in Beverly Hills?",
+    "Yes. We test water at homes in Beverly Hills and across Los Angeles, Ventura and Orange counties. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/water-by-zip",
+    "Look up your ZIP code"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water"
+   ],
+   [
+    "guides/santa-monica-water",
+    "Santa Monica water"
+   ],
+   [
+    "guides/sherman-oaks-water",
+    "Sherman Oaks water"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "City of Beverly Hills: 2025 Water Quality Report (PDF)",
+    "https://www.beverlyhills.org/DocumentCenter/View/16275/2025-Consumer-Confidence-Report-PDF"
+   ],
+   [
+    "City of Beverly Hills: 2024 Annual Water Quality Report (PDF)",
+    "https://www.beverlyhills.org/DocumentCenter/View/11039/2024-Annual-Water-Quality-Report-PDF"
+   ],
+   [
+    "City of Beverly Hills: Water Services (undated)",
+    "https://www.beverlyhills.org/departments/publicworks/utilities/waterservices"
+   ],
+   [
+    "City of Beverly Hills: where the water comes from (undated)",
+    "https://www.beverlyhills.org/departments/publicworks/utilities/waterservices/rethinkbhtap/frequentlyaskedquestions/wheredoesbhwatercomefrom"
+   ],
+   [
+    "City of West Hollywood: water conservation and suppliers",
+    "https://www.weho.org/city-government/city-departments/public-works/environmental-services/water-conservation"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
    ],
    [
     "California Plumbing Code §608.2, excessive water pressure",
@@ -2337,6 +2559,10 @@
    [
     "guides/long-beach-water",
     "Long Beach water"
+   ],
+   [
+    "guides/beverly-hills-water",
+    "Beverly Hills water"
    ]
   ],
   "sources": [
@@ -3128,6 +3354,10 @@
    [
     "guides/long-beach-water",
     "Long Beach water"
+   ],
+   [
+    "guides/beverly-hills-water",
+    "Beverly Hills water"
    ]
   ]
  }
