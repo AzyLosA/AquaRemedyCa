@@ -3360,5 +3360,175 @@
     "Beverly Hills water"
    ]
   ]
+ },
+ {
+  "dir": "guides",
+  "slug": "water-treatment-cost",
+  "modified": "2026-12-29",
+  "service": "Water treatment cost guide",
+  "crumb": "What decides the cost",
+  "title": "Water Softener and Filter Cost in Los Angeles: What Decides the Price | AquaRemedy",
+  "desc": "Why quotes for a water softener, whole house filter or RO in Los Angeles can be so far apart: size, valve, where the pipes run, upkeep, and the questions that make two quotes comparable.",
+  "h1": "Why two water treatment quotes can be thousands apart",
+  "lead": "You ask three companies about the same house and get three very different numbers. Usually they are not pricing the same thing. Here is what moves the price, and how to line the quotes up side by side.",
+  "hero": [
+   "ro8",
+   "Kitchen sink with a separate drinking water faucet next to the main faucet"
+  ],
+  "body": [
+   [
+    "h2",
+    "What moves the price of a softener"
+   ],
+   [
+    "ul",
+    [
+     "Size: how much resin the tank holds, set by your hardness and household",
+     "The valve: a basic timer, a metered valve, or a smart one with an app",
+     "Where the main line runs: a pipe on the outside wall is a short job, a pipe under the slab is not",
+     "A drain and power: near the spot, or far from it",
+     "What is already there: a loop left by the builder, or an old system to take out"
+    ]
+   ],
+   [
+    "h2",
+    "What moves the price of a whole house filter"
+   ],
+   [
+    "p",
+    "The amount of carbon, mostly. Chloramine takes catalytic carbon and enough of it, so two filters that look alike can hold very different amounts of media. Ask for the volume in cubic feet and the flow rate it is meant for."
+   ],
+   [
+    "h2",
+    "What moves the price of reverse osmosis"
+   ],
+   [
+    "p",
+    "Tank or tankless, the faucet, and the extras: a remineralization stage, a line to the refrigerator, a leak sensor. The cabinet matters too. A tankless unit needs an outlet, and a stone counter with no spare hole means drilling."
+   ],
+   [
+    "h2",
+    "The cost after the first day"
+   ],
+   [
+    "p",
+    "Ask what the system needs every year. A softener needs salt. An RO needs filters, and some brands use cartridges that only they sell. A low first price with expensive filters can cost more by year three than the system you turned down."
+   ],
+   [
+    "h2",
+    "Buying, renting or paying monthly"
+   ],
+   [
+    "p",
+    "A monthly offer can be fine if you plan to move or want service included. Add up every payment over the full term, then ask who owns the system at the end and what it costs to leave early. That total is the number to compare with a purchase."
+   ],
+   [
+    "h2",
+    "Seven questions that make quotes comparable"
+   ],
+   [
+    "ul",
+    [
+     "What did you measure in my water, and may I keep the numbers?",
+     "What brand and model is it, and what size?",
+     "How much resin or carbon is inside?",
+     "What exactly is included: bypass, drain, permit if one is needed, removal of the old system?",
+     "What will I spend each year on salt, filters and service?",
+     "Can I buy filters and parts from someone else?",
+     "What does the warranty cover, and who do I call?"
+    ]
+   ],
+   [
+    "h2",
+    "Signs to slow down"
+   ],
+   [
+    "ul",
+    [
+     "A price that is only good today",
+     "A test that turns your water cloudy or colored and is presented as proof of danger",
+     "A quote with no model number",
+     "Claims about health with no laboratory report"
+    ]
+   ],
+   [
+    "p",
+    "The Minnesota Department of Health has a short page on misleading water treatment sales. It is worth reading before anyone sits down at your kitchen table."
+   ],
+   [
+    "h2",
+    "When the cheaper answer is right"
+   ],
+   [
+    "p",
+    "Not every house needs the full set. If only the drinking water bothers you, an RO at the sink may be all you want. If the water in your area is already soft, you may not need a softener at all. And in some places a salt softener is not allowed, so check the rule for your address before you pay for one."
+   ]
+  ],
+  "faq": [
+   [
+    "How much does it cost to install a water softener in Los Angeles?",
+    "There is no honest single number without seeing the house. Size, the valve and the distance from the main line to a drain change it the most. Compare quotes only after each company has tested the water and written down the model."
+   ],
+   [
+    "Is an expensive softener better than a cheap one?",
+    "A basic softener of the right size removes hardness just as an expensive one does. More money buys a better valve, less salt and water per cycle, an app or a longer warranty."
+   ],
+   [
+    "Is a water test needed before a quote?",
+    "For a softener or a whole house filter, yes. Hardness sets the size. A price given before anyone has measured is a guess."
+   ],
+   [
+    "Is it cheaper to buy the system online?",
+    "The equipment can be. Check who will put it in, who handles the warranty, and that the size fits your water before you order."
+   ]
+  ],
+  "sources": [
+   [
+    "Minnesota Department of Health: misleading water treatment sales",
+    "https://health.state.mn.us/communities/environment/water/factsheet/beware.html"
+   ],
+   [
+    "US EPA: home water testing (PDF)",
+    "https://www.epa.gov/sites/production/files/2015-11/documents/2005_09_14_faq_fs_homewatertesting.pdf"
+   ],
+   [
+    "Los Angeles County Sanitation Districts: automatic water softeners in the Santa Clarita Valley",
+    "https://www.lacsd.org/services/wastewater-programs-permits/automatic-water-softeners-in-the-scv"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ]
+  ],
+  "related": [
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filters"
+   ],
+   [
+    "ro",
+    "Reverse osmosis"
+   ],
+   [
+    "softener-repair",
+    "Softener not working"
+   ]
+  ]
  }
 ]

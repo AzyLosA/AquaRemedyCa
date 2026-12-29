@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aquaremedyca.com/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://aquaremedyca.com/guides/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://aquaremedyca.com/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aquaremedyca.com/guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aquaremedyca.com/guides/water-by-zip</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://aquaremedyca.com/guides/los-angeles-water</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://aquaremedyca.com/guides/san-fernando-valley-water</loc><lastmod>2026-12-26</lastmod></url>
@@ -122,9 +122,9 @@
   <url><loc>https://aquaremedyca.com/equipment/p/whole-house-wh1</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://aquaremedyca.com/equipment/p/whole-house-wh2</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://aquaremedyca.com/equipment/p/whole-house-wh3</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://aquaremedyca.com/equipment/softener</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://aquaremedyca.com/equipment/whole-house</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://aquaremedyca.com/equipment/ro</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://aquaremedyca.com/equipment/softener</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aquaremedyca.com/equipment/whole-house</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aquaremedyca.com/equipment/ro</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aquaremedyca.com/equipment/smart</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://aquaremedyca.com/equipment/hard-water-scale</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://aquaremedyca.com/equipment/chlorine-smell-bad-taste</loc><lastmod>2026-12-15</lastmod></url>
@@ -142,4 +142,7 @@
   <url><loc>https://aquaremedyca.com/equipment/p/flo-moen-shutoff</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://aquaremedyca.com/equipment/p/streamlabs-control</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://aquaremedyca.com/equipment/p/streamlabs-scout</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://aquaremedyca.com/equipment/ro-repair</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aquaremedyca.com/equipment/softener-repair</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aquaremedyca.com/guides/water-treatment-cost</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

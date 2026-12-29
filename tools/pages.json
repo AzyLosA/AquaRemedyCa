@@ -2,9 +2,9 @@
  {
   "slug": "softener",
   "service": "Water softeners",
-  "title": "Water Softeners in Los Angeles | AquaRemedy",
-  "desc": "Water softeners and service in Los Angeles, Ventura and Orange County. In-home hardness test, smart control valves. Call (818) 658-2558.",
-  "h1": "Water softeners",
+  "title": "Water Softener Systems in Los Angeles: Sizing, Salt, Service | AquaRemedy",
+  "desc": "Water softener systems for Los Angeles, Ventura and Orange County homes: how they work, how size is chosen, salt or salt-free, and what upkeep looks like. In-home hardness test. (818) 658-2558.",
+  "h1": "Water softeners in Los Angeles",
   "lead": "A softener removes the calcium and magnesium behind spots, scale and dry skin. It is sized to your measured hardness and your household, and a well-sized softener can run for years with little attention.",
   "hero": [
    "softener3",
@@ -54,6 +54,43 @@
    ],
    [
     "h2",
+    "How hard is the water where you live?"
+   ],
+   [
+    "p",
+    "It changes from one water company to the next, and sometimes inside one city. Burbank, Glendale and Pasadena run their own utilities. Santa Monica softens part of its supply. Long Beach has two zones with very different water. Look up your ZIP code in our water guide first, then test at the house, because the reading at your tap is what sets the size of the softener."
+   ],
+   [
+    "h2",
+    "What size softener does a house need?"
+   ],
+   [
+    "p",
+    "Size comes from three things: the hardness reading, how many people live in the house, and how much water runs at once. A softener that is too small regenerates too often and uses more salt. One that is too large for the household can sit too long between cycles. A bigger number on the box is not automatically better."
+   ],
+   [
+    "h2",
+    "Where it goes"
+   ],
+   [
+    "p",
+    "Most softeners sit near the point where the main line enters the house: a side yard wall, a garage or a utility room. It needs a drain for the rinse water and power for the valve. Garden irrigation is often kept on untreated water, so you do not spend salt on the lawn."
+   ],
+   [
+    "h2",
+    "Upkeep"
+   ],
+   [
+    "ul",
+    [
+     "Look into the brine tank about once a month and add salt when it is low",
+     "If the salt level never drops, there may be a salt bridge: a hard crust with empty space under it",
+     "After a power cut, check the clock on an older valve",
+     "If spots come back on the glass, test the water before buying parts"
+    ]
+   ],
+   [
+    "h2",
     "Softener or salt-free?"
    ],
    [
@@ -64,7 +101,7 @@
   "faq": [
    [
     "How hard is the water in Los Angeles?",
-    "It depends on the source and the neighborhood. It varies by neighborhood and water source; LADWP publishes yearly averages in its water quality report. An in-home test gives the number for your house. An in-home test tells you the number for your house."
+    "It depends on the source and the neighborhood. LADWP publishes yearly averages in its water quality report, and our ZIP code guide lists the figures by water company. An in-home test gives the number for your house."
    ],
    [
     "How often do I add salt?",
@@ -77,9 +114,33 @@
    [
     "Do you service softeners from other companies?",
     "Yes. We work with most brands: control valve settings, salt and resin questions, filter and media changes."
+   ],
+   [
+    "How long does a water softener last?",
+    "Many run for ten years or more. The valve, the resin and the tank age at different speeds, and the resin wears sooner in chlorinated water when there is no carbon filter ahead of it."
+   ],
+   [
+    "Is softened water safe to drink?",
+    "Softening swaps hardness minerals for a small amount of sodium. People on a low-sodium diet can ask their doctor, and many homes use a reverse osmosis faucet for drinking water."
    ]
   ],
   "related": [
+   [
+    "softener-repair",
+    "Water softener not working: what to check"
+   ],
+   [
+    "guides/water-treatment-cost",
+    "What decides the cost"
+   ],
+   [
+    "guides/water-by-zip",
+    "Water hardness by ZIP code"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
    [
     "hard-water-scale",
     "Hard water and scale"
@@ -101,14 +162,15 @@
     "Where softeners are banned"
    ]
   ],
-  "og": "p-softener-garage-side"
+  "og": "p-softener-garage-side",
+  "crumb": "Water softeners"
  },
  {
   "slug": "whole-house",
   "service": "Whole house water filtration",
-  "title": "Whole House Water Filters in Los Angeles | AquaRemedy",
-  "desc": "Whole house carbon filtration for chlorine and chloramine in Los Angeles homes. Sized to your flow rate, with bypass. Book a water test.",
-  "h1": "Whole house filtration",
+  "title": "Whole House Water Filtration Systems in Los Angeles | AquaRemedy",
+  "desc": "Whole house water filters for Los Angeles homes: carbon for chlorine and chloramine, how size is chosen, filter with or without a softener, and upkeep. In-home water test. (818) 658-2558.",
+  "h1": "Whole house water filters in Los Angeles",
   "lead": "A whole house filter treats water where it enters the home, so every shower, sink and appliance gets filtered water. In Los Angeles the main job is removing chloramine.",
   "hero": [
    "p-wholehouse-garage-front",
@@ -147,6 +209,42 @@
    [
     "p",
     "Most homes combine carbon filtration with a softener in one setup: carbon first for chloramine, then the softener for hardness."
+   ],
+   [
+    "h2",
+    "Filter, softener or both?"
+   ],
+   [
+    "p",
+    "They do different jobs. A carbon filter takes care of disinfectant taste and smell. A softener takes care of spots and scale. If your only complaint is the smell, a filter alone can be enough. If your only complaint is white crust, a softener is the part that matters. The water test shows which one your house needs."
+   ],
+   [
+    "h2",
+    "Tank or cartridge?"
+   ],
+   [
+    "ul",
+    [
+     "Carbon tank: more contact time, suits chloramine and larger homes, media lasts years",
+     "Cartridge housings: lower cost and smaller, but the cartridges need changing often and can slow the flow when they clog",
+     "Sediment pre-filter: useful where the water carries sand or rust, placed ahead of either one"
+    ]
+   ],
+   [
+    "h2",
+    "What it does not do"
+   ],
+   [
+    "p",
+    "A carbon filter does not remove hardness, and it is not a substitute for reverse osmosis at the drinking faucet. If you are worried about lead, PFAS or bacteria, start with a laboratory test, because a home kit cannot measure them. A product that claims to reduce a contaminant should have a certification for that exact contaminant."
+   ],
+   [
+    "h2",
+    "Upkeep"
+   ],
+   [
+    "p",
+    "Pre-filter cartridges are changed on a schedule or when the flow drops. Carbon media lasts years, depending on its volume and your water use. A total chlorine reading after the tank tells you if the carbon is still working."
    ]
   ],
   "faq": [
@@ -161,9 +259,25 @@
    [
     "Is a whole house filter enough for hard water?",
     "No. Carbon does not remove hardness. For spots and scale you need a softener as well."
+   ],
+   [
+    "Will a whole house filter lower my water pressure?",
+    "A correctly sized one should make little difference. A noticeable drop usually points to a clogged cartridge or a filter that is too small for the flow."
+   ],
+   [
+    "Do I need a whole house filter if I already have RO?",
+    "They cover different places. RO treats one faucet for drinking. A whole house filter treats the showers, the laundry and every other tap."
    ]
   ],
   "related": [
+   [
+    "guides/water-treatment-cost",
+    "What decides the cost"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "What a home water test shows"
+   ],
    [
     "chlorine-smell-bad-taste",
     "Chlorine smell and bad taste"
@@ -180,15 +294,16 @@
     "guides/chloramine-los-angeles",
     "Chloramine and how to remove it"
    ]
-  ]
+  ],
+  "crumb": "Whole house filtration"
  },
  {
   "slug": "ro",
   "service": "Reverse osmosis drinking water systems",
-  "title": "Reverse Osmosis Drinking Water Systems in Los Angeles | AquaRemedy",
-  "desc": "Tank and tankless reverse osmosis systems for under the sink in Los Angeles homes, with options such as remineralization, a leak mat and a leak sensor. Book a water test.",
-  "h1": "Drinking water systems",
-  "lead": "Reverse osmosis at the kitchen sink gives you water for drinking and cooking that is cleaner than bottled, with a dedicated faucet and filters you can change yourself.",
+  "title": "Reverse Osmosis Water Systems in Los Angeles: Tank and Tankless | AquaRemedy",
+  "desc": "Under-sink reverse osmosis systems for Los Angeles kitchens: tank or tankless, what fits your cabinet, filter changes, remineralization and leak sensor options. (818) 658-2558.",
+  "h1": "Reverse osmosis drinking water in Los Angeles",
+  "lead": "Reverse osmosis at the kitchen sink gives you filtered water for drinking and cooking from its own faucet, with no bottles to carry.",
   "hero": [
    "ro9",
    "Tankless reverse osmosis system on a leak mat with a leak sensor under a kitchen sink"
@@ -243,6 +358,22 @@
    [
     "p",
     "An RO can also feed the refrigerator for filtered ice and water, if you want it."
+   ],
+   [
+    "h2",
+    "Will it fit under your sink?"
+   ],
+   [
+    "p",
+    "Measure the free space next to the disposal and the drain. A tankless unit is a tall narrow box and needs a power outlet nearby. A tank system needs room for the filters and for a round tank, but no outlet. Most sinks have a spare hole or a soap dispenser hole where the faucet can go; a stone counter without one is a separate conversation."
+   ],
+   [
+    "h2",
+    "What about the filters?"
+   ],
+   [
+    "p",
+    "Pre-filters and post-filters are usually changed every 6 to 12 months. The membrane lasts longer, often two years or more, depending on the water. Late pre-filters are the most expensive habit, because chlorine and sediment then reach the membrane. Your system’s manual has the schedule for your model."
    ]
   ],
   "faq": [
@@ -257,9 +388,29 @@
    [
     "Can I have RO if I rent?",
     "Often yes. Many systems fit with minimal changes to the cabinet; ask your landlord first."
+   ],
+   [
+    "How much water does RO waste?",
+    "Every RO system sends some water to the drain. Newer tankless units send less than older tank systems. The ratio is printed in the specifications of each model."
+   ],
+   [
+    "Is a whole house RO worth it?",
+    "Rarely for a home on city water. A softener and a carbon filter for the house, plus RO at the kitchen sink, covers what most people want with far less equipment and waste water."
    ]
   ],
   "related": [
+   [
+    "ro-repair",
+    "RO slow, noisy or leaking: what to check"
+   ],
+   [
+    "guides/tank-vs-tankless-ro",
+    "Tank or tankless RO"
+   ],
+   [
+    "guides/water-treatment-cost",
+    "What decides the cost"
+   ],
    [
     "brio-drinking-water",
     "Brio drinking water equipment"
@@ -276,7 +427,8 @@
     "chlorine-smell-bad-taste",
     "Chlorine smell and bad taste"
    ]
-  ]
+  ],
+  "crumb": "Drinking water (RO)"
  },
  {
   "slug": "smart",
@@ -572,6 +724,270 @@
    [
     "hard-water-scale",
     "Hard water and scale"
+   ]
+  ]
+ },
+ {
+  "slug": "ro-repair",
+  "service": "Reverse osmosis service",
+  "crumb": "RO repair and service",
+  "title": "Reverse Osmosis Repair and Filter Service in Los Angeles | AquaRemedy",
+  "desc": "RO water slow, noisy, leaking or running to the drain? What usually causes it, what you can check yourself, and when filters or the membrane are due. Most brands, Los Angeles area. (818) 658-2558.",
+  "h1": "Reverse osmosis repair and filter service",
+  "lead": "Most RO problems come down to a late filter, the wrong air pressure in the tank or one small valve. Start with the symptom below. Several of these you can check yourself in a few minutes.",
+  "hero": [
+   "p-ro-hot-level",
+   "Tankless reverse osmosis unit and instant hot water unit under a kitchen sink"
+  ],
+  "body": [
+   [
+    "h2",
+    "Water comes out slowly"
+   ],
+   [
+    "p",
+    "Check the date on the filters first. A clogged pre-filter is a common reason, and the cheapest one to fix. On a system with a tank, the next suspect is air pressure: with the tank empty it should be about 7 to 8 psi. Too little or too much and the faucet slows to a trickle after the first glass. If both are fine, the membrane may be at the end of its life, or the pressure in the house is low."
+   ],
+   [
+    "h2",
+    "It never stops running to the drain"
+   ],
+   [
+    "p",
+    "A little drain flow while the system makes water is normal. If you still hear it hours after the last glass, a shutoff valve, a check valve or the flow restrictor may have failed, or the tank never reaches full pressure. It is worth fixing soon, because the water runs day and night."
+   ],
+   [
+    "h2",
+    "The taste changed"
+   ],
+   [
+    "ul",
+    [
+     "Flat or stale taste: the last carbon filter is often due",
+     "Chlorine taste: the pre-filters are spent, and the membrane is now exposed to chlorine",
+     "Salty or like tap water: a TDS meter on the tap and on the RO faucet shows if the membrane is still working"
+    ]
+   ],
+   [
+    "h2",
+    "Water under the sink"
+   ],
+   [
+    "p",
+    "Close the small valve that feeds the RO, then the valve on top of the tank. Dry everything and watch where the first drop appears. Fittings, filter housings after a filter change, and the drain clamp are the usual places. If you cannot find the feed valve, close the cold water stop under the sink."
+   ],
+   [
+    "h2",
+    "A tankless unit shows a light or a code"
+   ],
+   [
+    "p",
+    "On most tankless units the light is a filter reminder, and it has to be reset after the change. A code is specific to the model, so look it up in the manual or read it to us on the phone. Unplugging the unit for a minute clears some of them."
+   ],
+   [
+    "h2",
+    "When filters are due"
+   ],
+   [
+    "ul",
+    [
+     "Sediment and carbon pre-filters: usually every 6 to 12 months",
+     "Carbon post-filter: usually about once a year",
+     "Membrane: often two years or more, depending on the water",
+     "Remineralization cartridge: usually about once a year"
+    ]
+   ],
+   [
+    "p",
+    "Your manual comes first. Hard water and heavy use shorten all of these."
+   ],
+   [
+    "h2",
+    "Repair it or replace it?"
+   ],
+   [
+    "p",
+    "If the filters are standard sizes and the leak is at a fitting, repair usually makes sense. If the maker no longer sells the cartridges, or the housings are cracked, put the money toward a new system instead."
+   ],
+   [
+    "h2",
+    "What helps us before a visit"
+   ],
+   [
+    "p",
+    "A photo of the system and of the label, the age if you know it, and the symptom. We work with most brands, including systems another company put in."
+   ]
+  ],
+  "faq": [
+   [
+    "Do you service RO systems you did not sell?",
+    "Yes, most brands. Send a photo of the label so we can check that filters and parts are still available."
+   ],
+   [
+    "How often should a reverse osmosis system be serviced?",
+    "About once a year suits most homes: filters, tank pressure, a look at every fitting, and a TDS reading before and after the membrane."
+   ],
+   [
+    "How long does a reverse osmosis system last?",
+    "Many work for ten years or more with filters changed on time. The housings, the faucet and the valves are the parts that age."
+   ],
+   [
+    "Can I change the filters myself?",
+    "On many systems, yes. Close the feed valve, release the pressure at the faucet, and follow the manual for the order of the cartridges and the first flush."
+   ],
+   [
+    "Why is my RO slow only for the second glass?",
+    "That points to the tank. It empties in the first glass and the air pressure is off, or the system has not had time to refill it."
+   ]
+  ],
+  "related": [
+   [
+    "ro",
+    "Reverse osmosis drinking water"
+   ],
+   [
+    "softener-repair",
+    "Water softener not working"
+   ],
+   [
+    "guides/tank-vs-tankless-ro",
+    "Tank or tankless RO"
+   ],
+   [
+    "smart",
+    "Leak sensors and shutoff"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ]
+ },
+ {
+  "slug": "softener-repair",
+  "service": "Water softener service",
+  "crumb": "Softener repair and service",
+  "title": "Water Softener Repair and Service in Los Angeles | AquaRemedy",
+  "desc": "Softener not using salt, spots back on the glass, water in the salt tank? What to check first, what it usually means, and repair or replace. Most brands, Los Angeles area. (818) 658-2558.",
+  "h1": "Water softener repair and service",
+  "lead": "When the spots come back, the softener is not always broken. Often it is out of salt, stuck behind a salt bridge or set to the wrong time. Check these first.",
+  "hero": [
+   "p-wholehouse-wall",
+   "Water softener, carbon tank, brine tank and blue sediment filter against a white wall"
+  ],
+  "body": [
+   [
+    "h2",
+    "Four checks before you call anyone"
+   ],
+   [
+    "ul",
+    [
+     "Is there salt, and is it above the water line?",
+     "Push a broom handle gently into the salt. If it hits a crust with empty space below, that is a salt bridge",
+     "Is the valve plugged in and showing the right time?",
+     "Is the bypass open to the softener? It is easy to leave it in bypass after other work"
+    ]
+   ],
+   [
+    "h2",
+    "The salt level never goes down"
+   ],
+   [
+    "p",
+    "The softener is not pulling brine. A salt bridge is the simple cause. Others are a clogged injector, a blocked brine line, or a valve that no longer starts its cycle. Until it is fixed, the water going into the house is hard."
+   ],
+   [
+    "h2",
+    "The salt tank is full of water"
+   ],
+   [
+    "p",
+    "Some water at the bottom is normal. Water near the top is not. It usually means the valve cannot draw the brine out, the drain line is kinked, or the float is stuck. Put the softener in bypass if the level is still rising."
+   ],
+   [
+    "h2",
+    "Hard water even with salt in the tank"
+   ],
+   [
+    "p",
+    "Test the water at an outside tap and at a kitchen tap. Many outside taps are not softened, so the two numbers side by side tell you a lot. If the softened side is hard, the settings may not match your water, the household may have outgrown the tank, or the resin may be worn out."
+   ],
+   [
+    "h2",
+    "Low pressure or beads in the water"
+   ],
+   [
+    "p",
+    "Put the softener in bypass. If the pressure comes back, the restriction is inside the softener. Small amber or black beads at a faucet are resin, which means a broken part inside the tank. Leave it in bypass until someone has looked at it."
+   ],
+   [
+    "h2",
+    "It runs at the wrong hour or never stops"
+   ],
+   [
+    "p",
+    "Older valves lose the time in a power cut. If the drain runs for hours, the valve is stuck partway through a cycle. Bypass it and unplug it, so it does not waste water while you wait."
+   ],
+   [
+    "h2",
+    "Repair it or replace it?"
+   ],
+   [
+    "p",
+    "A clogged injector, a brine line or a setting is a small job on a softener of any age. A worn valve and old resin together, on a system over ten or fifteen years old, is the point where a new one deserves a look. The hardness reading helps you decide."
+   ],
+   [
+    "h2",
+    "What a visit usually looks like"
+   ],
+   [
+    "p",
+    "It usually starts with a hardness reading before and after the softener, then the salt, the brine tank and the valve settings. What comes next depends on the system and on what you want done. We work with most brands, including systems another company put in."
+   ]
+  ],
+  "faq": [
+   [
+    "Is it worth repairing a water softener?",
+    "Often, if the tank is sound and parts for the valve are still sold. When both the valve and the resin are worn out, compare the repair with a new system."
+   ],
+   [
+    "How long does a water softener last?",
+    "Many run for ten to fifteen years. Good settings and a carbon filter ahead of the softener help the resin last."
+   ],
+   [
+    "Who services water softeners from other companies?",
+    "We work with most brands. A few makers sell parts only through their own dealers, so a photo of the valve is a good first step."
+   ],
+   [
+    "How often should a water softener be serviced?",
+    "About once a year is reasonable: a hardness reading, a look at the brine tank and a check of the valve settings."
+   ],
+   [
+    "Can I just add more salt?",
+    "Only if the tank is low. If the salt is not going down, more salt can make a bridge worse."
+   ]
+  ],
+  "related": [
+   [
+    "softener",
+    "Water softeners in Los Angeles"
+   ],
+   [
+    "ro-repair",
+    "Reverse osmosis repair and filter service"
+   ],
+   [
+    "hard-water-scale",
+    "Hard water and scale"
+   ],
+   [
+    "guides/water-by-zip",
+    "Water hardness by ZIP code"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
    ]
   ]
  }
