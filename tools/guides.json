@@ -305,6 +305,10 @@
     "Glendale water"
    ],
    [
+    "guides/thousand-oaks-water",
+    "Thousand Oaks water"
+   ],
+   [
     "guides/home-water-test-los-angeles",
     "Home water test: what it shows"
    ]
@@ -703,6 +707,10 @@
    [
     "guides/glendale-water",
     "Glendale water"
+   ],
+   [
+    "guides/thousand-oaks-water",
+    "Thousand Oaks water"
    ],
    [
     "guides/pasadena-water",
@@ -2172,6 +2180,222 @@
   ]
  },
  {
+  "slug": "thousand-oaks-water",
+  "dir": "guides",
+  "modified": "2026-12-29",
+  "title": "Thousand Oaks Water: How Hard It Is and Who Supplies It",
+  "h1": "Three companies sell water in Thousand Oaks. The hardness barely changes",
+  "crumb": "Thousand Oaks water",
+  "desc": "The city, California American Water and Cal Water all buy from the same wholesaler. The 2025 reports put it at 140 to 164 mg/L, about 8 to 10 grains per gallon. What that means for a softener in Thousand Oaks, Newbury Park and Westlake Village.",
+  "lead": "Two neighbors in Thousand Oaks can pay their water bills to different companies and still scrub the same white crust off the same kind of faucet. The name on the bill changes from one part of town to the next. The water behind it mostly doesn't.",
+  "hero": [
+   "p-softener-steel-garden",
+   "Stainless steel softener and carbon tanks, a black brine tank and a sediment filter on copper pipe beside a garden wall"
+  ],
+  "service": "Thousand Oaks water guide",
+  "body": [
+   [
+    "h2",
+    "Whose name is on your bill"
+   ],
+   [
+    "p",
+    "The City of Thousand Oaks runs one of the systems and delivers to roughly 17,000 homes and businesses. California American Water covers Newbury Park and other parts of Thousand Oaks. California Water Service, usually called Cal Water, has the Westlake Village side of the city. The city's conservation page also mentions customers of the Camrosa Water District."
+   ],
+   [
+    "p",
+    "The first three buy their water from the same place, the Calleguas Municipal Water District. The city said in May 2025 that all of its supply, from every company, comes from the State Water Project, directly or indirectly. It's Northern California water that starts at Lake Oroville. Camrosa publishes its own report. We haven't checked its numbers, so nothing below is about Camrosa."
+   ],
+   [
+    "h2",
+    "What the 2025 reports measured"
+   ],
+   [
+    "p",
+    "Calleguas gets its water from three sources, and its report gives an average hardness for each one:"
+   ],
+   [
+    "ul",
+    [
+     "Metropolitan's Jensen plant in Granada Hills, 94% of the district's supply: 140 mg/L, about 8.2 grains per gallon (range 137 to 142)",
+     "The Lake Bard filtration plant, 5%: 164 mg/L, about 9.6 grains (range 161 to 169)",
+     "The Las Posas wells, where the district stores water underground, 1%: 146 mg/L, about 8.5 grains (range 145 to 147)"
+    ]
+   ],
+   [
+    "p",
+    "California American Water and Cal Water print the same three averages in their own 2025 reports. The shares are for the whole Calleguas district, which serves about three quarters of Ventura County's population, so they don't tell you what reached your street on a given day."
+   ],
+   [
+    "p",
+    "By the U.S. Geological Survey's scale, all of it is hard: the range for that word is 121 to 180 mg/L. It is still a good deal softer than Burbank, where the city reports 286."
+   ],
+   [
+    "h2",
+    "So is a softener worth it?"
+   ],
+   [
+    "p",
+    "This is a middle case, and we'd rather say so than sell you on a disaster. The county's public works department has written that in Thousand Oaks, Simi Valley and Moorpark, untreated tap water will leave buildup, but slowly. That fits the numbers."
+   ],
+   [
+    "p",
+    "At 8 or 9 grains, a softener earns its place if you have a tankless water heater, glass showers, dark stone, or a big household running hot water all day. If your complaint is a few spots on the glasses, you may be happy without one."
+   ],
+   [
+    "p",
+    "If you do buy, size it for the water you have. Some online calculators start from a much higher regional figure and end up recommending a bigger machine. Have the hardness checked at your own tap first."
+   ],
+   [
+    "h2",
+    "Can you have a salt softener here?"
+   ],
+   [
+    "p",
+    "We searched in December 2026 and didn't find a ban for homes in Thousand Oaks. That isn't proof there is none. Rules like this are set by whoever takes your wastewater, and other places in Ventura County, among them Santa Paula and Fillmore, do prohibit new self-regenerating softeners. Call the city at (805) 449-2100 and ask who handles the sewer at your address and whether a softener may drain to it."
+   ],
+   [
+    "p",
+    "The county has a fair point about salt, too. Whatever a softener rinses away ends up in the wastewater, and salty wastewater is harder to reuse on crops. A correctly sized softener that regenerates by gallons used, not on a timer, uses less."
+   ],
+   [
+    "h2",
+    "The smell is a separate problem"
+   ],
+   [
+    "p",
+    "California American Water says its supply here is treated with chloramines, which are chlorine joined with ammonia. The highest yearly average in its 2025 report was 2.4 parts per million, against a federal limit of 4. The same report says chloramines have to be removed before the water goes into an aquarium or a kidney dialysis machine."
+   ],
+   [
+    "p",
+    "A softener does nothing about it. Catalytic carbon does, if there is enough of it for the flow of the house. If you only care about the water you drink and cook with, reverse osmosis at the kitchen sink is the smaller job, and it takes out much of the dissolved mineral at that faucet as well."
+   ],
+   [
+    "h2",
+    "What to test"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon. Expect something near 8 or 9, and look into it if you get a very different number",
+     "Total and free chlorine",
+     "Total dissolved solids and pH",
+     "Static water pressure. The California Plumbing Code calls for a regulator above 80 psi"
+    ]
+   ],
+   [
+    "p",
+    "If the house already has a softener, test before it and after it. Zero hardness after the tank means it is doing its job. The same number on both sides means you've been carrying salt bags for nothing."
+   ]
+  ],
+  "faq": [
+   [
+    "Is Thousand Oaks water hard?",
+    "Yes, moderately so for this region. The 2025 reports list averages of 140 to 164 mg/L, about 8 to 10 grains per gallon. The U.S. Geological Survey calls 121 to 180 mg/L hard."
+   ],
+   [
+    "Who is my water company in Thousand Oaks?",
+    "The City of Thousand Oaks, California American Water (Newbury Park and other parts of the city) or California Water Service (Westlake Village side). The city also mentions Camrosa Water District customers. Your bill has the name."
+   ],
+   [
+    "Is the water in Newbury Park or Westlake Village different?",
+    "Not by much. California American Water and Cal Water buy from the same wholesaler as the city, Calleguas Municipal Water District, and their 2025 reports list the same hardness averages by source."
+   ],
+   [
+    "Does Thousand Oaks water have chloramine?",
+    "California American Water's 2025 report for Thousand Oaks and Newbury Park says its supply is treated with chloramines. Catalytic carbon or reverse osmosis reduces it. A softener does not."
+   ],
+   [
+    "Does AquaRemedy work in Thousand Oaks?",
+    "Yes. We test water at homes in Thousand Oaks, Newbury Park and Westlake Village, and across Los Angeles, Ventura and Orange counties. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/water-by-zip",
+    "Look up your ZIP code"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/san-fernando-valley-water",
+    "San Fernando Valley water"
+   ],
+   [
+    "guides/burbank-water",
+    "Burbank water"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Calleguas Municipal Water District: 2025 annual water quality report (PDF)",
+    "https://www.calleguas.com/wp-content/uploads/2025/06/Calleguas-Annual-Water-Quality-Report-2025-Final-Report.pdf"
+   ],
+   [
+    "California American Water: 2025 report for Thousand Oaks and Newbury Park (PDF)",
+    "https://amwater.com/resources/ccr/thousandoaks.pdf"
+   ],
+   [
+    "California Water Service: 2025 report for Westlake (PDF, Spanish edition)",
+    "https://www.calwater.com/docs/ccr/2025/wlk-wlk-2025_spanish.pdf"
+   ],
+   [
+    "City of Thousand Oaks: where the water comes from and who sells it (May 2025)",
+    "https://toaks.gov/index.php?prrid=134&amp;section=gogreenblog"
+   ],
+   [
+    "City of Thousand Oaks: water quality report page",
+    "https://toaks.gov/waterqualityreport"
+   ],
+   [
+    "City of Thousand Oaks: water conservation questions",
+    "https://toaks.gov/waterconservationfaq"
+   ],
+   [
+    "Ventura County Public Works: when softeners are hard on the environment (2022)",
+    "https://publicworks.venturacounty.gov/2022/06/06/eye-on-the-environment-conditions-for-water-conditioning-when-softeners-are-hard-on-the-environment/"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
   "slug": "orange-county-water",
   "dir": "guides",
   "title": "Orange County Water: Hardness by City and the Irvine Softener Rule | AquaRemedy",
@@ -2877,6 +3101,10 @@
     "Home water test: what it shows"
    ],
    [
+    "guides/thousand-oaks-water",
+    "Thousand Oaks water"
+   ],
+   [
     "guides/long-beach-water",
     "Long Beach water"
    ]
@@ -3015,6 +3243,10 @@
    [
     "hard-water-scale",
     "Hard water and scale"
+   ],
+   [
+    "guides/thousand-oaks-water",
+    "Thousand Oaks water"
    ],
    [
     "guides/service-area",
@@ -3354,6 +3586,10 @@
    [
     "guides/long-beach-water",
     "Long Beach water"
+   ],
+   [
+    "guides/thousand-oaks-water",
+    "Thousand Oaks water"
    ],
    [
     "guides/beverly-hills-water",

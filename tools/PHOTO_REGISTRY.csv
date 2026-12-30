@@ -22,7 +22,7 @@ p-ro-aquasure-mat,landscape,800x467,
 p-ro-brio-tidy,portrait,441x588,/
 p-ro-chiller-hot,landscape,800x490,/guides/service-area
 p-ro-hot-card,portrait,420x560,
-p-ro-hot-level,landscape,800x493,
+p-ro-hot-level,landscape,800x493,/equipment/ro-repair
 p-ro-hot-white,landscape,800x493,
 p-ro-hot-wood,landscape,800x527,/guides/tank-vs-tankless-ro
 p-ro-mat,landscape,800x500,
@@ -40,15 +40,16 @@ p-softener-garage,portrait,391x800,/equipment/hard-water-scale
 p-softener-garage-front,landscape,800x702,/guides/santa-monica-water
 p-softener-garage-side,portrait,391x800,/equipment/softener
 p-softener-pad,portrait,600x800,/
+p-softener-steel-garden,portrait,585x870,/guides/thousand-oaks-water
 p-softener-stone-carbon,portrait,361x800,/guides/encino-water
 p-softener-stone-side,portrait,333x800,/guides/studio-city-water
 p-softener-stone-wall,portrait,800x1176,/guides/beverly-hills-water
-p-stainless-front,portrait,600x800,/
+p-stainless-front,portrait,600x800,/guides/ / /privacy-policy /terms-of-use
 p-stainless-garage,portrait,357x660,
 p-stainless-siding,portrait,507x676,/
 p-valve-heads,landscape,800x646,/
 p-wholehouse-garage-front,portrait,560x800,/equipment/whole-house
-p-wholehouse-wall,portrait,476x634,
+p-wholehouse-wall,portrait,476x634,/equipment/softener-repair
 problem-hard-water-1,landscape,800x500,/guides/orange-county-water
 problem-hard-water-2,landscape,800x500,/guides/water-softener-rules
 prod-brio-aquus-2,landscape,800x800,/equipment/p/brio-aquus
@@ -284,7 +285,7 @@ prod-streamlabs-scout,landscape,800x800,/equipment/catalog/brand-streamlabs /equ
 prod-streamlabs-scout-2,landscape,800x800,/equipment/p/streamlabs-scout
 prod-streamlabs-scout-3,landscape,800x800,/equipment/p/streamlabs-scout
 ro1,landscape,800x500,
-ro8,landscape,800x602,
+ro8,landscape,800x602,/guides/water-treatment-cost
 ro9,landscape,800x500,/equipment/ro
 smart3,landscape,800x500,/equipment/smart /
 smart4,landscape,800x500,/equipment/smart
