@@ -34,6 +34,7 @@
   var RULES = {
     scv: 'The Santa Clarita Valley does not allow softeners that rinse salt into the sewer.',
     irwd: 'Irvine Ranch Water District does not allow softeners that rinse salt into the sewer.',
+    lv: 'State orders cite a prohibition on softeners that rinse salt into the Las Virgenes and Triunfo sewer system. Ask the district before you buy one.',
     sewer: 'We found a local rule here against softeners that rinse salt into the sewer.'
   };
 

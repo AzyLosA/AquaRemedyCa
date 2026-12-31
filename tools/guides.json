@@ -309,6 +309,10 @@
     "Thousand Oaks water"
    ],
    [
+    "guides/calabasas-water",
+    "Calabasas water"
+   ],
+   [
     "guides/home-water-test-los-angeles",
     "Home water test: what it shows"
    ]
@@ -2182,7 +2186,7 @@
  {
   "slug": "thousand-oaks-water",
   "dir": "guides",
-  "modified": "2026-12-29",
+  "modified": "2026-12-30",
   "title": "Thousand Oaks Water: How Hard It Is and Who Supplies It",
   "h1": "Three companies sell water in Thousand Oaks. The hardness barely changes",
   "crumb": "Thousand Oaks water",
@@ -2253,6 +2257,10 @@
    [
     "p",
     "We searched in December 2026 and didn't find a ban for homes in Thousand Oaks. That isn't proof there is none. Rules like this are set by whoever takes your wastewater, and other places in Ventura County, among them Santa Paula and Fillmore, do prohibit new self-regenerating softeners. Call the city at (805) 449-2100 and ask who handles the sewer at your address and whether a softener may drain to it."
+   ],
+   [
+    "p",
+    "The Los Angeles County side of Westlake Village is a different story. It belongs to the Las Virgenes district, and state orders cite a prohibition on self-regenerating softeners in that sewer system. If Las Virgenes is on your bill, call them first."
    ],
    [
     "p",
@@ -2352,6 +2360,10 @@
     "Drinking water (RO)"
    ],
    [
+    "guides/calabasas-water",
+    "Calabasas water"
+   ],
+   [
     "guides/service-area",
     "Where we work"
    ]
@@ -2384,6 +2396,222 @@
    [
     "Ventura County Public Works: when softeners are hard on the environment (2022)",
     "https://publicworks.venturacounty.gov/2022/06/06/eye-on-the-environment-conditions-for-water-conditioning-when-softeners-are-hard-on-the-environment/"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "calabasas-water",
+  "dir": "guides",
+  "modified": "2026-12-30",
+  "title": "Calabasas Water: Hardness and the Softener Rule to Check",
+  "h1": "Calabasas water is hard. Ask about the sewer before you buy a softener",
+  "crumb": "Calabasas water",
+  "desc": "Las Virgenes water averaged 142 mg/L in 2025, about 8 grains per gallon. State orders also list a prohibition on salt softeners for the local sewer system. What that means in Calabasas, Agoura Hills, Hidden Hills and Westlake Village.",
+  "lead": "A plumber quotes a softener for the garage, the glass shower in the new bathroom is already spotting, and it seems like an easy yes. In Calabasas there is one phone call to make first, and it isn't about the water coming in. It's about the water going out.",
+  "hero": [
+   "p-ro-white-cabinet",
+   "White tankless reverse osmosis unit with three filter cartridges standing in a white kitchen sink cabinet"
+  ],
+  "service": "Calabasas water guide",
+  "body": [
+   [
+    "h2",
+    "Every drop is imported"
+   ],
+   [
+    "p",
+    "Calabasas, Agoura Hills, Hidden Hills and Westlake Village get their water from the Las Virgenes Municipal Water District, along with nearby unincorporated parts of western Los Angeles County. The district has no local drinking water of its own. Its report says the supply starts at Lake Oroville, in Northern California, and is treated by the Metropolitan Water District before it gets here."
+   ],
+   [
+    "p",
+    "Some of it waits in the hills. The Las Virgenes Reservoir, just south of Westlake Village, is the backup supply, and its water is filtered again before it goes out. In 2026 the district ran that plant from July 22 and planned to keep it on until the end of September. It warned customers that the water might smell or taste different during those weeks, and that homes near the plant could notice more chlorine. If your tap changes in late summer, that may be all it is."
+   ],
+   [
+    "h2",
+    "How hard it is"
+   ],
+   [
+    "p",
+    "The district's report on 2025 gives two figures:"
+   ],
+   [
+    "ul",
+    [
+     "In the district's own pipes: 142 mg/L on average, about 8.3 grains per gallon, with readings from 119 to 176 (7 to 10.3 grains)",
+     "At Metropolitan's Jensen plant, where the water is treated: 140 mg/L, about 8.2 grains"
+    ]
+   ],
+   [
+    "p",
+    "The U.S. Geological Survey calls 121 to 180 mg/L hard. You'll see it on shower glass and dark stone, and a tankless water heater will need descaling. It's still about half as hard as Burbank, where the city reports 286."
+   ],
+   [
+    "h2",
+    "The softener rule most people miss"
+   ],
+   [
+    "p",
+    "Homes on the sewer here send their wastewater to the Tapia plant, which Las Virgenes shares with its neighbor, the Triunfo Water & Sanitation District. Tapia turns much of it into recycled water for parks, school grounds and golf courses. It also has a state limit on chloride, one of the two parts of table salt. A regular softener rinses itself with salt brine and sends the brine down the drain."
+   ],
+   [
+    "p",
+    "In a 2017 letter to the regional water board, the two districts' joint authority wrote of its own \"prohibition of self-regenerating water softeners.\" The board's 2017 order told Las Virgenes to do more to publicize it. The order was amended in July 2022, and among the things the district must keep doing is this line: \"Enforce prohibitions on self-regenerating water softeners.\""
+   ],
+   [
+    "p",
+    "Now the part we don't know. We looked for the text of the rule in December 2026 and couldn't find it, and the district's drinking water report doesn't mention softeners at all. So we can't tell you the date it took effect, how it treats a softener that is already in the garage, or whether it reaches a house on a septic tank."
+   ],
+   [
+    "p",
+    "The district can. Call (818) 251-2100, give your address, and ask whether a home there may have a self-regenerating softener that drains to the sewer. Ask for the answer by email. If someone is trying to sell you a softener in Calabasas, ask them the same thing."
+   ],
+   [
+    "h2",
+    "What still works without the salt"
+   ],
+   [
+    "ul",
+    [
+     "An exchange tank gives you soft water with no brine in your drain, because a company swaps the tank and rinses it somewhere else. Ask the district whether it accepts them",
+     "A salt-free conditioner slows new scale. The water stays hard and you'll still wipe the glass",
+     "Whole house catalytic carbon takes on the chloramine smell. It does nothing for hardness",
+     "Reverse osmosis at the kitchen sink takes out most of the dissolved minerals, for one faucet"
+    ]
+   ],
+   [
+    "p",
+    "At about 8 grains, some households find that carbon for the house and reverse osmosis for drinking cover what was bothering them. Others can't stand the spots. It helps to know which one you are before you spend anything."
+   ],
+   [
+    "h2",
+    "The smell"
+   ],
+   [
+    "p",
+    "Las Virgenes disinfects with chloramines, which are chlorine joined with ammonia. The highest yearly average in its 2025 figures was 1.91 parts per million, and the federal limit is 4. Letting a pitcher stand overnight does little for chloramine. Catalytic carbon removes it, if there is enough carbon for the flow of the house."
+   ],
+   [
+    "p",
+    "The district also says PFOA and PFOS, the two best known of the \"forever chemicals,\" have not been found in its drinking water."
+   ],
+   [
+    "h2",
+    "What to test at your tap"
+   ],
+   [
+    "ul",
+    [
+     "Hardness. Expect 7 to 10 grains per gallon, and look into it if you get a very different number",
+     "Total and free chlorine",
+     "Total dissolved solids and pH",
+     "Static water pressure, above all on a hillside. The California Plumbing Code calls for a regulator above 80 psi"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Is Calabasas water hard?",
+    "Yes. The Las Virgenes Municipal Water District reports an average of 142 mg/L for 2025, about 8 grains per gallon, with a range of 119 to 176 mg/L."
+   ],
+   [
+    "Are water softeners banned in Calabasas?",
+    "Regional water board orders from 2017 and 2022 refer to a prohibition on self-regenerating softeners in the Las Virgenes sewer system, and the 2022 order tells the district to keep enforcing it. We couldn't find the text of the rule. Call the district at (818) 251-2100 before you buy one."
+   ],
+   [
+    "Does this apply in Agoura Hills, Hidden Hills and Westlake Village?",
+    "They are in the Las Virgenes district too, so ask the same question there. Part of the Westlake Village area is in Ventura County and has other water and sewer providers. Your bills have the names."
+   ],
+   [
+    "Does Las Virgenes water have chloramine?",
+    "Yes. The district says its water is disinfected with chloramines. Catalytic carbon or reverse osmosis reduces it. A softener does not."
+   ],
+   [
+    "Does AquaRemedy work in Calabasas?",
+    "Yes. We test water at homes in Calabasas, Agoura Hills, Hidden Hills and Westlake Village. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ],
+   [
+    "guides/water-by-zip",
+    "Look up your ZIP code"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "guides/thousand-oaks-water",
+    "Thousand Oaks water"
+   ],
+   [
+    "guides/san-fernando-valley-water",
+    "San Fernando Valley water"
+   ],
+   [
+    "guides/tank-vs-tankless-ro",
+    "Tank or tankless RO"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Las Virgenes Municipal Water District: water quality report, 2025 data",
+    "https://www.lvmwd.gov/water-quality-report-2025"
+   ],
+   [
+    "Las Virgenes Municipal Water District: 2025 report (PDF)",
+    "https://www.lvmwd.gov/files/a5db86530/2025+LVMWD+Water+Quality+Report+FINAL.pdf"
+   ],
+   [
+    "Las Virgenes Municipal Water District: the cities it serves",
+    "https://www.lvmwd.gov/the-district"
+   ],
+   [
+    "Las Virgenes Municipal Water District: Westlake Filtration Plant in summer 2026",
+    "https://www.lvmwd.gov/westlake-filtration-plant-online"
+   ],
+   [
+    "Las Virgenes Municipal Water District: reservoir, Tapia and other facilities",
+    "https://www.lvmwd.gov/las-virgenes-reservoir"
+   ],
+   [
+    "Los Angeles Regional Water Quality Control Board: Tapia order, June 2017 (PDF)",
+    "https://www.lvmwd.gov/files/e4fc109b3/060117+Tapia+Adopted+TSO+R420170125+CI+4760.pdf"
+   ],
+   [
+    "Los Angeles Regional Water Quality Control Board: Tapia order as amended, July 2022 (PDF)",
+    "https://waterboards.ca.gov/rwqcb4/board_decisions/adopted_orders/docs/4760_R4-2017-0125-A01_TSO.pdf"
+   ],
+   [
+    "Las Virgenes-Triunfo Joint Powers Authority: comments to the board, 2017 (PDF)",
+    "https://www.waterboards.ca.gov/losangeles/board_decisions/tentative_orders/individual/npdes/tapia/2017_0519/LasVirgenes-TrifunoJointPowersAuthorityComments.pdf"
    ],
    [
     "USGS: hardness of water",
@@ -3105,6 +3333,10 @@
     "Thousand Oaks water"
    ],
    [
+    "guides/calabasas-water",
+    "Calabasas water"
+   ],
+   [
     "guides/long-beach-water",
     "Long Beach water"
    ]
@@ -3116,7 +3348,7 @@
   "title": "Where Salt Water Softeners Are Banned Near Los Angeles | AquaRemedy",
   "h1": "Your neighbor's water softener may be illegal at your address",
   "crumb": "Where softeners are banned",
-  "desc": "Santa Clarita, Newhall Ranch, Irvine, Santa Paula, Fillmore and Piru restrict salt water softeners. What each agency says, which systems it still accepts, and who to call before you buy.",
+  "desc": "Santa Clarita, Newhall Ranch, Irvine, Las Virgenes, Santa Paula, Fillmore and Piru restrict salt water softeners. What each agency says, which systems it still accepts, and who to call before you buy.",
   "lead": "The shower head is crusted white, and the hardware store has a softener on sale. In Santa Clarita, buying it is the start of a problem. The sanitation district there has prohibited new automatic softeners since 2003.",
   "hero": [
    "problem-hard-water-2",
@@ -3150,6 +3382,7 @@
      "Santa Clarita Valley: installing an automatic softener has been prohibited since March 27, 2003. Voters went further with Measure S in November 2008, and existing home units had to be out by June 30, 2009. The district says more than 8,000 have been removed",
      "Newhall Ranch: the newest one. In August 2026 its sanitation district proposed a ban on new and existing home units, and the Los Angeles County Sanitation Districts have since announced that the ordinance passed. Ask them for the effective date",
      "Irvine Ranch Water District: self-regenerating softeners are prohibited in its service area, which is all of Irvine, most of Lake Forest and parts of Newport Beach, Tustin, Costa Mesa and Orange",
+     "Las Virgenes and Triunfo (Calabasas, Agoura Hills, Hidden Hills, Westlake Village, Oak Park): regional water board orders from 2017 and 2022 cite a prohibition on self-regenerating softeners in this sewer system, and the 2022 one tells the Las Virgenes district to keep enforcing it. We couldn't find the text of the rule itself, so call the district at (818) 251-2100",
      "Santa Paula: the city code makes it unlawful to install or replace a self-regenerating softener in a home. The ordinance dates from 2006, and the city reminded residents of it in its May 2025 newsletter",
      "Fillmore: new self-regenerating softeners have been prohibited since 2004, according to the regional water board",
      "Piru: a 2015 regional salt plan lists a Ventura County Waterworks District 16 ordinance that prohibits these softeners from draining to the sewer"
@@ -3249,6 +3482,10 @@
     "Thousand Oaks water"
    ],
    [
+    "guides/calabasas-water",
+    "Calabasas water"
+   ],
+   [
     "guides/service-area",
     "Where we work"
    ]
@@ -3279,6 +3516,14 @@
     "https://www.irwd.com/images/pdf/save-water/2023/home_water_treatment_trifold_011223.pdf"
    ],
    [
+    "Los Angeles Regional Water Quality Control Board: Las Virgenes Tapia order as amended, 2022 (PDF)",
+    "https://waterboards.ca.gov/rwqcb4/board_decisions/adopted_orders/docs/4760_R4-2017-0125-A01_TSO.pdf"
+   ],
+   [
+    "Las Virgenes-Triunfo Joint Powers Authority: comments to the board, 2017 (PDF)",
+    "https://www.waterboards.ca.gov/losangeles/board_decisions/tentative_orders/individual/npdes/tapia/2017_0519/LasVirgenes-TrifunoJointPowersAuthorityComments.pdf"
+   ],
+   [
     "City of Santa Paula: brine discharging water softener program (PDF)",
     "https://spcity.org/DocumentCenter/View/719/Brine-Discharging-Water-Softener-and-Incentive-Program-Application-PDF"
    ],
@@ -3302,7 +3547,8 @@
     "California Health and Safety Code, sections 116775 to 116795",
     "https://law.justia.com/codes/california/2010/hsc/116775-116795.html"
    ]
-  ]
+  ],
+  "modified": "2026-12-30"
  },
  {
   "dir": "guides",
@@ -3590,6 +3836,10 @@
    [
     "guides/thousand-oaks-water",
     "Thousand Oaks water"
+   ],
+   [
+    "guides/calabasas-water",
+    "Calabasas water"
    ],
    [
     "guides/beverly-hills-water",
