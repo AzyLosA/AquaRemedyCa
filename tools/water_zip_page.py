@@ -109,7 +109,7 @@ def build(HEADER, FOOTER, esc, BOOK, SITE, ROOT, guides):
 </section>
 </main>
 {FOOTER}
-<script src="/assets/zip.js?v=1" defer></script>
+<script src="/assets/zip.js?v=2" defer></script>
 </body>
 </html>
 '''
