@@ -142,10 +142,15 @@
     "Long Beach water"
    ],
    [
+    "guides/culver-city-water",
+    "Culver City water"
+   ],
+   [
     "guides/beverly-hills-water",
     "Beverly Hills water"
    ]
-  ]
+  ],
+  "modified": "2026-12-31"
  },
  {
   "dir": "guides",
@@ -1732,6 +1737,10 @@
     "Orange County water"
    ],
    [
+    "guides/culver-city-water",
+    "Culver City water"
+   ],
+   [
     "guides/beverly-hills-water",
     "Beverly Hills water"
    ]
@@ -1761,7 +1770,8 @@
     "California Plumbing Code §608.2, excessive water pressure",
     "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
    ]
-  ]
+  ],
+  "modified": "2026-12-31"
  },
  {
   "slug": "beverly-hills-water",
@@ -1938,6 +1948,10 @@
     "Drinking water (RO)"
    ],
    [
+    "guides/culver-city-water",
+    "Culver City water"
+   ],
+   [
     "guides/service-area",
     "Where we work"
    ]
@@ -1971,7 +1985,8 @@
     "California Plumbing Code §608.2, excessive water pressure",
     "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
    ]
-  ]
+  ],
+  "modified": "2026-12-31"
  },
  {
   "slug": "long-beach-water",
@@ -2612,6 +2627,202 @@
    [
     "Las Virgenes-Triunfo Joint Powers Authority: comments to the board, 2017 (PDF)",
     "https://www.waterboards.ca.gov/losangeles/board_decisions/tentative_orders/individual/npdes/tapia/2017_0519/LasVirgenes-TrifunoJointPowersAuthorityComments.pdf"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+   ],
+   [
+    "California Plumbing Code §608.2, excessive water pressure",
+    "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "culver-city-water",
+  "dir": "guides",
+  "modified": "2026-12-31",
+  "title": "Culver City Water: Hardness and Who Supplies It",
+  "h1": "Culver City water runs from 8 grains to 16. Don't set a softener by one test",
+  "crumb": "Culver City water",
+  "desc": "Golden State Water measured 8 to 16 grains per gallon in Culver City in 2025, with an average of 12. Why it moves, which homes are on LADWP instead, and what that means for a softener.",
+  "lead": "Say you test the kitchen tap and get 8 grains per gallon. A friend across town tests and gets 16. Somebody's kit must be broken, right? In Culver City, maybe not. Both numbers fit inside the water company's own report.",
+  "hero": [
+   "p-stainless-garage",
+   "Two polished stainless steel tanks, a black salt tank and a sediment filter under copper pipes in a garage"
+  ],
+  "service": "Culver City water guide",
+  "body": [
+   [
+    "h2",
+    "Two companies, one city"
+   ],
+   [
+    "p",
+    "Most of the confusion starts with the bill. Culver City is served by two water providers, Golden State Water Company and the Los Angeles Department of Water and Power, and the city's own website says which one you get depends on your address. Golden State has about 9,800 customers in its Culver City system, which also reaches into parts of Los Angeles and unincorporated county land."
+   ],
+   [
+    "p",
+    "Look at the name on the bill before you read anyone's water report, this page included. The figures below are Golden State's. If LADWP sends your bill, skip to the section on LADWP homes."
+   ],
+   [
+    "h2",
+    "From 8 grains to 16"
+   ],
+   [
+    "p",
+    "Golden State's report on 2025 puts hardness in Culver City at 203 mg/L on average, about 12 grains per gallon. The lowest result was 137 mg/L, or 8 grains. The highest was 280, or 16. The U.S. Geological Survey calls anything above 180 very hard, so the average is already over that line."
+   ],
+   [
+    "p",
+    "The water comes from far away. Golden State buys it from the West Basin Municipal Water District, which gets it from the Metropolitan Water District, and it starts in two places: the Colorado River and Northern California. Those two don't carry the same minerals. In LADWP's report on the same year, water from Metropolitan's Jensen plant averaged 140 mg/L, and water from its Weymouth and Diemer plants averaged 236. When the blend shifts, so does your tap. That is the likely reason for the wide range, though the report doesn't say when or where each sample was taken."
+   ],
+   [
+    "p",
+    "Culver City used to have another source. Golden State says it stopped using local groundwater for this system in 1998. One well remains, for emergencies."
+   ],
+   [
+    "h2",
+    "What the swing does to a softener"
+   ],
+   [
+    "p",
+    "A softener is set for a hardness number, and it uses that number to decide when to rinse itself. Set it for 8 grains, send it 16, and the resin is used up in half the gallons. You find out when the spots come back on the shower door before the next rinse."
+   ],
+   [
+    "p",
+    "So one test on one afternoon isn't enough to go on here. Test your tap, then compare the result with the 8 to 16 range. If yours lands near the bottom, set the softener with room above it, and test again in another season. Setting it far too high has a cost too: the softener rinses more often than it needs to, and you carry more salt."
+   ],
+   [
+    "p",
+    "We looked for a Culver City rule against salt softeners in December 2026 and didn't find one. That isn't proof there is none. Ask the city's Public Works department before you buy, because rules exist in other parts of the county."
+   ],
+   [
+    "h2",
+    "If your bill is from LADWP"
+   ],
+   [
+    "p",
+    "Expect softer water. For the part of its system that covers West Los Angeles, LADWP's 2025 averages run from 103 mg/L at the Los Angeles Aqueduct plant to 140 for the imported water, roughly 6 to 8 grains. At 6 grains plenty of people live without a softener and wipe the glass now and then. It's a matter of how much the spots bother you."
+   ],
+   [
+    "h2",
+    "The smell, and the rest of the report"
+   ],
+   [
+    "p",
+    "The imported water is disinfected with chloramine, which is chlorine joined with ammonia. Golden State measured an average of 1.6 mg/L in 2025, with a high of 3.1. The limit is 4. If you keep fish or have a dialysis machine at home, the company says chloramine has to come out first. For a whole house that takes catalytic carbon, and enough of it for the flow."
+   ],
+   [
+    "p",
+    "Lead is worth a minute if the house is old. Golden State sampled 32 homes in 2025. None was over the federal action level of 15 parts per billion, and nine out of ten were at or below 6.2. Lead usually comes from the plumbing inside a home, so those 32 taps say nothing certain about yours. Only a laboratory test can. The report lists PFAS, the \"forever chemicals,\" as not detected."
+   ],
+   [
+    "h2",
+    "What to test at your tap"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, and the date you took it. Repeat it in another season",
+     "Total chlorine, which is how chloramine shows up on a test",
+     "Total dissolved solids. Golden State's 2025 average was 459 mg/L, in a range from 293 to 625",
+     "Static water pressure. The California Plumbing Code calls for a regulator above 80 psi"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Is Culver City water hard?",
+    "Yes. Golden State Water Company reports an average of 203 mg/L for 2025, about 12 grains per gallon, with results from 137 to 280 mg/L. Homes served by LADWP usually get softer water."
+   ],
+   [
+    "Who supplies water in Culver City?",
+    "Golden State Water Company or the Los Angeles Department of Water and Power, depending on the address. The name is on your bill. Golden State's customer line is (800) 999-4033."
+   ],
+   [
+    "Do I need a water softener in Culver City?",
+    "At 12 grains most people notice spots and scale, and a softener fixes both. Test first, because results here range from 8 to 16 grains and LADWP homes can be lower still."
+   ],
+   [
+    "Does Culver City water have chloramine?",
+    "Yes. The imported water is disinfected with chloramine. Golden State's average in 2025 was 1.6 mg/L. Catalytic carbon or reverse osmosis reduces it. A softener does not."
+   ],
+   [
+    "Does AquaRemedy work in Culver City?",
+    "Yes. We test water at homes in Culver City and across the Westside. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/water-by-zip",
+    "Look up your ZIP code"
+   ],
+   [
+    "guides/santa-monica-water",
+    "Santa Monica water"
+   ],
+   [
+    "guides/beverly-hills-water",
+    "Beverly Hills water"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
+   ],
+   [
+    "guides/softener-vs-salt-free",
+    "Softener or salt-free"
+   ],
+   [
+    "guides/water-softener-rules",
+    "Where softeners are banned"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "Golden State Water Company: Culver City water quality report, 2025 data",
+    "https://www.gswater.com/culvercityccr"
+   ],
+   [
+    "Golden State Water Company: Culver City system",
+    "https://www.gswater.com/culver-city"
+   ],
+   [
+    "Golden State Water Company: 2025 Urban Water Management Plan, Culver City (PDF)",
+    "https://www.gswater.com/sites/main/files/file-attachments/2025_uwmp_culver_city_2026-06-01.pdf"
+   ],
+   [
+    "City of Culver City: water providers",
+    "https://www.culvercity.gov/City-Hall/City-Departments/Public-Works/Culver-City-Environmental-Initiatives/Water-Conservation"
+   ],
+   [
+    "LADWP: 2025 drinking water quality report (PDF)",
+    "https://www.ladwp.com/sites/default/files/2026-07/2026_DWQR_Print_Rev2_Digital-remediated.pdf"
    ],
    [
     "USGS: hardness of water",
@@ -3842,10 +4053,15 @@
     "Calabasas water"
    ],
    [
+    "guides/culver-city-water",
+    "Culver City water"
+   ],
+   [
     "guides/beverly-hills-water",
     "Beverly Hills water"
    ]
-  ]
+  ],
+  "modified": "2026-12-31"
  },
  {
   "dir": "guides",
