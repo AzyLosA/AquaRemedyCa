@@ -146,11 +146,15 @@
     "Culver City water"
    ],
    [
+    "guides/west-hollywood-water",
+    "West Hollywood water"
+   ],
+   [
     "guides/beverly-hills-water",
     "Beverly Hills water"
    ]
   ],
-  "modified": "2026-12-31"
+  "modified": "2027-01-01"
  },
  {
   "dir": "guides",
@@ -1952,6 +1956,10 @@
     "Culver City water"
    ],
    [
+    "guides/west-hollywood-water",
+    "West Hollywood water"
+   ],
+   [
     "guides/service-area",
     "Where we work"
    ]
@@ -1986,7 +1994,7 @@
     "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
    ]
   ],
-  "modified": "2026-12-31"
+  "modified": "2027-01-01"
  },
  {
   "slug": "long-beach-water",
@@ -2641,7 +2649,7 @@
  {
   "slug": "culver-city-water",
   "dir": "guides",
-  "modified": "2026-12-31",
+  "modified": "2027-01-01",
   "title": "Culver City Water: Hardness and Who Supplies It",
   "h1": "Culver City water runs from 8 grains to 16. Don't set a softener by one test",
   "crumb": "Culver City water",
@@ -2799,6 +2807,10 @@
     "Drinking water (RO)"
    ],
    [
+    "guides/west-hollywood-water",
+    "West Hollywood water"
+   ],
+   [
     "guides/service-area",
     "Where we work"
    ]
@@ -2831,6 +2843,242 @@
    [
     "California Plumbing Code §608.2, excessive water pressure",
     "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.2-excessive-water-pressure"
+   ]
+  ]
+ },
+ {
+  "slug": "west-hollywood-water",
+  "dir": "guides",
+  "modified": "2027-01-01",
+  "title": "West Hollywood Water: LADWP or Beverly Hills?",
+  "h1": "In West Hollywood, your street picks your water. Your building decides what you can do about it",
+  "crumb": "West Hollywood water",
+  "desc": "Most of West Hollywood drinks LADWP water. Part of the west side is on Beverly Hills water, which can run harder. How to tell, what each one measured, and what works in an apartment.",
+  "lead": "Two friends live a few blocks apart in West Hollywood. One wipes white spots off the shower glass every week. The other barely notices them. They may not be cleaning differently. They may be drinking from two different cities' water systems.",
+  "hero": [
+   "p-faucet-travertine",
+   "Small two-handle drinking water faucet beside a brushed steel kitchen faucet, with a tumbled stone backsplash and granite counter"
+  ],
+  "service": "West Hollywood water guide",
+  "body": [
+   [
+    "h2",
+    "The line runs through town"
+   ],
+   [
+    "p",
+    "West Hollywood has no water department of its own. The city says the Los Angeles Department of Water and Power serves most of it, and Beverly Hills serves certain areas on the west side. ABC7 put LADWP's share at about two-thirds of residents."
+   ],
+   [
+    "p",
+    "Where is the line? In 2017 the local news site WEHOville described the Beverly Hills area as Doheny Drive to Flores Street, between Sunset and Beverly boulevards. Treat that as a hint. It's an old description, and a block near the edge could go either way. Your water bill settles it. If you rent and never see one, ask the manager whose name is on it."
+   ],
+   [
+    "h2",
+    "If it's LADWP"
+   ],
+   [
+    "p",
+    "LADWP puts West Hollywood in its Central Los Angeles area. Its report on 2025 lists three sources there, and none of them is extreme:"
+   ],
+   [
+    "ul",
+    [
+     "Los Angeles Aqueduct plant: 103 mg/L on average, about 6 grains per gallon",
+     "Local wells south of the Valley: 116 mg/L, about 7 grains, with results from 83 to 159",
+     "Imported water from Northern California: 140 mg/L, about 8 grains"
+    ]
+   ],
+   [
+    "p",
+    "That is water you can live with. You'll see some spots, and a kettle will grow a crust in time. Whether it deserves a softener is a matter of taste and of what your fixtures cost."
+   ],
+   [
+    "h2",
+    "If it's Beverly Hills"
+   ],
+   [
+    "p",
+    "This side is harder to pin down. Beverly Hills reports 140 mg/L, about 8 grains, for imported water from one Metropolitan Water District plant and 234, about 14 grains, from the other. Elsewhere in the same report the city gives a range of 4.7 to 8.9 grains. Its website says 17, with no date."
+   ],
+   [
+    "p",
+    "We went through those numbers in our Beverly Hills guide, linked below. The short version: none of them can tell you what is in your pipes this month. A test at the kitchen tap can, and it takes minutes."
+   ],
+   [
+    "h2",
+    "Most people here share a building"
+   ],
+   [
+    "p",
+    "About 80 percent of West Hollywood households rent, by census figures for 2014 to 2018, and close to four in five homes are in buildings with five or more units. That changes the advice, because a softener or a whole house filter goes on the pipe that feeds the entire home. In an apartment you rarely have that pipe to yourself."
+   ],
+   [
+    "p",
+    "So start at the sink. A reverse osmosis system fits in the cabinet under it and treats the water you drink and cook with. It usually needs a small faucet of its own and a connection to the drain, so a renter should get the owner's yes in writing first. It won't do anything for the shower."
+   ],
+   [
+    "p",
+    "Condo owners have one more thing to find out: whether the unit has its own shutoff and a place where the line can be reached. If it does, a whole-unit filter or a compact softener may be possible. The association has a say in that, and so does the drain, because a softener has to send its rinse water somewhere. In a house or a duplex with its own main line, the choices are the usual ones."
+   ],
+   [
+    "p",
+    "We looked for a West Hollywood rule against salt softeners in January 2027 and didn't find one. That isn't proof. Ask the city's Public Works department, (323) 848-6375, before you buy."
+   ],
+   [
+    "h2",
+    "What the Sunset break showed"
+   ],
+   [
+    "p",
+    "Before dawn on July 16, 2026, a 36-inch LADWP main broke under Sunset Boulevard at Holloway Drive. The pipe dated from 1916. Sunset reopened late on July 24. LADWP said the water remained safe to drink, and warned that people on upper floors might notice weak pressure at busy hours."
+   ],
+   [
+    "p",
+    "ABC7 reported that the line was already due for replacement, with construction planned for 2031 to 2035. Until then it's worth knowing what to do if a main breaks near you and the tap runs brown. That is usually rust and sediment shaken loose from the pipe. San Francisco's water utility gives sensible directions: run a cold tap for three to five minutes, and if it isn't clear, wait an hour and try again. Leave the hot water off until the cold is clear, so the dirt doesn't end up in the water heater. Then unscrew the faucet screens and rinse out the grit."
+   ],
+   [
+    "h2",
+    "Chloramine, and lead in older buildings"
+   ],
+   [
+    "p",
+    "Both systems disinfect with chloramine, chlorine joined with ammonia. LADWP measured 1.7 mg/L of total chlorine on average across its system in 2025, and the legal limit is 4. A softener leaves it alone. Catalytic carbon or reverse osmosis reduces it."
+   ],
+   [
+    "p",
+    "The city's housing plan says about 93 percent of homes here are at least 30 years old, and the median one was built in 1962. The EPA says lead pipes are more likely in homes built before 1986. Age doesn't mean you have lead, but no filter salesman with a drop kit can rule it out either. That takes a certified laboratory."
+   ],
+   [
+    "h2",
+    "What to test"
+   ],
+   [
+    "ul",
+    [
+     "Hardness, in grains per gallon, at the kitchen tap on the cold side",
+     "Total chlorine, which is how chloramine shows up",
+     "Total dissolved solids, useful later for checking that a reverse osmosis system is working",
+     "Water pressure. On an upper floor it may be low, and that matters when you choose a filter"
+    ]
+   ]
+  ],
+  "faq": [
+   [
+    "Who supplies water in West Hollywood?",
+    "LADWP serves most of the city. Beverly Hills serves certain areas on the west side. The name on the water bill tells you which one you have."
+   ],
+   [
+    "Is West Hollywood water hard?",
+    "Moderately, in most of the city. LADWP's 2025 averages for its sources there run from 103 to 140 mg/L, about 6 to 8 grains per gallon. On Beverly Hills water it can be higher, up to about 14 grains for one of its imported sources."
+   ],
+   [
+    "Can I put a water softener in an apartment?",
+    "Usually not, because a softener needs the pipe that feeds the whole home, and a drain. Some condos have their own line and shutoff. For drinking water, a reverse osmosis system under the sink is the easier choice, with the owner's permission."
+   ],
+   [
+    "Why did my water turn brown after a main break?",
+    "Most often it is rust and sediment stirred up in the pipes. Run a cold tap for a few minutes, keep the hot water off until it clears, and call your water company if it doesn't."
+   ],
+   [
+    "Does AquaRemedy work in West Hollywood?",
+    "Yes. We test water at homes in West Hollywood and across Los Angeles, Ventura and Orange counties. Our office is in Sherman Oaks."
+   ]
+  ],
+  "related": [
+   [
+    "guides/water-by-zip",
+    "Look up your ZIP code"
+   ],
+   [
+    "guides/beverly-hills-water",
+    "Beverly Hills water"
+   ],
+   [
+    "guides/los-angeles-water",
+    "Los Angeles tap water"
+   ],
+   [
+    "guides/culver-city-water",
+    "Culver City water"
+   ],
+   [
+    "guides/studio-city-water",
+    "Studio City water"
+   ],
+   [
+    "guides/home-water-test-los-angeles",
+    "Home water test: what it shows"
+   ],
+   [
+    "guides/tank-vs-tankless-ro",
+    "Tank or tankless RO"
+   ],
+   [
+    "guides/chloramine-los-angeles",
+    "Chloramine and how to remove it"
+   ],
+   [
+    "ro",
+    "Drinking water (RO)"
+   ],
+   [
+    "softener",
+    "Water softeners"
+   ],
+   [
+    "whole-house",
+    "Whole house filtration"
+   ],
+   [
+    "guides/service-area",
+    "Where we work"
+   ]
+  ],
+  "sources": [
+   [
+    "City of West Hollywood: water suppliers and conservation",
+    "https://www.weho.org/city-government/city-departments/public-works/environmental-services/water-conservation"
+   ],
+   [
+    "WEHOville, October 2017: the Beverly Hills water area",
+    "https://wehoonline.com/?p=68148"
+   ],
+   [
+    "LADWP: 2025 drinking water quality report (PDF)",
+    "https://www.ladwp.com/sites/default/files/2026-07/2026_DWQR_Print_Rev2_Digital-remediated.pdf"
+   ],
+   [
+    "City of Beverly Hills: 2025 Water Quality Report (PDF)",
+    "https://www.beverlyhills.org/DocumentCenter/View/16275/2025-Consumer-Confidence-Report-PDF"
+   ],
+   [
+    "City of West Hollywood: Sunset Boulevard main break, July 2026",
+    "https://www.weho.org/Home/Components/News/News/12208/"
+   ],
+   [
+    "ABC7: the broken main was due for replacement, July 2026",
+    "https://abc7.com/post/west-hollywood-water-main-ruptured-was-already-slated-replacement-ladwp-project-los-angeles-department-of-water-and-power/19521935/"
+   ],
+   [
+    "San Francisco Public Utilities Commission: discolored water",
+    "https://www.sfpuc.gov/accounts-services/water-quality/understanding-your-tap-water/dirty-and-discolored-water-facts"
+   ],
+   [
+    "SCAG: West Hollywood housing data, 2021 (PDF)",
+    "https://scag.ca.gov/sites/default/files/old/file-attachments/west-hollywood-he-0421.pdf"
+   ],
+   [
+    "City of West Hollywood: housing element, 2023 (PDF)",
+    "https://www.hcd.ca.gov/housing-elements/docs/WestHollywood-6th-Adopted-022723.pdf"
+   ],
+   [
+    "US EPA: lead in drinking water",
+    "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+   ],
+   [
+    "USGS: hardness of water",
+    "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
    ]
   ]
  },
@@ -3834,10 +4082,15 @@
     "Leak protection"
    ],
    [
+    "guides/west-hollywood-water",
+    "West Hollywood water"
+   ],
+   [
     "guides/los-angeles-water",
     "Los Angeles tap water"
    ]
-  ]
+  ],
+  "modified": "2027-01-01"
  },
  {
   "dir": "guides",
@@ -4057,11 +4310,15 @@
     "Culver City water"
    ],
    [
+    "guides/west-hollywood-water",
+    "West Hollywood water"
+   ],
+   [
     "guides/beverly-hills-water",
     "Beverly Hills water"
    ]
   ],
-  "modified": "2026-12-31"
+  "modified": "2027-01-01"
  },
  {
   "dir": "guides",
